@@ -1,0 +1,127 @@
+[
+  {
+    "table": "main:tab:2",
+    "natural_width_pt": 195.67017,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "main:tab:sample",
+    "natural_width_pt": 239.07487,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "main:tab:fiscalvars",
+    "natural_width_pt": 210.41397,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "main:tab:4",
+    "natural_width_pt": 201.59048,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "main:tab:sensitivity",
+    "natural_width_pt": 207.82216,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "main:tab:national",
+    "natural_width_pt": 232.07312,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "main:tab:trend190",
+    "natural_width_pt": 235.58003,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "main:tab:conditional",
+    "natural_width_pt": 218.05812,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "main:tab:bounds",
+    "natural_width_pt": 174.5112,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "main:tab:logit",
+    "natural_width_pt": 199.5291,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "main:tab:ame",
+    "natural_width_pt": 239.50525,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "main:tab:transitionlogit",
+    "natural_width_pt": 248.39673,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "main:tab:pooled",
+    "natural_width_pt": 176.46953,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "main:tab:dml",
+    "natural_width_pt": 172.99948,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "supplement:tab:3",
+    "natural_width_pt": 167.86143,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "supplement:tab:fiscaldesc",
+    "natural_width_pt": 213.79018,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "supplement:tab:6",
+    "natural_width_pt": 231.9049,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "supplement:tab:hybrid",
+    "natural_width_pt": 205.63924,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "supplement:tab:8",
+    "natural_width_pt": 263.63359,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "supplement:tab:logit",
+    "natural_width_pt": 202.93004,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "supplement:tab:B1",
+    "natural_width_pt": 190.91692,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "supplement:tab:malmo",
+    "natural_width_pt": 220.7265,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "supplement:tab:moran",
+    "natural_width_pt": 118.38039,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "supplement:tab:Sfold",
+    "natural_width_pt": 134.78612,
+    "limit_pt": 341.43307
+  },
+  {
+    "table": "supplement:tab:A1",
+    "natural_width_pt": 185.22102,
+    "limit_pt": 341.43307
+  }
+]

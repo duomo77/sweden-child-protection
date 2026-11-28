@@ -2,6 +2,15 @@
 
 스웨덴 51개 대도시권 지방정부의 공식 자료를 확보·검증하고, 이주배경 인구구성과 사회복지 조사기간을 분석한 재현 패키지와 한국어 정책논문 초안입니다.
 
+## 최신 『유럽연구』 투고판 — 2026-11-28
+
+- **[19쪽 본문 PDF](ksces_submission_20261128/main.pdf)**: 핵심 표 14개·그림 2개, 학회 각주 인용. 국·영문 요약과 참고문헌 포함.
+- [편집용 main.tex](ksces_submission_20261128/main.tex) · [Overleaf용 전체 소스 ZIP](ksces_submission_20261128/source_bundle.zip)
+- [10쪽 보충자료](ksces_submission_20261128/supplement.pdf) · [수치 재검증·편집 보고서](ksces_submission_20261128/verification_report.pdf)
+- [계산 결과와 재현 범위](ksces_submission_20261128/README.md) · [해시·실행 명령·버전 기록](ksces_submission_20261128/audit/runs/recheck-001/manifest.json)
+
+공개 DML 재구현을 재실행한 검증 가능 수치로 원고를 갱신했습니다. 균형 TWFE/within-between 신뢰구간 차이는 CR1의 모수 수 보정 차이로 확인했습니다. 원래 DML 실행 코드의 정확 복원이나 2024년 개혁의 인과적 식별을 뜻하지 않으며, 후속 재정 통합분석의 공개 재현 범위도 구별했습니다. 이전 원고·원자료는 그대로 보존합니다.
+
 - [한국어 정책논문 PDF](paper/output/Sweden_ChildProtection_Policy_Draft_KO.pdf)
 - [편집 가능한 Word 원고](paper/output/Sweden_ChildProtection_Policy_Draft_KO.docx)
 - [완전한 Markdown 원고](paper/output/Sweden_ChildProtection_Policy_Draft_KO.md)

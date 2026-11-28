@@ -1,0 +1,193 @@
+{
+  "schema_version": 2,
+  "claim_id": "C_PUBLIC_NUMERICAL_RECHECK",
+  "repository": {
+    "commit": "unavailable",
+    "dirty": true
+  },
+  "command": [
+    "C:\\Users\\PRO\\Desktop\\국어\\유럽학회_20쪽_재구성_20261128\\audit\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "audit/recheck_numbers.py"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "runner-python",
+        "version": "3.12.14"
+      },
+      {
+        "name": "Python",
+        "version": "3.12.14"
+      },
+      {
+        "name": "numpy",
+        "version": "2.3.5"
+      },
+      {
+        "name": "pandas",
+        "version": "2.3.3"
+      },
+      {
+        "name": "scipy",
+        "version": "1.16.3"
+      },
+      {
+        "name": "scikit-learn",
+        "version": "1.6.1"
+      },
+      {
+        "name": "statsmodels",
+        "version": "0.14.6"
+      }
+    ],
+    "hardware": "Windows-11-10.0.22631-SP0"
+  },
+  "mathematics": {
+    "assertion_tested": "Reproduce three archived public DML reconstruction estimates and SEs; explain within-slope CI difference by CR1 K correction on a fixed balanced panel",
+    "coefficient_domain": "IEEE float64; absolute tolerance 1e-8 percentage points / 1e-7 matrix entries",
+    "conventions": "40-municipality 2022-2024 balanced panel; 191-municipality long VIND28 panel; municipality or county clusters as specified",
+    "inputs": [
+      "Public snapshot commit 68b90a341d4ec91bdf26cd0ed9759bfc45170573",
+      "audit/recheck_numbers.py",
+      "audit/public_repo/sweden-child-protection/data/metro_51_panel.csv",
+      "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/analysis.py",
+      "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/fetch.py",
+      "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/data/municipality_analysis_wide.csv",
+      "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/dml_main.csv",
+      "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_oof.csv",
+      "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_models.csv"
+    ],
+    "bounds": {
+      "balanced_rows": 120,
+      "municipalities": 40,
+      "VIND28_rows": 191,
+      "high_share": 51,
+      "counties": 21,
+      "DML_periods": 3,
+      "folds": 5,
+      "trees": 300,
+      "archived_fold_only_allocations": 10
+    },
+    "non_claims": [
+      "No reproduction of unavailable legacy DML implementation",
+      "No causal identification",
+      "No re-estimation of the later national fiscal logit"
+    ]
+  },
+  "randomness": {
+    "used": true,
+    "generator": "numpy.default_rng for county folds; scikit-learn RandomState for forests",
+    "seed": 20261106
+  },
+  "run": {
+    "started_at": "2026-11-28T02:13:32.363332+00:00",
+    "runtime_seconds": 11.859,
+    "exit_status": 0,
+    "status": "completed",
+    "timeout_seconds": 180.0,
+    "max_output_bytes": 1048576,
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": null,
+      "max_threads": 1
+    },
+    "missing_results": [],
+    "invalid_results": []
+  },
+  "execution_artifacts": [
+    "audit/recheck_numbers.py",
+    "audit/public_repo/sweden-child-protection/data/metro_51_panel.csv",
+    "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/analysis.py",
+    "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/fetch.py",
+    "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/data/municipality_analysis_wide.csv",
+    "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/dml_main.csv",
+    "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_oof.csv",
+    "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_models.csv"
+  ],
+  "input_artifacts": [
+    {
+      "path": "audit/recheck_numbers.py",
+      "sha256": "69627dd257644007c5a06de6d12985a89e5c1ff2f2ed6826556a1e4c94f7719b",
+      "sha256_after": "69627dd257644007c5a06de6d12985a89e5c1ff2f2ed6826556a1e4c94f7719b"
+    },
+    {
+      "path": "audit/public_repo/sweden-child-protection/data/metro_51_panel.csv",
+      "sha256": "f85ab968d0d01a7580e30481318080a08c8ccb098d110420190bac264a0cb87d",
+      "sha256_after": "f85ab968d0d01a7580e30481318080a08c8ccb098d110420190bac264a0cb87d"
+    },
+    {
+      "path": "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/analysis.py",
+      "sha256": "caf679ea64a18eb7e753fc61a21f5f7dbef3e1f4578ccdd1b5c51e020043f0e4",
+      "sha256_after": "caf679ea64a18eb7e753fc61a21f5f7dbef3e1f4578ccdd1b5c51e020043f0e4"
+    },
+    {
+      "path": "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/fetch.py",
+      "sha256": "78e7ad80d4c618519fe7b08cef3ae0d37d44f1d551ce5a2d3f51ea1749b3adc0",
+      "sha256_after": "78e7ad80d4c618519fe7b08cef3ae0d37d44f1d551ce5a2d3f51ea1749b3adc0"
+    },
+    {
+      "path": "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/data/municipality_analysis_wide.csv",
+      "sha256": "3e9f5d96381559411bf2043269bac0497c2921b61433c19d9ce3e5c7b59547c1",
+      "sha256_after": "3e9f5d96381559411bf2043269bac0497c2921b61433c19d9ce3e5c7b59547c1"
+    },
+    {
+      "path": "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/dml_main.csv",
+      "sha256": "2796fc052fdbe4052273583ff3a9877c758eeeefa248ee419fa1907213cbef6c",
+      "sha256_after": "2796fc052fdbe4052273583ff3a9877c758eeeefa248ee419fa1907213cbef6c"
+    },
+    {
+      "path": "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_oof.csv",
+      "sha256": "ae8f92e54c9b61b30ca80c9a8e3939f98449aeaf6c3410046f6a147ee33a1362",
+      "sha256_after": "ae8f92e54c9b61b30ca80c9a8e3939f98449aeaf6c3410046f6a147ee33a1362"
+    },
+    {
+      "path": "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_models.csv",
+      "sha256": "fe7fab008ad8f0c862d49357337eb3b8c68c26f7537f6d8181df33fdc6b6b7ef",
+      "sha256_after": "fe7fab008ad8f0c862d49357337eb3b8c68c26f7537f6d8181df33fdc6b6b7ef"
+    }
+  ],
+  "output_directory": "audit/runs/recheck-001",
+  "declared_results": [
+    "audit/runs/recheck-001/results.json"
+  ],
+  "outputs": [
+    {
+      "path": "audit/runs/recheck-001/stdout.txt",
+      "sha256": "8ed5e5862d8a28ea277df5dda1e0c90c211d8503a02068e1e8522bfd8476aa2c",
+      "kind": "log"
+    },
+    {
+      "path": "audit/runs/recheck-001/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "log"
+    },
+    {
+      "path": "audit/runs/recheck-001/results.json",
+      "sha256": "55d835caf75578c38de7b147efd6fd734e206d695fcc7d7180a8a47bee5e745f",
+      "kind": "result"
+    }
+  ],
+  "checks": [
+    {
+      "check": "input hashes unchanged",
+      "passed": true
+    },
+    {
+      "check": "process exited successfully within enforced limits",
+      "passed": true
+    },
+    {
+      "check": "declared result files are present and regular",
+      "passed": true
+    }
+  ],
+  "result": "Run completed; mathematical assertion requires interpretation and review.",
+  "residual_risks": [
+    "Command success does not establish the mathematical interpretation.",
+    "Only listed input artifacts are pinned; external dependencies need recorded versions.",
+    "The thread cap uses conventional environment variables; a child program may ignore them."
+  ]
+}

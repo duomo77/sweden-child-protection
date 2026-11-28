@@ -1,0 +1,70 @@
+[
+  {
+    "url": "https://api.kolada.se/v3/docs",
+    "status": 200,
+    "final_url": "https://api.kolada.se/v3/docs"
+  },
+  {
+    "url": "https://api.kolada.se/v3/kpi/U33401,N02926",
+    "status": 200,
+    "final_url": "https://api.kolada.se/v3/kpi/U33401,N02926",
+    "method": "GET after HEAD 405"
+  },
+  {
+    "url": "https://github.com/duomo77/2ndbrainforsocialscience/tree/68b90a341d4ec91bdf26cd0ed9759bfc45170573/sweden-child-protection",
+    "status": 200,
+    "final_url": "https://github.com/duomo77/2ndbrainforsocialscience/tree/68b90a341d4ec91bdf26cd0ed9759bfc45170573/sweden-child-protection"
+  },
+  {
+    "url": "https://politik.enkoping.se/welcome-sv/namnder-styrelser/kommunfullmaktige/kommunfullmaktige-2025-11-04/agenda/forandringar-i-insamlingen-av-data-till-kkik-2025pdf?downloadMode=download",
+    "status": 200,
+    "final_url": "https://politik.enkoping.se/welcome-sv/namnder-styrelser/kommunfullmaktige/kommunfullmaktige-2025-11-04/agenda/forandringar-i-insamlingen-av-data-till-kkik-2025pdf?downloadMode=download"
+  },
+  {
+    "url": "https://statistikdatabasen.scb.se/api/v2/codeLists/agg_RegionStoromr05-_1?lang=sv",
+    "status": 200,
+    "final_url": "https://statistikdatabasen.scb.se/api/v2/codeLists/agg_RegionStoromr05-_1?lang=sv",
+    "method": "GET after HEAD 405"
+  },
+  {
+    "url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB4824/metadata?lang=sv",
+    "status": 200,
+    "final_url": "https://statistikdatabasen.scb.se/api/v2/tables/TAB4824/metadata?lang=sv",
+    "method": "GET after HEAD 405"
+  },
+  {
+    "url": "https://www.regeringen.se/pressmeddelanden/2024/02/ny-reglering-ska-starka-rattigheterna-for-barn-och-vuxna-i-skyddat-boende/",
+    "status": 200,
+    "final_url": "https://www.regeringen.se/pressmeddelanden/2024/02/ny-reglering-ska-starka-rattigheterna-for-barn-och-vuxna-i-skyddat-boende/"
+  },
+  {
+    "url": "https://www.riksrevisionen.se/granskningar/granskningsrapporter/2021/oppna-jamforelser-i-socialtjansten---begransat-bidrag-till-god-kvalitet.html",
+    "status": 200,
+    "final_url": "https://www.riksrevisionen.se/granskningar/granskningsrapporter/2021/oppna-jamforelser-i-socialtjansten---begransat-bidrag-till-god-kvalitet.html"
+  },
+  {
+    "url": "https://www.scb.se/OE0107/",
+    "status": 200,
+    "final_url": "https://www.scb.se/OE0107/"
+  },
+  {
+    "url": "https://www.socialstyrelsen.se/contentassets/11a181f7bb3f4fd3b827c842b7df21c9/2026-6-10349.xlsx",
+    "status": 200,
+    "final_url": "https://www.socialstyrelsen.se/contentassets/11a181f7bb3f4fd3b827c842b7df21c9/2026-6-10349.xlsx"
+  },
+  {
+    "url": "https://www.socialstyrelsen.se/contentassets/ab74117594874f17809a5842459e78f8/2026-6-10331.pdf",
+    "status": 200,
+    "final_url": "https://www.socialstyrelsen.se/contentassets/ab74117594874f17809a5842459e78f8/2026-6-10331.pdf"
+  },
+  {
+    "url": "https://www.socialstyrelsen.se/publikationer/nya-bestammelser-om-skyddat-boende--meddelandeblad-2024-3-8989/",
+    "status": 200,
+    "final_url": "https://www.socialstyrelsen.se/publikationer/nya-bestammelser-om-skyddat-boende--meddelandeblad-2024-3-8989/"
+  },
+  {
+    "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-jamforelser/socialtjanst/vald-i-nara-relationer/",
+    "status": 200,
+    "final_url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-jamforelser/socialtjanst/vald-i-nara-relationer/"
+  }
+]

@@ -1,0 +1,446 @@
+{
+  "repository": "duomo77/2ndbrainforsocialscience",
+  "commit": "68b90a341d4ec91bdf26cd0ed9759bfc45170573",
+  "files": [
+    {
+      "path": "sweden-child-protection/ANALYSIS_README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d0799b84c411ccb0d227176b250d7722b3004f2",
+      "size": 14343,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/8d0799b84c411ccb0d227176b250d7722b3004f2"
+    },
+    {
+      "path": "sweden-child-protection/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7e715c20ce67e6752a94dbe120698a05f19634a",
+      "size": 4278,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/a7e715c20ce67e6752a94dbe120698a05f19634a"
+    },
+    {
+      "path": "sweden-child-protection/analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c06525faa271b7f8e219a6904c58c91008594f5",
+      "size": 32364,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/6c06525faa271b7f8e219a6904c58c91008594f5"
+    },
+    {
+      "path": "sweden-child-protection/data/child_background_age_sex_long.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55898d9dd99a025735da3e352d76d5abae2ac82e",
+      "size": 877727,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/55898d9dd99a025735da3e352d76d5abae2ac82e"
+    },
+    {
+      "path": "sweden-child-protection/data/child_background_counts_shares.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4fb0f2470ea41cc872ad91b7382ef30d9ef58eb",
+      "size": 20863,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/f4fb0f2470ea41cc872ad91b7382ef30d9ef58eb"
+    },
+    {
+      "path": "sweden-child-protection/data/kolada_metro_long.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02961416f7c5c09c5dd1c3762a58bdf478b58fa1",
+      "size": 46914,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/02961416f7c5c09c5dd1c3762a58bdf478b58fa1"
+    },
+    {
+      "path": "sweden-child-protection/data/metro_51_2024.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c33e4a7d3302876e0b0e661568ae6f04db98db94",
+      "size": 17316,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/c33e4a7d3302876e0b0e661568ae6f04db98db94"
+    },
+    {
+      "path": "sweden-child-protection/data/metro_51_panel.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8514ec692e2f3afb13c978fb2f73282f0e154c6",
+      "size": 62673,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/e8514ec692e2f3afb13c978fb2f73282f0e154c6"
+    },
+    {
+      "path": "sweden-child-protection/data/municipality_crosswalk.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89557370ab2eaf0e60f6ceb4de8db7f8259c6a7e",
+      "size": 1802,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/89557370ab2eaf0e60f6ceb4de8db7f8259c6a7e"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3622952ee7df7b934751884ea050c6032a13898d",
+      "size": 9985,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/3622952ee7df7b934751884ea050c6032a13898d"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19b4fa28428662fc44a241abb6ccf085a735b238",
+      "size": 10684,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/19b4fa28428662fc44a241abb6ccf085a735b238"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/SECOND_AUDIT_KO.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf5d81e91f525beecc2923ab14a233dc064e76fd",
+      "size": 4473,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/bf5d81e91f525beecc2923ab14a233dc064e76fd"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3081b9cba7517bddb7ed9f2f94de74679bfc1fc3",
+      "size": 7345,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/3081b9cba7517bddb7ed9f2f94de74679bfc1fc3"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/data/municipality_analysis_wide.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9325ec7026bd343c11f2f1d78601db1df3ba4f4f",
+      "size": 54428,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/9325ec7026bd343c11f2f1d78601db1df3ba4f4f"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/build_data_stdout.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5868cc700a753fda924a3226cb1c872b097467d0",
+      "size": 1714,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/5868cc700a753fda924a3226cb1c872b097467d0"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/code_search_audit.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "631195317515c25b655338dbddcbf5bf1152423e",
+      "size": 960,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/631195317515c25b655338dbddcbf5bf1152423e"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/data_validation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c7eb335c4ddf00e73395494dfd1f6db22679262",
+      "size": 1712,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/1c7eb335c4ddf00e73395494dfd1f6db22679262"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/dml_main.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0aa34c8d64ed9cb5e142c0a6e5d44db111d015c6",
+      "size": 953,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/0aa34c8d64ed9cb5e142c0a6e5d44db111d015c6"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/dml_sensitivity.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5625f4cebbf962de599e0605ab22522cfabac157",
+      "size": 7013,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/5625f4cebbf962de599e0605ab22522cfabac157"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/download_log.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e0fb868680258632d2e14f78b66a51cbe39edca",
+      "size": 680,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/0e0fb868680258632d2e14f78b66a51cbe39edca"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/environment.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16e69e402ee7257d076ea39e78bfd30bb0c3b9a3",
+      "size": 1017,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/16e69e402ee7257d076ea39e78bfd30bb0c3b9a3"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/execution_verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c381e1cc52f786bbcbf2895719c00b7a28e64ca6",
+      "size": 496,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/c381e1cc52f786bbcbf2895719c00b7a28e64ca6"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/folds_2025_2023.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "014f26ecc05119c3434832d811a7c08c650927c0",
+      "size": 2052,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/014f26ecc05119c3434832d811a7c08c650927c0"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/folds_2026_2023.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "014f26ecc05119c3434832d811a7c08c650927c0",
+      "size": 2052,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/014f26ecc05119c3434832d811a7c08c650927c0"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/folds_2026_2025.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "014f26ecc05119c3434832d811a7c08c650927c0",
+      "size": 2052,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/014f26ecc05119c3434832d811a7c08c650927c0"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/interpretation_preservation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e97056b0687e0a16d6e4439b3ccb95636f5a4d2b",
+      "size": 2140,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/e97056b0687e0a16d6e4439b3ccb95636f5a4d2b"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/official_duplicate_rows.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "303b3374457587f2eccf70cc4f01d2e7ec0a9ceb",
+      "size": 2082,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/303b3374457587f2eccf70cc4f01d2e7ec0a9ceb"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/oof_2025_2023.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37b7b33cc653f88c0fdebfd21e417f953f6c2229",
+      "size": 21352,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/37b7b33cc653f88c0fdebfd21e417f953f6c2229"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/oof_2026_2023.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c1577a4375276767eccb235f18d32b1958e3229",
+      "size": 21256,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/3c1577a4375276767eccb235f18d32b1958e3229"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/oof_2026_2025.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f3e48830a7b72c0a81c58f65754b09f40cef523",
+      "size": 21406,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/3f3e48830a7b72c0a81c58f65754b09f40cef523"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/raw_checksums.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ad867d4318b4bb251b9fbe5549703bbbe73674a",
+      "size": 934,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/3ad867d4318b4bb251b9fbe5549703bbbe73674a"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/reported_vs_reestimated.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8b76c1a57fe79981ab854118574dda112819a52",
+      "size": 429,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/d8b76c1a57fe79981ab854118574dda112819a52"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_decomposition.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4483ca409b3346fe3ff458b429385ef4bfd3870",
+      "size": 331,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/a4483ca409b3346fe3ff458b429385ef4bfd3870"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_models.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b15ab51cbcfcffd9bb5e2f709eeb976dee2ef57d",
+      "size": 15263,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/b15ab51cbcfcffd9bb5e2f709eeb976dee2ef57d"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_oof.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33fea587824fbc57dac91460a68526cef51d9cc0",
+      "size": 1141039,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/33fea587824fbc57dac91460a68526cef51d9cc0"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_settings.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b73506b4655e64ce79e2b5d28221fa19d38b29af",
+      "size": 941,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/b73506b4655e64ce79e2b5d28221fa19d38b29af"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_stdout.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6dce05af73c02864516a929a3af8fdb36096b2d9",
+      "size": 2999,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/6dce05af73c02864516a929a3af8fdb36096b2d9"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0744494485bc32bf0212b6b77848d8d9a43d033",
+      "size": 570,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/e0744494485bc32bf0212b6b77848d8d9a43d033"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/sensitivity_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebfa935a957e2f5b66622e567aa2f4f33db02521",
+      "size": 252,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/ebfa935a957e2f5b66622e567aa2f4f33db02521"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/transitions.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43dafe9d088908006b653ee10437f81c96fcd212",
+      "size": 180,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/43dafe9d088908006b653ee10437f81c96fcd212"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/results/unadjusted_did.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3b63246889b97f19b688475d90cecc067e63c62",
+      "size": 446,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/f3b63246889b97f19b688475d90cecc067e63c62"
+    },
+    {
+      "path": "sweden-child-protection/integrated_latex_20261118/reproduction/second_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9c4ad3be844ce7a5a512816b8eb4e7ddb6b12ac",
+      "size": 5396,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/a9c4ad3be844ce7a5a512816b8eb4e7ddb6b12ac"
+    },
+    {
+      "path": "sweden-child-protection/panel_followup.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9dfedd67a28e94355fec3999aa66b9cf2817f2c0",
+      "size": 2967,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/9dfedd67a28e94355fec3999aa66b9cf2817f2c0"
+    },
+    {
+      "path": "sweden-child-protection/panel_influence.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5ba03f04003a0cd24dd520b66a110e88b8e1741",
+      "size": 27786,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/a5ba03f04003a0cd24dd520b66a110e88b8e1741"
+    },
+    {
+      "path": "sweden-child-protection/requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d16581dd5155b4740ddddc5484af36177145224",
+      "size": 97,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/4d16581dd5155b4740ddddc5484af36177145224"
+    },
+    {
+      "path": "sweden-child-protection/results/independent_checks.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9477bb20b9401d8915a3ab1085010f1aaa259dce",
+      "size": 4139,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/9477bb20b9401d8915a3ab1085010f1aaa259dce"
+    },
+    {
+      "path": "sweden-child-protection/results/panel_followup.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bf8061e436fe772e32d5c03a643c1add542b22c",
+      "size": 6047,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/4bf8061e436fe772e32d5c03a643c1add542b22c"
+    },
+    {
+      "path": "sweden-child-protection/results/panel_identification.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6526373375d0b3addb475ba22035123bd529c9e8",
+      "size": 307,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/6526373375d0b3addb475ba22035123bd529c9e8"
+    },
+    {
+      "path": "sweden-child-protection/results/panel_same_sample_comparison.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0278bd4f2e9a782809149df30cf8b146aeb29a19",
+      "size": 1115,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/0278bd4f2e9a782809149df30cf8b146aeb29a19"
+    },
+    {
+      "path": "sweden-child-protection/results/upgrade_figure_data.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f30b5d15dfda827bb34f6125491f4e6ccf22f97",
+      "size": 522,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/4f30b5d15dfda827bb34f6125491f4e6ccf22f97"
+    },
+    {
+      "path": "sweden-child-protection/results/upgrade_ratio_decomposition.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a801e926ad852c3d9a7d4a7114f4fbb897cb2b3",
+      "size": 6057,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/4a801e926ad852c3d9a7d4a7114f4fbb897cb2b3"
+    },
+    {
+      "path": "sweden-child-protection/results/upgrade_specifications.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14e74b97207f9681723cf73a53465cc4075509de",
+      "size": 64457,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/14e74b97207f9681723cf73a53465cc4075509de"
+    },
+    {
+      "path": "sweden-child-protection/results/upgrade_timing_models.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c584a7e210bbb516dcb05ae01ce9974352e69acb",
+      "size": 806,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/c584a7e210bbb516dcb05ae01ce9974352e69acb"
+    },
+    {
+      "path": "sweden-child-protection/results/upgrade_validation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8766ac4697347fe94b9ee2cf831ff81236a21086",
+      "size": 289,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/8766ac4697347fe94b9ee2cf831ff81236a21086"
+    },
+    {
+      "path": "sweden-child-protection/results/upgrade_wild_cluster_bootstrap.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e173b1472385ea18e714ef5f15309ea33e9b76f6",
+      "size": 466,
+      "url": "https://api.github.com/repos/duomo77/2ndbrainforsocialscience/git/blobs/e173b1472385ea18e714ef5f15309ea33e9b76f6"
+    }
+  ]
+}

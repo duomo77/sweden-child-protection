@@ -1,0 +1,20 @@
+{
+  "main": {
+    "pages": 19,
+    "tables": 14,
+    "figures": 2,
+    "footnotes": 20,
+    "undefined_cross_references": 0,
+    "tex_layout_warnings": 0,
+    "missing_glyphs": 0
+  },
+  "supplement": {
+    "pages": 10,
+    "tables": 11,
+    "figures": 8,
+    "footnotes": 1,
+    "undefined_cross_references": 0,
+    "tex_layout_warnings": 0,
+    "missing_glyphs": 0
+  }
+}

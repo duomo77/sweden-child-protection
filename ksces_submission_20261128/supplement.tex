@@ -1,0 +1,318 @@
+% !TeX program = xelatex
+\input{preamble.tex}
+\usepackage{etoolbox,placeins}
+\input{citation_sources.tex}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\topfraction}{.9}\renewcommand{\textfraction}{.1}
+\renewcommand{\floatpagefraction}{.65}
+\setlength{\textfloatsep}{10bp plus 2bp minus 2bp}
+\begin{document}
+\begin{center}\KSECSTitle{보충자료: 표본·상세 모형과 수치 검증}\end{center}
+본문의 핵심 결과를 뒷받침하는 세부 집계와 보조 그림을 수록한다. 이 파일은 본문과 분리된 보충자료다. 공개 재실행은 균형패널의 분산 보정과 DML 재구현에 한정하며, 그 밖의 표는 기존 통합분석의 보존 결과다. 공개 재구현은 이전 원고의 원래 DML 실행 코드를 복원한 것이 아니다.\Fcite{publicrepo}
+\section*{S1. 표본과 기술통계}
+VIND28의 장기·공통·단기 표본은 누적 축소 단계가 아니라 서로 다른 응답 조건을 뜻한다. 재정 지표는 비가중 지방정부 기술통계이며 개별 아동에 대한 지출이나 집행의 질을 직접 측정하지 않는다.
+
+\begin{table}[!htbp]\centering
+\caption{전국 분류에서 VIND28 연결표본까지의 흐름}\label{tab:3}
+\KSECSTableFont
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\textbf{표본 구분} & \textbf{고비중} & \textbf{비교} & \textbf{합계}\\\midrule
+
+전국 기초분류 & 73 & 217 & 290\\
+하위기관 비율 보고 도시 & 2 & 0 & 2\\
+이진 비교 가능 모집단 & 71 & 217 & 288\\
+장기 응답 이력 불완전 & 20 & 77 & 97\\
+장기패널(2024년 제외) & 51 & 140 & 191\\
+2024년 포함 공통표본 & 51 & 139 & 190\\
+2025·2026년 단기표본 & 68 & 195 & 263\\
+\bottomrule
+\end{tabular*}
+\par\smallskip{\footnotesize\raggedright 주: 장기패널은 2018–2023·2025–2026년 전 시점에 유효 응답이 있는 191개 지역이며, 단기표본은 2025·2026년 두 해 모두 유효한 263개 지역이다. 2024년까지 포함한 190개는 장기패널의 공통표본일 뿐, 단기표본이 그다음 단계의 누적 표본을 뜻하지는 않는다. 출처: 공식 원자료 및 기초 인구분류 집계.\par}
+\end{table}
+
+\begin{table}[!htbp]\centering
+\caption{전국 290개 지방정부의 추가 지표 기술통계}\label{tab:fiscaldesc}
+\KSECSTableFont
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\textbf{지표} & \textbf{N} & \textbf{평균} & \textbf{표준편차} & \textbf{중앙값}\\\midrule
+
+아동·청소년 복지 순지출 & 290 & 2962 & 1021 & 2917\\
+개인·가족복지 순지출 & 290 & 5334 & 1540 & 5262\\
+전체 순운영비 & 290 & 74594 & 7773 & 74135\\
+조세수입 & 290 & 55859 & 5596 & 54835\\
+중위 순소득 & 290 & 299990 & 32567 & 293000\\
+실업률(\%) & 290 & 4.75 & 1.79 & 4.46\\
+지속적 저소득 비율(\%) & 290 & 1.39 & 0.62 & 1.30\\
+\bottomrule
+\end{tabular*}
+\par\smallskip{\footnotesize\raggedright 주: 비가중 지방정부 기술통계. 소득은 SEK, 재정은 SEK/인, 실업 및 저소득은 백분율이다.\par}
+\end{table}
+\FloatBarrier\section*{S2. 조사기간의 상세 진단}
+인접 연도 차분과 양 끝 시점 차분은 관측 간격 및 표본이 다르다. within-between 모형의 K=7과 균형 TWFE의 K=43은 CR1 보정을 달리하므로 같은 지역 내 계수라도 구간 폭은 다르다.
+
+\begin{table}[!htbp]\centering
+\caption{$Q$의 시간척도 및 측정시점 민감도}\label{tab:6}
+\KSECSTableFont
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\textbf{모형·비교} & \textbf{N/G} & \textbf{계수} & \textbf{95\% 구간} & \textbf{p값}\\\midrule
+
+인접 연도 차분 & 82/42 & 4.25 & [\ensuremath{-}2.83, 11.33] & .232\\
+인접 차분·권역×구간 & 82/42 & 4.06 & [\ensuremath{-}4.32, 12.45] & .333\\
+2022–2024년 차분 & 41/41 & 7.74 & [4.42, 11.07] & <.001\\
+양 끝 차분·권역 조정 & 41/41 & 7.43 & [2.31, 12.55] & .0056\\
+전년 말 비중(2023–2024) & 82/41 & 9.78 & [\ensuremath{-}8.35, 27.92] & .282\\
+해당 연도 말 비중(동일 표본) & 82/41 & 5.19 & [\ensuremath{-}8.93, 19.31] & .462\\
+\bottomrule
+\end{tabular*}
+\par\smallskip{\footnotesize\raggedright 주: N/G는 관측치/지방정부 수다. 마지막 두 행의 결과 관측 기간은 2023–2024년이다. 인접 연도 차분은 구간 고정효과와 지방정부 군집 분산을, 양 끝 시점 차분은 HC3 표준오차를 사용했으며, 마지막 두 행은 지방정부·연도 고정효과와 군집 CR1 분산을 적용했다. 단위는 비중 1\%포인트당 일수이며 각 모형의 $t$ 신뢰구간을 제시했다. 추가 진단에 대해서는 다중검정 보정을 적용하지 않았다.\par}
+\end{table}
+
+\begin{table}[!htbp]\centering
+\caption{전국 고정효과 및 균형패널 within-between 추가 추정}\label{tab:hybrid}
+\KSECSTableFont
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\textbf{모형} & \textbf{N/G} & \textbf{계수} & \textbf{95\% 구간} & \textbf{p값}\\\midrule
+
+전국 당해 비중 & 776/218 & -3.11 & [-10.91, 4.69] & 0.432\\
+전국 전년 비중 & 549/199 & -1.55 & [-12.81, 9.71] & 0.786\\
+대도시권 당해 비중 & 169/45 & 5.78 & [-0.92, 12.49] & 0.089\\
+대도시권 전년 비중 & 127/45 & 2.67 & [-9.41, 14.74] & 0.658\\
+균형패널 지역 내 & 120/40 & 6.55 & [1.45, 11.66] & 0.013\\
+균형패널 지역 간 & 120/40 & -0.02 & [-0.33, 0.29] & 0.909\\
+지역 내–지역 간 차이 & 120/40 & 6.57 & [1.44, 11.71] & 0.013\\
+\bottomrule
+\end{tabular*}
+\par\smallskip{\footnotesize\raggedright 주: 비중 1\%p당 일수. 당해 비중은 2022–2025년, 전년 비중은 2023–2025년, $Q$ 분해는 2022–2024년 40개 균형패널 기준이다. 지방정부 군집 $t$ 구간을 적용한 탐색적 검정 결과다.\par}
+\end{table}
+\FloatBarrier\section*{S3. 연결 응답과 전체 로짓 사양}
+전환 건수는 동일 지방정부 코드의 응답 연결 결과다. 로짓의 사양별 표본과 노출 정의가 달라 동일한 인과효과의 반복 추정으로 해석하지 않는다.
+
+\begin{table}[!htbp]\centering
+\caption{동일 지방정부의 연결 응답 코드 전환}\label{tab:8}
+\KSECSTableFont
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+\textbf{표본·기간} & \textbf{집단} & \textbf{$0\to0$} & \textbf{$0\to1$} & \textbf{$1\to0$} & \textbf{$1\to1$} & \textbf{순변화}\\\midrule
+
+191개, 2023\ensuremath{\rightarrow}2025 & 비교집단 & 68 & 33 & 16 & 23 & +17\\
+191개, 2023\ensuremath{\rightarrow}2025 & 고비중 & 16 & 18 & 4 & 13 & +14\\
+191개, 2025\ensuremath{\rightarrow}2026 & 비교집단 & 51 & 33 & 20 & 36 & +13\\
+191개, 2025\ensuremath{\rightarrow}2026 & 고비중 & 14 & 6 & 10 & 21 & \ensuremath{-}4\\
+263개, 2025\ensuremath{\rightarrow}2026 & 비교집단 & 77 & 48 & 25 & 45 & +23\\
+263개, 2025\ensuremath{\rightarrow}2026 & 고비중 & 20 & 13 & 13 & 22 & 0\\
+\bottomrule
+\end{tabular*}
+\par\smallskip{\footnotesize\raggedright 주: 0과 1은 공식 공표된 이진 응답 코드다. 장기표본의 집단별 기관 수는 비교집단 140개·고비중 51개이며, 단기표본은 비교집단 195개·고비중 68개다. 2023\ensuremath{\rightarrow}2025년(2년)과 2025\ensuremath{\rightarrow}2026년(1년)의 관측 간격이 서로 다르다는 점에 유의해야 한다. 출처: 동일 지방정부 식별코드 연결 집계.\par}
+\end{table}
+
+\begin{table}[!htbp]\centering
+\caption{VIND28 로짓의 인구비중 계수와 승산비}\label{tab:logit}
+\KSECSTableFont
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\textbf{모형} & \textbf{N} & \textbf{OR} & \textbf{95\% 구간} & \textbf{p값}\\\midrule
+
+L1 기초 비중 & 274 & 0.964 & [0.776, 1.198] & 0.730\\
+L2 사회경제 조정 & 274 & 0.840 & [0.694, 1.016] & 0.071\\
+L3 사회경제·재정 조정 & 274 & 0.833 & [0.684, 1.015] & 0.068\\
+L4 IFO 지출 대체 & 274 & 0.833 & [0.682, 1.018] & 0.073\\
+L5 현재 비중 대체 & 274 & 0.851 & [0.681, 1.063] & 0.147\\
+L6 고비중 이진 분류 & 274 & 0.943 & [0.512, 1.737] & 0.844\\
+L7 단기 연결 & 263 & 0.841 & [0.676, 1.046] & 0.113\\
+L8 이전 응답 조정 & 263 & 0.796 & [0.635, 0.999] & 0.049\\
+L9 장기 연결 & 191 & 1.006 & [0.721, 1.402] & 0.973\\
+L10 2025년 결과 & 274 & 1.312 & [1.074, 1.603] & 0.010\\
+\bottomrule
+\end{tabular*}
+\par\smallskip{\footnotesize\raggedright 주: L5는 2025년 비중 5\%p, L6은 고비중 여부, 나머지는 2015년 비중 5\%p당 승산비. L10은 2025년 결과로 공변량 구성이 다르다. 21개 주 군집 $t$ 구간을 적용했다.\par}
+\end{table}
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.9\linewidth,height=.38\textheight,keepaspectratio,trim=28bp 12bp 44bp 7bp,clip]{figures/22_logit_foreign_share_robustness.pdf}
+\caption{VIND28 로짓의 사양별 승산비}\label{fig:Slogit}
+\KSECSFigureNote{주: 설명변수·표본이 다른 보존 추정치다. 출처: 기존 VIND28·Kolada 통합분석.}
+\par\vspace{8bp}
+\includegraphics[width=.9\linewidth,height=.30\textheight,keepaspectratio,trim=40bp 16bp 52bp 5bp,clip]{figures/25_pooled_logit_probability_contrasts.pdf}
+\caption{비조정 및 표준화 확률 대비}\label{fig:Spooled}
+\KSECSFigureNote{주: 집단 격차의 변화이며 개혁의 처치효과가 아니다. 출처: 기존 통합분석.}
+\end{figure}
+\FloatBarrier\section*{S4. 전국·말뫼 분포와 관측 단위}
+지도는 일반화된 GeoJSON 경계를 이용한 주제도다. 공식 SCB 정밀 행정경계 또는 공간 가중행렬과 같지 않다. Stockholm·Göteborg의 하위기관 충족 비율을 지방정부 이진값으로 바꾸지 않는다.
+\begin{figure}[!htbp]\centering
+\begin{minipage}[t]{.485\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,height=.36\textheight,keepaspectratio,trim=33bp 3bp 96bp 15bp,clip]{figures/05_V2026.pdf}
+\caption{전국의 2026년 VIND28 응답}\label{fig:Smapv}
+\KSECSFigureNote{주: 결측·비교 제외를 별도 표시한다. 출처: VIND28·일반화 경계.}
+\end{minipage}\hfill
+\begin{minipage}[t]{.485\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,height=.36\textheight,keepaspectratio,trim=33bp 3bp 104bp 15bp,clip]{figures/11_N33016_2025.pdf}
+\caption{2025년 주민 1인당 아동복지 순지출}\label{fig:Scost}
+\KSECSFigureNote{주: 결산 순지출, SEK/인. 출처: Kolada N33016·일반화 경계.}
+\end{minipage}
+\end{figure}
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.9\linewidth,height=.37\textheight,keepaspectratio,trim=33bp 3bp 89bp 15bp,clip]{figures/06_transcat.pdf}
+\caption{2025–2026년 전국 VIND28 응답 전환}\label{fig:Strans}
+\KSECSFigureNote{주: 응답 코드 전환이며 실제 절차의 신설·폐지 시점은 아니다. 출처: VIND28 연결자료.}
+\par\vspace{8bp}
+\includegraphics[width=.9\linewidth,height=.32\textheight,keepaspectratio,trim=40bp 8bp 39bp 8bp,clip]{figures/20_correlations_V2026.pdf}
+\caption{VIND28과 사회경제·재정 지표의 상관}\label{fig:Scorr}
+\KSECSFigureNote{주: 변수쌍별 완전사례 표본이다. 출처: 기존 통합자료, 탐색적 집계.}
+\end{figure}
+
+\begin{table}[!htbp]\centering
+\caption{세 중심도시의 공개 VIND28 값}\label{tab:B1}
+\KSECSTableFont
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrl@{}}
+\toprule
+\textbf{도시} & \textbf{2023} & \textbf{2025} & \textbf{2026} & \textbf{단위}\\\midrule
+
+Stockholm & 50.00 & 50.00 & 72.73 & 하위기관 충족률(\%)\\
+Göteborg & 75.00 & 100.00 & 0.00 & 하위기관 충족률(\%)\\
+Malmö & 0 & 1 & 1 & 지방정부 이진값\\
+\bottomrule
+\end{tabular*}
+\par\smallskip{\footnotesize\raggedright 주: 행별 보고 단위가 다르므로 단순 평균을 산출하거나 비율을 임의로 이진화하지 않는다. 0\%는 응답한 하위기관 중 충족 비율을 뜻할 뿐 실제 교육지원의 전면 부재를 의미하지 않는다. 또한 세 도시 모두 고비중 집단에 속하므로 이들만으로는 집단 간 이중차분(DID)을 구성할 수 없으며, 엄밀한 비교를 위해서는 하위기관 분모와 조직 개편, 무응답 이력이 함께 파악되어야 한다.\par}
+\end{table}
+
+\begin{table}[!htbp]\centering
+\caption{말뫼 대도시권 12개 지방정부의 VIND28과 결산}\label{tab:malmo}
+\KSECSTableFont
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\textbf{지방정부} & \textbf{2025} & \textbf{2026} & \textbf{아동복지비} & \textbf{순운영비} & \textbf{조세수입}\\\midrule
+
+Staffanstorp & 1 & 1 & 1,979 & 63,350 & 53,980\\
+Burlöv & 0 & 0 & 2,518 & 66,650 & 46,690\\
+Vellinge & 1 & 1 & 1,342 & 59,870 & 65,030\\
+Kävlinge & 0 & 0 & 1,460 & 60,180 & 55,850\\
+Lomma & 미관측 & 1 & 862 & 67,220 & 71,630\\
+Svedala & 0 & 0 & 1,377 & 65,500 & 53,780\\
+Skurup & 1 & 1 & 2,028 & 62,960 & 50,310\\
+Höör & 0 & 1 & 1,717 & 66,430 & 54,810\\
+Malmö & 1 & 1 & 4,638 & 70,100 & 51,440\\
+Lund & 1 & 0 & 1,797 & 65,490 & 57,150\\
+Eslöv & 1 & 1 & 2,540 & 72,620 & 51,140\\
+Trelleborg & 0 & 1 & 2,575 & 69,900 & 50,770\\
+\bottomrule
+\end{tabular*}
+\par\smallskip{\footnotesize\raggedright 주: 재정은 2025년 SEK/인, 응답 1=충족, 0=비충족. Lomma의 2025년 응답은 결측.\par}
+\end{table}
+\begin{figure}[!htbp]\centering
+\begin{minipage}[t]{.485\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,height=.30\textheight,keepaspectratio,trim=33bp 3bp 108bp 15bp,clip]{figures/16_V2026_Malmo.pdf}
+\caption{말뫼 대도시권의 VIND28}\label{fig:SMalmoV}
+\KSECSFigureNote{주: 2026년 응답. 출처: VIND28·일반화 경계.}
+\end{minipage}\hfill
+\begin{minipage}[t]{.485\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,height=.30\textheight,keepaspectratio,trim=33bp 3bp 104bp 15bp,clip]{figures/17_N33016_2025_Malmo.pdf}
+\caption{말뫼 대도시권의 아동복지 순지출}\label{fig:SMalmoF}
+\KSECSFigureNote{주: 2025년 SEK/인. 출처: Kolada·일반화 경계.}
+\end{minipage}
+\end{figure}
+
+\begin{table}[!htbp]\centering
+\caption{전국 대표점 5-최근접 이웃 공간 자기상관}\label{tab:moran}
+\KSECSTableFont
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\textbf{변수} & \textbf{N} & \textbf{Moran $I$} & \textbf{순열 p값}\\\midrule
+
+V2025 & 274 & -0.028 & 0.496\\
+V2026 & 274 & 0.014 & 0.624\\
+M2015 & 290 & 0.376 & 0.001\\
+M2024 & 290 & 0.422 & 0.001\\
+U2024 & 195 & -0.040 & 0.439\\
+\bottomrule
+\end{tabular*}
+\par\smallskip{\footnotesize\raggedright 주: Haversine 거리, 방향성 5-NN, 행 표준화, 999회 순열검정 기반의 비보정 탐색 통계이며 경계 인접성이나 회귀 잔차의 공간 검정은 아니다.\par}
+\end{table}
+\FloatBarrier\section*{S5. 공개 DML의 분할 민감도와 계산 범위}
+공개 재구현의 주 추정 3개를 동일 라이브러리 버전으로 재학습한 결과, 저장된 추정치·표준오차·구간과 1e-8\%포인트 이내에서 일치했다. 저장한 표본 외 예측으로 점수와 주 군집 분산을 독립적으로 계산하고, 상수 보조예측이 단순 집단 변화 차이로 환원되는지도 검사했다.
+
+다음은 공개 저장소의 고정된 주 분할 10개에 대한 진단이다. 이번에는 10개 설정을 새로 학습하지 않고 저장된 영향함수에서 군집 표준오차를 재계산했다. 분할 빈도는 독립 검정의 유의 확률이 아니며 다중검정 보정을 적용하지 않았다.
+\begin{table}[!htbp]\centering
+\caption{공개된 주 분할 진단 10개의 범위}\label{tab:Sfold}
+\KSECSTableFont\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}\toprule
+\textbf{기간} & \textbf{최솟값} & \textbf{최댓값} & \textbf{p<.05/10}\\\midrule
+2023–2025 & 5.79 & 24.92 & 2\\
+2023–2026 & -24.14 & 1.12 & 0\\
+2025–2026 & -31.50 & -17.96 & 8\\
+\bottomrule\end{tabular*}
+\par\smallskip{\footnotesize\raggedright 주: 단위는 \%포인트. 학습기 난수는 고정하고 주 배정만 바꾼 공개 진단이다. 출처: 공개 second\_audit\_oof 및 models 파일, 군집 분산 재계산.\par}
+\end{table}
+
+자료 스냅샷은 commit \texttt{68b90a341d4e}다. 파일별 Git blob SHA와 SHA256, 입력 전후 해시, 실행 명령, 시드 및 검증 결과는 동봉 audit/ 기록에 있다. 원래 보고된 DML 수치를 산출한 실행 코드는 확인되지 않아 해당 수치를 새 추정치와 섞어 사용하지 않았다. 2026년 11월 26일 재정 통합분석은 공개 트리에서 데이터·코드가 확인되지 않았으며 본문의 재실행 범위에 포함하지 않았다.
+
+\FloatBarrier\section*{S6. 2024년 대도시권 51개 지방정부 관측값}
+아래 조사일수는 0–20세 일반 사회복지 조사, $Q$는 스웨덴 출생 0–17세 아동 중 양부모 해외 출생 비중이다. 미관측은 조사기간이 0일이라는 뜻이 아니다.
+
+\begingroup\KSECSTableFont
+\begin{longtable}{@{}lllrr@{}}
+\caption{2024년 지방정부별 평균 조사기간과 양부모 해외 출생 비중}\label{tab:A1}\\
+\toprule
+\textbf{코드} & \textbf{지방정부} & \textbf{대도시권} & \textbf{조사일수} & \textbf{$Q$(\%)}\\\midrule
+\endfirsthead
+\multicolumn{5}{l}{\footnotesize 표 \thetable\ (계속)}\\
+\toprule
+\textbf{코드} & \textbf{지방정부} & \textbf{대도시권} & \textbf{조사일수} & \textbf{$Q$(\%)}\\\midrule
+\endhead
+\bottomrule\endfoot
+0114 & Upplands Väsby & 스톡홀름 & 미관측 & 37.85\\
+0115 & Vallentuna & 스톡홀름 & 95.0 & 10.60\\
+0117 & Österåker & 스톡홀름 & 86.0 & 12.43\\
+0120 & Värmdö & 스톡홀름 & 125.0 & 6.44\\
+0123 & Järfälla & 스톡홀름 & 105.0 & 39.20\\
+0125 & Ekerö & 스톡홀름 & 96.0 & 7.14\\
+0126 & Huddinge & 스톡홀름 & 미관측 & 27.47\\
+0127 & Botkyrka & 스톡홀름 & 미관측 & 46.94\\
+0128 & Salem & 스톡홀름 & 103.0 & 23.03\\
+0136 & Haninge & 스톡홀름 & 127.0 & 27.80\\
+0138 & Tyresö & 스톡홀름 & 108.0 & 10.82\\
+0139 & Upplands-Bro & 스톡홀름 & 100.0 & 37.29\\
+0140 & Nykvarn & 스톡홀름 & 137.0 & 10.28\\
+0160 & Täby & 스톡홀름 & 미관측 & 13.40\\
+0162 & Danderyd & 스톡홀름 & 106.0 & 6.77\\
+0163 & Sollentuna & 스톡홀름 & 102.0 & 25.01\\
+0180 & Stockholm & 스톡홀름 & 120.4 & 21.83\\
+0181 & Södertälje & 스톡홀름 & 90.0 & 46.41\\
+0182 & Nacka & 스톡홀름 & 90.0 & 13.04\\
+0183 & Sundbyberg & 스톡홀름 & 100.0 & 33.01\\
+0184 & Solna & 스톡홀름 & 97.0 & 26.11\\
+0186 & Lidingö & 스톡홀름 & 110.0 & 9.44\\
+0187 & Vaxholm & 스톡홀름 & 89.0 & 3.60\\
+0188 & Norrtälje & 스톡홀름 & 99.0 & 10.31\\
+0191 & Sigtuna & 스톡홀름 & 89.0 & 41.94\\
+0192 & Nynäshamn & 스톡홀름 & 101.0 & 20.93\\
+1230 & Staffanstorp & 말뫼 & 117.0 & 15.47\\
+1231 & Burlöv & 말뫼 & 104.0 & 40.02\\
+1233 & Vellinge & 말뫼 & 미관측 & 4.30\\
+1261 & Kävlinge & 말뫼 & 99.0 & 7.70\\
+1262 & Lomma & 말뫼 & 105.0 & 4.67\\
+1263 & Svedala & 말뫼 & 102.0 & 11.26\\
+1264 & Skurup & 말뫼 & 75.0 & 11.13\\
+1267 & Höör & 말뫼 & 114.0 & 6.60\\
+1280 & Malmö & 말뫼 & 100.0 & 39.71\\
+1281 & Lund & 말뫼 & 112.5 & 18.82\\
+1285 & Eslöv & 말뫼 & 109.0 & 20.14\\
+1287 & Trelleborg & 말뫼 & 106.0 & 17.20\\
+1384 & Kungsbacka & 예테보리 & 93.0 & 4.34\\
+1401 & Härryda & 예테보리 & 97.0 & 8.46\\
+1402 & Partille & 예테보리 & 84.0 & 15.64\\
+1407 & Öckerö & 예테보리 & 112.0 & 1.90\\
+1415 & Stenungsund & 예테보리 & 102.0 & 7.80\\
+1419 & Tjörn & 예테보리 & 67.0 & 4.92\\
+1440 & Ale & 예테보리 & 미관측 & 18.23\\
+1441 & Lerum & 예테보리 & 96.0 & 6.64\\
+1462 & Lilla Edet & 예테보리 & 95.0 & 17.42\\
+1480 & Göteborg & 예테보리 & 미관측 & 29.99\\
+1481 & Mölndal & 예테보리 & 75.0 & 16.12\\
+1482 & Kungälv & 예테보리 & 89.0 & 8.38\\
+1489 & Alingsås & 예테보리 & 102.0 & 9.52\\
+\end{longtable}\endgroup
+\par\smallskip{\footnotesize\raggedright 주: 양부모 비중의 분모는 스웨덴 출생 0–17세 아동이다. 조사일수는 일반 0–20세 조사에 대한 값이다. 미관측은 조사기간이 0일이라는 뜻이 아니다. 인구배경은 51개 지방정부에서 모두 관측되었다. 출처: SCB·Kolada 공식자료.\par}
+\FloatBarrier\end{document}

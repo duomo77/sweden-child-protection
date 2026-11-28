@@ -1,0 +1,170 @@
+{
+  "repository": "duomo77/2ndbrainforsocialscience",
+  "commit": "68b90a341d4ec91bdf26cd0ed9759bfc45170573",
+  "assertion_tested": "Public DML reconstruction matches archived results; FE and hybrid CI difference equals CR1 parameter-count correction on the same 120 rows",
+  "within": {
+    "TWFE": {
+      "n": 120,
+      "k": 43,
+      "groups": 40,
+      "beta": 6.554615020979,
+      "se": 3.0581754638112204,
+      "lo": 0.36887127844883594,
+      "hi": 12.740358763509164,
+      "p": 0.038383281657411644,
+      "cr1_correction": 1.585081585081585,
+      "cr0_variance": 5.900287565945106,
+      "formula": "U33401_days ~ q + C(municipality_code) + C(year)"
+    },
+    "hybrid_within": {
+      "n": 120,
+      "k": 7,
+      "groups": 40,
+      "beta": 6.554615020978723,
+      "se": 2.524460271578968,
+      "lo": 1.44841215166241,
+      "hi": 11.660817890295036,
+      "p": 0.01321429043994632,
+      "cr1_correction": 1.080099841161788,
+      "cr0_variance": 5.90028756593989,
+      "formula": "U33401_days ~ q_within + q_bar + C(year) + C(metro)"
+    },
+    "hybrid_between": {
+      "beta": -0.017626770730526403,
+      "se": 0.15347523952258432,
+      "lo": -0.3280597441633246,
+      "hi": 0.29280620270227187,
+      "p": 0.9091525823981516
+    },
+    "se_ratio": 1.2114175446692337
+  },
+  "dml": [
+    {
+      "estimate_pp": 9.243960092215541,
+      "se_pp": 12.190094921909909,
+      "lo_pp": -16.184132333589417,
+      "hi_pp": 34.6720525180205,
+      "p_value": 0.45710469251570707,
+      "n": 191,
+      "counties": 21,
+      "control_ess": 54.788861975349256,
+      "ps_min": 0.05,
+      "ps_max": 0.8045908421809727,
+      "max_normalized_control_weight": 0.07051140628049209,
+      "period": "2025-2023",
+      "method": "DML-DID",
+      "learner": "rf",
+      "seed": 20261106,
+      "clip": 0.05,
+      "income": "DispInkInkl",
+      "clipped_n": 21,
+      "ps_brier": 0.17424335430573418,
+      "control_change_rmse": 0.6023169309964077
+    },
+    {
+      "estimate_pp": -11.207644222045253,
+      "se_pp": 11.801599891714194,
+      "lo_pp": -35.825350215417515,
+      "hi_pp": 13.410061771327008,
+      "p_value": 0.35361477100624383,
+      "n": 191,
+      "counties": 21,
+      "control_ess": 54.788861975349256,
+      "ps_min": 0.05,
+      "ps_max": 0.8045908421809727,
+      "max_normalized_control_weight": 0.07051140628049209,
+      "period": "2026-2023",
+      "method": "DML-DID",
+      "learner": "rf",
+      "seed": 20261106,
+      "clip": 0.05,
+      "income": "DispInkInkl",
+      "clipped_n": 21,
+      "ps_brier": 0.17424335430573418,
+      "control_change_rmse": 0.6085302426014706
+    },
+    {
+      "estimate_pp": -18.432645437046446,
+      "se_pp": 10.380960339708038,
+      "lo_pp": -40.08694925319375,
+      "hi_pp": 3.2216583791008615,
+      "p_value": 0.09101498812390643,
+      "n": 191,
+      "counties": 21,
+      "control_ess": 54.788861975349256,
+      "ps_min": 0.05,
+      "ps_max": 0.8045908421809727,
+      "max_normalized_control_weight": 0.07051140628049209,
+      "period": "2026-2025",
+      "method": "DML-DID",
+      "learner": "rf",
+      "seed": 20261106,
+      "clip": 0.05,
+      "income": "DispInkInkl",
+      "clipped_n": 21,
+      "ps_brier": 0.17424335430573418,
+      "control_change_rmse": 0.6517260873054541
+    }
+  ],
+  "dml_average": {
+    "estimate_pp": -0.981842064914856,
+    "se_pp": 10.972083527259601,
+    "lo_pp": -23.869207243125988,
+    "hi_pp": 21.905523113296276,
+    "p_value": 0.9295861670661372,
+    "n": 191,
+    "counties": 21,
+    "definition": "Equal-weight average of the 2025-2023 and 2026-2023 estimates; average influence function; not a newly tuned fit"
+  },
+  "fold_only_diagnostic": [
+    {
+      "period": "2025-2023",
+      "n": 10,
+      "minimum_pp": 5.79029884983049,
+      "maximum_pp": 24.91698362222579,
+      "p_below_05": 2,
+      "retrained_in_this_run": false,
+      "archived_oof_inference_recomputed": true
+    },
+    {
+      "period": "2026-2023",
+      "n": 10,
+      "minimum_pp": -24.136700433726936,
+      "maximum_pp": 1.12303512831929,
+      "p_below_05": 0,
+      "retrained_in_this_run": false,
+      "archived_oof_inference_recomputed": true
+    },
+    {
+      "period": "2026-2025",
+      "n": 10,
+      "minimum_pp": -31.503232965507504,
+      "maximum_pp": -17.963632476166406,
+      "p_below_05": 8,
+      "retrained_in_this_run": false,
+      "archived_oof_inference_recomputed": true
+    }
+  ],
+  "legacy": {
+    "mean_of_reported_18_10_and_minus8_36": 4.870000000000001,
+    "reported_average": 4.7,
+    "original_legacy_code_located": false
+  },
+  "checks": [
+    "120 rows / 40 municipalities",
+    "191 rows / 51 high / 21 counties",
+    "Matrix sandwich equals statsmodels",
+    "Identical within coefficient and CR0 variance",
+    "SE ratio equals sqrt((N-K_hybrid)/(N-K_FE))",
+    "Public code retraining agrees with archived DML estimates and SEs to 1e-8 pp",
+    "Held-out score and clustered variance independently recomputed",
+    "Constant nuisances reduce to simple contrast",
+    "Average estimator uses common-row average influence functions"
+  ],
+  "non_claims": [
+    "No exact reproduction of the legacy 18.10/-8.36/-26.46 estimates",
+    "No causal treatment-effect identification",
+    "2026-11-26 national fiscal-logit code/data absent from examined public tree",
+    "No universal robustness statement from 10 archived fold allocations"
+  ]
+}

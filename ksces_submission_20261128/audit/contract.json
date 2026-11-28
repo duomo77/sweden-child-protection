@@ -1,0 +1,76 @@
+{
+  "claim_id": "C_PUBLIC_NUMERICAL_RECHECK",
+  "mathematics": {
+    "assertion_tested": "Reproduce three archived public DML reconstruction estimates and SEs; explain within-slope CI difference by CR1 K correction on a fixed balanced panel",
+    "coefficient_domain": "IEEE float64; absolute tolerance 1e-8 percentage points / 1e-7 matrix entries",
+    "conventions": "40-municipality 2022-2024 balanced panel; 191-municipality long VIND28 panel; municipality or county clusters as specified",
+    "inputs": [
+      "Public snapshot commit 68b90a341d4ec91bdf26cd0ed9759bfc45170573",
+      "audit/recheck_numbers.py",
+      "audit/public_repo/sweden-child-protection/data/metro_51_panel.csv",
+      "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/analysis.py",
+      "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/fetch.py",
+      "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/data/municipality_analysis_wide.csv",
+      "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/dml_main.csv",
+      "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_oof.csv",
+      "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_models.csv"
+    ],
+    "bounds": {
+      "balanced_rows": 120,
+      "municipalities": 40,
+      "VIND28_rows": 191,
+      "high_share": 51,
+      "counties": 21,
+      "DML_periods": 3,
+      "folds": 5,
+      "trees": 300,
+      "archived_fold_only_allocations": 10
+    },
+    "non_claims": [
+      "No reproduction of unavailable legacy DML implementation",
+      "No causal identification",
+      "No re-estimation of the later national fiscal logit"
+    ]
+  },
+  "execution_artifacts": [
+    "audit/recheck_numbers.py",
+    "audit/public_repo/sweden-child-protection/data/metro_51_panel.csv",
+    "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/analysis.py",
+    "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/fetch.py",
+    "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/data/municipality_analysis_wide.csv",
+    "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/dml_main.csv",
+    "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_oof.csv",
+    "audit/public_repo/sweden-child-protection/integrated_latex_20261118/reproduction/results/second_audit_models.csv"
+  ],
+  "software": [
+    {
+      "name": "Python",
+      "version": "3.12.14"
+    },
+    {
+      "name": "numpy",
+      "version": "2.3.5"
+    },
+    {
+      "name": "pandas",
+      "version": "2.3.3"
+    },
+    {
+      "name": "scipy",
+      "version": "1.16.3"
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.6.1"
+    },
+    {
+      "name": "statsmodels",
+      "version": "0.14.6"
+    }
+  ],
+  "randomness": {
+    "used": true,
+    "generator": "numpy.default_rng for county folds; scikit-learn RandomState for forests",
+    "seed": 20261106
+  }
+}

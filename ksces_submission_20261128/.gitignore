@@ -1,0 +1,8 @@
+*.aux
+*.out
+*.log
+__pycache__/
+audit/.venv/
+audit/reruns/
+audit/render*/
+audit/clean_bundle/
