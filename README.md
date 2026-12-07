@@ -1,10 +1,19 @@
 # 스웨덴 대도시권 아동보호 행정 연구
 
-스웨덴 51개 대도시권 지방정부의 공식 자료를 확보·검증하고, 이주배경 인구구성과 사회복지 조사기간을 분석한 재현 패키지와 한국어 정책논문 초안입니다.
+스웨덴 51개 대도시권 및 전국 290개 지방정부의 공식 자료를 확보·검증하고, 이주배경 인구구성과 아동복지 행정지표(조사기간 U33401·U33402, 교육보장 서면절차 VIND28)를 분석한 재현 패키지와 한국어 학술논문입니다.
 
-## 최신 『유럽연구』 투고판 — 2026-11-28
+## 최신 『유럽연구』 3차 개정판 (`ksces_revision_20261207_v3`) — 2026-12-07
 
-- **[19쪽 본문 PDF](ksces_submission_20261128/main.pdf)**: 핵심 표 14개·그림 2개, 학회 각주 인용. 국·영문 요약과 참고문헌 포함.
+- **[26쪽 본문 PDF](ksces_revision_20261207_v3/main.pdf)** · [편집용 `main.tex`](ksces_revision_20261207_v3/main.tex) · [학회 서식 `preamble.tex`](ksces_revision_20261207_v3/preamble.tex)
+- **[11쪽 통합 보충자료 PDF](ksces_revision_20261207_v3/supplement.pdf)** · [`supplement.tex`](ksces_revision_20261207_v3/supplement.tex) (5대 방법론 보완 표 S1–S11·그림 S1 + 전국·말뫼 공간 아틀라스 그림 S2–S8 + 대도시권 51개 전수표 S12 통합)
+- **[5대 심사 크리틱 대응 및 수치 검증 로그](ksces_revision_20261207_v3/CRITIQUE_AND_REVISION_LOG_20261207.md)** · [v3 재현·컴파일 안내](ksces_revision_20261207_v3/README.md) · [연구 요약 노트](RESEARCH_NOTE_KO.md)
+
+기존 `ksces_revision_20261128_v2`를 토대로 5대 핵심 크리틱을 공식 원자료(Kolada API v3, SCB TAB4824 2015·2021–2024년, Socialstyrelsen 2026-6-10349) 재추출 및 신규 계량 진단으로 전면 보완했습니다: (1) 사례 1 대도시권 미보고 7곳 MNAR 선택 경계·120일 지연 스트레스 검정 및 사례 2 스톡홀름·예테보리 포함 Papke–Wooldridge 포괄 분수로짓(`N=276`), (2) 대도시권 중앙값(U33402) Pop20 WLS(`+6.56`일, `p=.0046`, LOO 43/43 유의)와 평균(U33401) 괴리의 스톡홀름 우측꼬리 왜도(`-2.94`일, `p=.048`) 해명, (3) 2015년 사전공변량·2024년 동시대 로짓 분리, 2021–2023년 말 전년도 시차(`t-1`) 완전 3개년 패널 정합, VIND28 24개월 주기상 만료 불가 1년 이탈률(`0→1→0`, **44.83%**) 측정 잡음 검정, (4) SoL 법정 4개월(120일) 상한 검정 및 사례 2 아동 이주배경 비중(`F, Q`) 정합, (5) 스웨덴 재정형평화 조건을 명시한 한국 정책 시사점 정비 및 191 대 190 표본 차이(`Söderköping`, 0582) 특정. 이전 판본(`ksces_revision_20261128_v2/`, `ksces_submission_20261128/`, `integrated_latex_20261118/`, `paper/`)과 원자료는 모두 그대로 보존합니다.
+
+## 이전 『유럽연구』 2차 개정판 및 1차 투고판 — 2026-11-28
+
+- **[2차 개정판 (`ksces_revision_20261128_v2/main.pdf`)](ksces_revision_20261128_v2/main.pdf)** · [수정 대응표](ksces_revision_20261128_v2/Sweden_Paper_Revision_Report.md) · [안내](ksces_revision_20261128_v2/README.md)
+- **[19쪽 1차 투고본 PDF](ksces_submission_20261128/main.pdf)**: 핵심 표 14개·그림 2개, 학회 각주 인용. 국·영문 요약과 참고문헌 포함.
 - [편집용 main.tex](ksces_submission_20261128/main.tex) · [Overleaf용 전체 소스 ZIP](ksces_submission_20261128/source_bundle.zip)
 - [10쪽 보충자료](ksces_submission_20261128/supplement.pdf) · [수치 재검증·편집 보고서](ksces_submission_20261128/verification_report.pdf)
 - [계산 결과와 재현 범위](ksces_submission_20261128/README.md) · [해시·실행 명령·버전 기록](ksces_submission_20261128/audit/runs/recheck-001/manifest.json)

@@ -1,0 +1,76 @@
+% 한국유럽학회 『유럽연구』 원고 집필방식의 LaTeX 근사 서식
+% 공식 규정: https://ksces.or.kr/homepage/custom/rules4 (2026-11-26 확인)
+% XeLaTeX. HWP와 XeTeX의 자간·장평 및 조판 엔진은 완전히 동일하지 않음.
+\RequirePackage{fix-cm}
+\documentclass[10pt,a4paper]{article}
+\usepackage[a4paper,left=45mm,right=45mm,top=48mm,bottom=49mm,
+ headheight=12bp,headsep=\dimexpr33mm-12bp\relax,footskip=0pt]{geometry}
+\usepackage{fontspec}
+\usepackage{kotex}
+% HWP 포인트는 1/72인치(bp). 글꼴 미설치 시 대체 서체를 사용.
+\defaultfontfeatures{Ligatures=TeX}
+% 원래 대체 글꼴을 fonts/에 동봉해 운영체제별 글꼴 차이를 방지한다.
+% 기존 로컬 검증본과 동일한 대체 글꼴을 사용한다.
+\setmainfont{LiberationSerif}[
+ Path=fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,
+ ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic,FakeStretch=.95,LetterSpace=-7]
+\setmainhangulfont{NanumMyeongjo}[
+ Path=fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,
+ FakeStretch=.95,LetterSpace=-7,AutoFakeSlant=.15]
+\newhangulfontfamily\KSECSBoldGothic{NanumGothic}[
+ Path=fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,
+ FakeStretch=.95,LetterSpace=-7]
+\let\KSECSMediumGothic\KSECSBoldGothic
+\newcommand\KSECSHeavyMyeongjo{\rmfamily\bfseries}
+\usepackage{amsmath,amssymb,booktabs,longtable,array,graphicx,needspace,caption}
+\usepackage{titlesec}
+\usepackage[hang]{footmisc}
+\usepackage[hidelinks,unicode,bookmarks=false]{hyperref}
+% microtype 제거: XeLaTeX의 추가 문자 돌출 처리 생략.
+\makeatletter
+\renewcommand\normalsize{\@setfontsize\normalsize{10.5bp}{18.3bp}%
+ \abovedisplayskip 7bp plus 2bp minus 2bp\belowdisplayskip 7bp plus 2bp minus 2bp%
+ \abovedisplayshortskip 3bp plus 2bp\belowdisplayshortskip 5bp plus 2bp minus 2bp%
+ \let\@listi\@listI}
+\renewcommand\small{\@setfontsize\small{9bp}{13bp}}
+\renewcommand\footnotesize{\@setfontsize\footnotesize{8.5bp}{12bp}}
+\makeatother
+\AtBeginDocument{\normalsize}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\titleformat{\section}[block]{\KSECSHeavyMyeongjo\bfseries\fontsize{13bp}{18.3bp}\selectfont}{\Roman{section}.}{.5em}{}
+\titleformat{\subsection}[block]{\KSECSBoldGothic\bfseries\fontsize{10.5bp}{18.3bp}\selectfont}{\arabic{subsection}.}{.5em}{}
+\titleformat{\subsubsection}[block]{\KSECSMediumGothic\mdseries\fontsize{10.5bp}{18.3bp}\selectfont}{\arabic{subsubsection})}{.5em}{}
+\titlespacing*{\section}{0pt}{12bp}{6bp}
+\titlespacing*{\subsection}{0pt}{9bp}{3bp}
+\titlespacing*{\subsubsection}{0pt}{6bp}{2bp}
+\setcounter{secnumdepth}{3}
+\renewcommand\thesubsection{\arabic{subsection}}
+\renewcommand\thesubsubsection{\arabic{subsubsection}}
+\setlength{\footnotemargin}{13bp}
+\setlength{\footnotesep}{8bp}
+\renewcommand\footnotelayout{\footnotesize}
+\renewenvironment{quote}{\list{}{\leftmargin15bp\rightmargin15bp}\item\relax\fontsize{9bp}{13bp}\selectfont}{\endlist}
+\makeatletter
+\def\ps@ksces{\let\@mkboth\@gobbletwo\def\@oddhead{\hfil\small\thepage}\let\@evenhead\@oddhead\let\@oddfoot\@empty\let\@evenfoot\@empty}
+\let\ps@plain\ps@ksces
+\makeatother
+\pagestyle{ksces}
+% 120 mm 판면: 표의 자연 너비와 수치 정렬을 유지하고 셀 줄바꿈을 방지한다.
+\setlength{\tabcolsep}{4bp}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\LTpre}{5bp}
+\setlength{\LTpost}{3bp}
+\setlength{\LTcapwidth}{\textwidth}
+\renewcommand{\tablename}{표}
+\renewcommand{\figurename}{그림}
+\DeclareCaptionLabelFormat{ksces}{\textless#1~#2\textgreater}
+\captionsetup{labelformat=ksces,labelsep=space,font=small,labelfont=bf,skip=4bp}
+\newcommand{\KSECSTitle}[1]{{\KSECSHeavyMyeongjo\bfseries\fontsize{15bp}{21bp}\selectfont #1\par}}
+\newcommand{\KSECSSubtitle}[1]{{\fontsize{11bp}{16bp}\selectfont #1\par}}
+\setlength{\LTleft}{\fill}
+\setlength{\LTright}{\fill}
+\newcommand{\KSECSTableFont}{\fontsize{9bp}{12bp}\selectfont}
+\newcommand{\KSECSFigureNote}[1]{\par\vspace{3bp}{\footnotesize\raggedright #1\par}}

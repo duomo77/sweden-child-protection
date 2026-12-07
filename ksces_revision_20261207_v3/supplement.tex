@@ -1,0 +1,404 @@
+% !TeX program = xelatex
+% 한국유럽학회 『유럽연구』 3차 개정 온라인 보충자료 (2026-12-07 v3)
+% 5대 방법론 보완 진단(표 S1–S11, 그림 S1) + 기존 공간 주제도·확률 대비 아틀라스(그림 S2–S8) + 대도시권 51개 전수 관측표(표 S12) 통합본.
+\input{preamble.tex}
+\usepackage{tabularx}
+\usepackage{placeins}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theHtable}{S\arabic{table}}
+\renewcommand{\theHfigure}{S\arabic{figure}}
+\renewcommand{\topfraction}{.90}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.10}
+\renewcommand{\floatpagefraction}{.65}
+\setlength{\textfloatsep}{10bp plus 2bp minus 2bp}
+\titleformat{\section}[block]{\KSECSHeavyMyeongjo\bfseries\fontsize{12bp}{17bp}\selectfont}{S\arabic{section}.}{.5em}{}
+\hypersetup{
+  pdftitle={온라인 보충자료: 이주배경 인구가 많으면 아동복지 행정도 취약할까?},
+  pdfsubject={표본 흐름, 측정 동등성, MNAR 경계, 응답변동성, 포괄 분수로짓 및 공간 아틀라스}
+}
+
+\begin{document}
+
+\begin{center}
+\KSECSTitle{온라인 보충자료}
+\vspace{.55em}
+\KSECSSubtitle{이주배경 인구가 많으면 아동복지 행정도 취약할까?:\\
+표본 흐름, 측정 동등성 검증, MNAR 경계, 세부 실증 진단 및 공간 아틀라스}
+\end{center}
+
+\vspace{4bp}
+\noindent 이 보충자료는 본문(「이주배경 인구가 많으면 아동복지 행정도 취약할까?: 스웨덴 지방정부의 조사기간과 교육보장 서면절차 비교」)의 핵심 결과와 5대 방법론 보완 검증(사례 1 MNAR 선택 경계, 2015년 횡단면 BH 검산표, 평균–중앙값 우측꼬리 궤적, 사례 2 24개월 주기 응답변동성 진단, 스톡홀름·예테보리 포괄 분수로짓 및 아동비중 정합 모형), 그리고 기존 통합 분석의 전국·말뫼 공간 주제도 아틀라스와 대도시권 51개 지방정부 전수 관측표를 통합 수록한다.
+
+% =========================================================================
+\section{표본 흐름, 기술통계 및 측정 동등성 검증}
+% =========================================================================
+
+\begin{table}[!htbp]\centering
+\caption{전국 기초분류에서 VIND28 연결표본 및 포괄 분수표본까지의 구성 흐름}\label{tab:S1}
+\KSECSTableFont
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+\textbf{표본 구분} & \textbf{고비중} & \textbf{비교} & \textbf{합계} \\
+\midrule
+전국 기초분류 (2015년 해외 출생 비중 기준) & 73 & 217 & 290 \\
+하위기관 비율 보고 도시 (스톡홀름 0180·예테보리 1480) & 2 & 0 & 2 \\
+이진 비교 가능 모집단 & 71 & 217 & 288 \\
+장기 응답 이력 불완전 & 20 & 77 & 97 \\
+장기패널 (2018–2023·2025–2026년 유효) & 51 & 140 & 191 \\
+2024년 포함 공통표본 (Söderköping 0582 제외) & 51 & 139 & 190 \\
+2025·2026년 단기 연결표본 & 68 & 195 & 263 \\
+2024–2026년 3개년 연결표본 (24개월 주기 잡음 진단용) & 68 & 189 & 257 \\
+2026년 이진 유효표본 / 포괄 분수로짓 표본(스톡·예테 포함) & 68 / 70 & 206 / 206 & 274 / 276 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip{\footnotesize\raggedright 주: 고비중 기준은 2015년 해외 출생 비중 제75백분위수(15.6628\%) 이상. 191개 장기패널과 190개 공통표본의 차이인 1개 지자체는 비교집단 소속 Söderköping(코드 0582, 2015년 비중 5.56\%, 2023·2025·2026년 비충족, 2024년 미응답)이다. 출처: Socialstyrelsen VIND28·Kolada API v3.\par}
+\end{table}
+
+\begin{table}[!htbp]\centering
+\caption{전국 290개 지방정부의 사회경제 및 지방재정결산 지표 기술통계 (2024–2025년)}\label{tab:S2}
+\KSECSTableFont
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+\textbf{지표 (결측 없음)} & \textbf{$N$} & \textbf{평균} & \textbf{표준편차} & \textbf{중앙값} \\
+\midrule
+아동·청소년 복지 순지출 (2024, SEK/인) & 290 & 2,980 & 1,034 & 2,910 \\
+아동·청소년 복지 순지출 (2025, SEK/인) & 290 & 2,962 & 1,021 & 2,917 \\
+개인·가족복지(IFO) 순지출 (2024, SEK/인) & 290 & 5,333 & 1,587 & 5,179 \\
+개인·가족복지(IFO) 순지출 (2025, SEK/인) & 290 & 5,334 & 1,540 & 5,261 \\
+전체 순운영비 (2024 / 2025, SEK/인) & 290 & 74,128 / 74,594 & 8,198 / 7,772 & 73,974 / 74,131 \\
+조세수입 (2024 / 2025, SEK/인) & 290 & 53,852 / 55,859 & 5,369 / 5,596 & 52,973 / 54,833 \\
+중위 순소득 (2024, SEK) & 290 & 299,990 & 32,567 & 293,000 \\
+BAS 실업률 (2024, \%) & 290 & 4.75 & 1.79 & 4.46 \\
+지속적 절대 저소득률 (2024, \%) & 290 & 1.39 & 0.62 & 1.30 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip{\footnotesize\raggedright 주: 290개 지방정부 비가중 기술통계(표본 표준편차). 출처: Kolada API v3, SCB RS.\par}
+\end{table}
+
+\begin{table}[!htbp]\centering
+\caption{VIND28 연도별(2018–2026년) 원문 측정 동등성 및 288개 모집단 대조 결과}\label{tab:S3}
+\KSECSTableFont
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llcccccl}
+\toprule
+\textbf{연도} & \textbf{수집·기준일} & \textbf{점검주기} & \textbf{Ja} & \textbf{Nej} & \textbf{결측} & \textbf{EA} & \textbf{동등성 판정} \\
+\midrule
+2018 & 연례 춘계(별도 PDF) & 미대조 & 37 & 226 & 25 & 0 & 코드 100\% 일치(참고) \\
+2019 & 1–3월(응답률 93\%) & 미대조 & 56 & 211 & 21 & 0 & 코드 100\% 일치(참고) \\
+2020 & 1–3월(2월 1일, V4) & 24개월 & 50 & 222 & 16 & 0 & 원문 동등성 직접 확인 \\
+2021 & 1–3월(2월 1일, V3) & 24개월 & 58 & 216 & 14 & 0 & 원문 확인(시설 정의 추가) \\
+2022 & 1–3월(2월 1일, V3) & 24개월 & 69 & 187 & 32 & 0 & 2021·2026년과 원문 동일 \\
+2023 & 1–3월(응답률 95\%) & 24개월 & 72 & 201 & 15 & 0 & 연속 동일(단절 표기 없음) \\
+2024 & 1/24–3/11(3/26 마감) & 24개월 & 86 & 191 & 11 & 0 & 4/1 시행 직전 기준선 확정 \\
+2025 & 1–3월(개편 후 1차) & 24개월 & 108 & 166 & 14 & 0 & 원문 동일(시행 후 첫 조사) \\
+2026 & 2/3–3/11(3/31 마감) & 24개월 & 134 & 140 & 14 & 0 & 2021–22년과 원문 동일 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip{\footnotesize\raggedright 주: 288개 이진 비교 가능 모집단 기준(스톡홀름 0180·예테보리 1480 제외). 출처: Socialstyrelsen 2026-6-10349.xlsx.\par}
+\end{table}
+
+\begin{table}[!htbp]\centering
+\caption{자료 출처, 측정 동등성 및 확장 재현 검증 현황}\label{tab:S4}
+\KSECSTableFont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.22\linewidth}>{\raggedright\arraybackslash}p{.18\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{검증 항목} & \textbf{검증 상태} & \textbf{확인 내용 및 보완 사항} \\
+\midrule
+VIND28 문항·결측 및 응답변동성 & 공식 대조·검정 완료 & 2020–26년 문항·24개월 주기·EA 0건 확인; 2024–26년 연결표본($N=257$)에서 $0\to 1\to 0$ 반전율 44.83\% 확인(표~S9) \\
+전국 아동배경·시차($t-1$) 패널 & 구축·검증 완료 & SCB TAB4824 290개(2015, 2021–24년, 0–17·0–20세) 공식 API 재추출; 2021–23년 $t-1$ 시차 TWFE·WLS 및 120일 초과 검정 완료 \\
+사례 1 MNAR 선택 경계 & 검정 완료 & 2024년 대도시권 미보고 7곳·전국 95곳에 $[p_{10}, p_{90}]$, $[\min,\max]$ Manski 경계 및 120일·137일 스트레스 검정 완료(표~S6) \\
+포괄 분수로짓 및 아동비중 정합 & 검정 완료 & 스톡홀름·예테보리 포함 $N=276$ Papke–Wooldridge 유사-이항 분수로짓(해석적 CR1 21개 주 군집) 및 $F, Q$ 정합 모형 완료(표~S10) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% =========================================================================
+\FloatBarrier
+\section{사례 1 세부 진단: 2015년 BH 검산, MNAR 선택 경계 및 우측꼬리 궤적}
+% =========================================================================
+
+\begin{table}[!htbp]\centering
+\caption{2024년 대도시권 횡단면 8개 검정(2015년·2024년 각 4개 지표) 전체 결과 및 BH 보정 검산}\label{tab:S5}
+\KSECSTableFont
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llcccc}
+\toprule
+\textbf{설명변수 시점} & \textbf{지표} & \textbf{계수} & \textbf{95\% 구간} & \textbf{원 $p$값} & \textbf{BH 보정 $p$값} \\
+\midrule
+2015년 기준 & $M_{2015}$ (전체 해외출생) & $-0.253$ & $[-0.824,\; +0.318]$ & .376 & .419 \\
+2015년 기준 & $F_{0\text{--}17,2015}$ (아동 이주배경) & $-0.190$ & $[-0.548,\; +0.168]$ & .291 & .419 \\
+2015년 기준 & $P_{0\text{--}17,2015}$ (한·양부모 해외출생) & $-0.136$ & $[-0.474,\; +0.201]$ & .419 & .419 \\
+2015년 기준 & $Q_{0\text{--}17,2015}$ (양부모 해외출생) & $-0.189$ & $[-0.579,\; +0.201]$ & .333 & .419 \\
+2024년 기준 & $M_{2024}$ (전체 해외출생) & $-0.216$ & $[-0.673,\; +0.241]$ & .346 & .419 \\
+2024년 기준 & $F_{0\text{--}17,2024}$ (아동 이주배경) & $-0.163$ & $[-0.472,\; +0.147]$ & .295 & .419 \\
+2024년 기준 & $P_{0\text{--}17,2024}$ (한·양부모 해외출생) & $-0.123$ & $[-0.416,\; +0.171]$ & .404 & .419 \\
+2024년 기준 & $Q_{0\text{--}17,2024}$ (양부모 해외출생) & $-0.160$ & $[-0.485,\; +0.164]$ & .325 & .419 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip{\footnotesize\raggedright 주: 대도시권 보고 44개 지자체, 대도시권 고정효과 및 HC3 표준오차. 가장 큰 원 $p$값이 $0.419$이므로 8개 검정 전체의 단조 조정 BH $p$값이 정확히 $0.419$로 산출된다.\par}
+\end{table}
+
+\begin{table}[!htbp]\centering
+\caption{사례 1 (2024년 U33401) 미보고 지자체에 대한 MNAR 선택 경계 및 지연 스트레스 검정 ($Q_{0\text{--}17}$ 기울기)}\label{tab:S6}
+\KSECSTableFont
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llccc}
+\toprule
+\textbf{표본 및 가중 조건} & \textbf{선택 경계 / MNAR 스트레스 시나리오} & \textbf{하한 또는 점추정치} & \textbf{상한 또는 95\% CI} & \textbf{비고 / $p$값} \\
+\midrule
+대도시권 51개 (비가중) & 관측치 기준 ($N=44$, 대도시권 FE) & $-0.160$ & $[-0.485,\; +0.164]$ & $p=.325$ \\
+대도시권 51개 (비가중) & Manski $[p_{10}, p_{90}]$ 경계 ($[84.3, 118.4]$일) & $-0.289$ & $+0.102$ & 결정론적 경계 \\
+대도시권 51개 (비가중) & Manski $[\min, \max]$ 경계 ($[67.0, 137.0]$일) & $-0.558$ & $+0.378$ & 극단 경계 \\
+대도시권 51개 (비가중) & 미보고 7곳 전원 법정 상한(120일) 지연 가정 & $+0.044$ & $[-0.323,\; +0.410]$ & $p=.812$ \\
+\midrule
+대도시권 51개 (Pop20 WLS) & Manski $[p_{10}, p_{90}]$ 경계 & $-0.363$ & $+0.202$ & 결정론적 경계 \\
+대도시권 51개 (Pop20 WLS) & Manski $[\min, \max]$ 경계 & $-0.752$ & $+0.603$ & 극단 경계 \\
+대도시권 51개 (Pop20 WLS) & 미보고 7곳 전원 법정 상한(120일) 지연 가정 & $+0.153$ & $[-0.570,\; +0.877]$ & $p=.672$ \\
+대도시권 51개 (Pop20 WLS) & 미보고 7곳 전원 관측 최댓값(137일) 지연 가정 & $+0.369$ & $[-0.691,\; +1.428]$ & $p=.487$ \\
+\midrule
+전국 290개 (Pop20 WLS) & Manski $[p_{10}, p_{90}]$ 경계 ($N_{\text{miss}}=95$) & $-0.444$ & $+0.445$ & 결정론적 경계 \\
+전국 290개 (Pop20 WLS) & 미보고 95곳 전원 법정 상한(120일) 지연 가정 & $+0.087$ & $[-0.232,\; +0.406]$ & $p=.592$ \\
+\bottomrule
+\end{tabular}}
+\par\smallskip{\footnotesize\raggedright 주: 대도시권 2024년 미보고 7곳은 Upplands Väsby($Q=37.85\%$), Huddinge($27.47\%$), Botkyrka($46.94\%$), Täby($13.40\%$), Vellinge($4.30\%$), Ale($18.23\%$), Göteborg($29.99\%$)다. Manski 경계는 FWL 잔차 부호에 따라 각 미보고 지자체에 구간 양 끝값을 극단 배정한 결정론적 경계다.\par}
+\end{table}
+
+\begin{table}[!htbp]\centering
+\caption{2024년 대도시권 미보고 7개 및 법정 120일 초과 4개 지방정부 현황}\label{tab:S7}
+\KSECSTableFont
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllcc}
+\toprule
+\textbf{구분} & \textbf{코드} & \textbf{지방정부} & \textbf{대도시권} & \textbf{U33401 (일)} & \textbf{$Q_{0\text{--}17}$ (\%)} \\
+\midrule
+미보고 & 0127 & Botkyrka & 스톡홀름 & 미관측 & 46.94 \\
+미보고 & 0114 & Upplands Väsby & 스톡홀름 & 미관측 & 37.85 \\
+미보고 & 1480 & Göteborg & 예테보리 & 미관측 & 29.99 \\
+미보고 & 0126 & Huddinge & 스톡홀름 & 미관측 & 27.47 \\
+미보고 & 1440 & Ale & 예테보리 & 미관측 & 18.23 \\
+미보고 & 0160 & Täby & 스톡홀름 & 미관측 & 13.40 \\
+미보고 & 1233 & Vellinge & 말뫼 & 미관측 & 4.30 \\
+\midrule
+120일 초과 & 0140 & Nykvarn & 스톡홀름 & 137.0 & 10.28 \\
+120일 초과 & 0136 & Haninge & 스톡홀름 & 127.0 & 27.80 \\
+120일 초과 & 0120 & Värmdö & 스톡홀름 & 125.0 & 6.44 \\
+120일 초과 & 0180 & Stockholm & 스톡홀름 & 120.4 & 21.83 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip{\footnotesize\raggedright 주: 대도시권 51개 중 나머지 40개 보고 지방정부는 모두 2024년 평균 조사일수가 120일 이내다(최솟값 Tjörn 67.0일). 출처: Kolada API v3·SCB TAB4824.\par}
+\end{table}
+
+\begin{table}[!htbp]\centering
+\caption{사례 1 영향력 상위 5개 지방정부 및 스톡홀름(0180) 평균–중앙값 우측꼬리 궤적 (2022–2024년)}\label{tab:S8}
+\KSECSTableFont
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{지방정부} & \textbf{U22} & \textbf{U23} & \textbf{U24} & \textbf{Med22/24} & \textbf{Q22} & \textbf{Q24} & \textbf{분자(\%)} & \textbf{아동비중(\%)} \\
+\midrule
+Upplands-Bro & 75.0 & 미보고 & 100.0 & 78 / 116 & 33.96 & 37.29 & 35.7 & 0.77 \\
+Nynäshamn & 79.0 & 100.0 & 101.0 & 85 / 119 & 18.67 & 20.93 & 19.0 & 0.92 \\
+Öckerö & 140.0 & 111.0 & 112.0 & 141 / 121 & 1.93 & 1.90 & 17.4 & 0.38 \\
+Staffanstorp & 65.0 & 73.0 & 117.0 & 64 / 122 & 14.49 & 15.47 & 8.9 & 1.03 \\
+Burlöv & 103.0 & 122.0 & 104.0 & 112 / 113 & 39.81 & 40.02 & 7.1 & 0.69 \\
+\midrule
+\textbf{Stockholm (비교)} & \textbf{116.0} & \textbf{119.0} & \textbf{120.4} & \textbf{118 / 118} & \textbf{22.08} & \textbf{21.83} & \textbf{---} & \textbf{27.91} \\
+\bottomrule
+\end{tabular}}
+\par\smallskip{\footnotesize\raggedright 주: 분자(\%)는 비가중 TWFE(126/43, $\hat\beta=+6.70$) FWL 분자 기여 비중(상위 3개 합계 72.1\%, 0–20세 아동 비중 합계 2.07\%). 스톡홀름은 2022–2024년 사이 중앙값(U33402)이 $118\to 117\to 118$일로 불변인 반면 평균(U33401)만 $116.0\to 120.4$일로 상승해 우측꼬리($\text{평균}-\text{중앙값}$)가 $-2.0$일에서 $+2.4$일로 확대되었다.\par}
+\end{table}
+
+% =========================================================================
+\FloatBarrier
+\section{사례 2 세부 진단: 24개월 주기 응답변동성, 포괄 분수로짓 및 아동비중 정합}
+% =========================================================================
+
+\begin{table}[!htbp]\centering
+\caption{VIND28 24개월 점검 주기 만료 대 설문 응답 변동성 진단 (2024–2026년 및 2020–2026년)}\label{tab:S9}
+\KSECSTableFont
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+\textbf{구분 (2024–2026년 3개년 연결표본, $N=257$)} & \textbf{표본 수} & \textbf{2026년 이탈 수} & \textbf{이탈률(\%)} & \textbf{해석} \\
+\midrule
+전체 · 2025 신규 충족 ($0\to 1\to 0$) & 58 & 26 & 44.83 & 24개월 주기상 만료 불가(응답 잡음) \\
+전체 · 2024–25 연속 충족 ($1\to 1\to 0$) & 46 & 12 & 26.09 & 24개월 주기 만료 가능 \\
+\midrule
+고비중 집단 · 2025 신규 충족 ($0\to 1\to 0$) & 20 & 9 & 45.00 & 비교집단과 동일 \\
+비교집단 · 2025 신규 충족 ($0\to 1\to 0$) & 38 & 17 & 44.74 & 고비중 집단과 동일 \\
+고비중 집단 · 2024–25 연속 충족 ($1\to 1\to 0$) & 15 & 4 & 26.67 & 비교집단과 동일 \\
+비교집단 · 2024–25 연속 충족 ($1\to 1\to 0$) & 31 & 8 & 25.81 & 고비중 집단과 동일 \\
+\midrule
+\multicolumn{5}{l}{\textbf{2020–2026년 7개년 완전 표본 ($N=213$, 6개 인접 구간) 장기 변동성}} \\
+전체 $0\to 1$ 진입 중 이듬해 즉시 반전($0\to 1\to 0$) & 161건 & 72건 & 44.72 & 전 기간 일관된 높은 1년 반전율 \\
+6개 구간 중 2회 이상 / 3회 이상 상태 전환 지자체 & 213곳 & 108 / 57곳 & 50.70 / 26.76 & 평균 상태 전환 횟수 1.66회 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip{\footnotesize\raggedright 주: 전체 $0\to 1\to 0$ 대 $1\to 1\to 0$ 이탈률 차이의 Fisher 정확검정 $p=.065$. 2024–2026년 직접 유지율($\text{V2024}=1\to\text{V2026}=1$)은 65.85\%, 신규 채택률($\text{V2024}=0\to\text{V2026}=1$)은 40.86\%다.\par}
+\end{table}
+
+\begin{table}[!htbp]\centering
+\caption{사례 2 아동 이주배경 비중($F, Q$) 정합 모형 및 스톡홀름·예테보리 포괄 분수로짓 전체 비교}\label{tab:S10}
+\KSECSTableFont
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{모형 (결과 연도·표본·가중·핵심 변수)} & \textbf{$N$} & \textbf{OR [95\% CI]} & \textbf{$p_{\text{OR}}$} & \textbf{AME [95\% CI]} & \textbf{$p_{\text{AME}}$} \\
+\midrule
+2026 · 이진 274 · 2015 사전통제 · $F_{0\text{--}17,2015}$ & 274 & 0.960 [0.739, 1.248] & .750 & $-1.00\;[-7.46,+5.45]$ & .749 \\
+2026 · 이진 274 · 2015 사전통제 · $Q_{0\text{--}17,2015}$ & 274 & 0.992 [0.707, 1.392] & .961 & $-0.20\;[-8.56,+8.16]$ & .961 \\
+2026 · 이진 274 · 2024 동시대 · $F_{0\text{--}17,2024}$ & 274 & 0.927 [0.770, 1.116] & .407 & $-1.85\;[-6.38,+2.67]$ & .403 \\
+2026 · 이진 274 · 2024 동시대 · $Q_{0\text{--}17,2024}$ & 274 & 0.960 [0.781, 1.179] & .680 & $-1.02\;[-6.07,+4.03]$ & .679 \\
+2026 · 포괄 분수 276 (비가중) · $Q_{0\text{--}17,2024}$ & 276 & 0.952 [0.770, 1.175] & .630 & $-1.22\;[-6.42,+3.97]$ & .629 \\
+2026 · 포괄 분수 276 (아동인구가중) · $Q_{0\text{--}17,2024}$ & 276 & 0.846 [0.663, 1.081] & .170 & $-3.97\;[-9.68,+1.75]$ & .163 \\
+2025 · 이진 274 · 2024 동시대 · $Q_{0\text{--}17,2024}$ & 274 & 1.101 [0.948, 1.278] & .195 & $+2.10\;[-1.12,+5.33]$ & .189 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip{\footnotesize\raggedright 주: 21개 주 군집 CR1 샌드위치 분산 및 $t(20)$ 구간. 모든 아동 이주배경 비중은 5\%포인트 단위. 출처: Socialstyrelsen VIND28·SCB TAB4824·Kolada API v3.\par}
+\end{table}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{figures/figS1_case2_inclusive_or.pdf}
+\caption{사례 2 (2026년 VIND28) 모형별·포괄 분수로짓($N=276$)·아동비중 정합 승산비 비교}\label{fig:S1}
+\KSECSFigureNote{주: 21개 주 군집 샌드위치 분산 및 $t(20)$ 95\% 신뢰구간(5\%포인트 단위, 로그 축, 기준선 OR=1).}
+\end{figure}
+
+\begin{table}[!htbp]\centering
+\caption{세 중심도시 VIND28 보고 단위 및 연도별 값}\label{tab:S11}
+\KSECSTableFont
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{도시} & \textbf{2023} & \textbf{2024} & \textbf{2025} & \textbf{2026} & \textbf{보고 단위} \\
+\midrule
+Stockholm (0180) & 50.00\% & 73.00\% & 50.00\% & 72.73\% & 하위기관 충족률 (\%, 14개 구) \\
+Göteborg (1480) & 75.00\% & 100.00\% & 100.00\% & 0.00\% & 하위기관 충족률 (\%, 6개 사회국) \\
+Malmö (1280) & 0 & 0 & 1 & 1 & 지방정부 이진값 (0/1) \\
+\bottomrule
+\end{tabular}}
+\par\smallskip{\footnotesize\raggedright 주: 본 개정 연구에서는 스톡홀름과 예테보리의 연속 비율값($[0,1]$)을 그대로 투입한 포괄 분수로짓($N=276$)을 이진 모형($N=274$)과 병행해 보고한다. 출처: Socialstyrelsen 2026-6-10349.xlsx.\par}
+\end{table}
+
+% =========================================================================
+\FloatBarrier
+\section{전국·말뫼 공간 분포 및 확률 대비 아틀라스}
+% =========================================================================
+아래 그림들은 스웨덴 전국과 말뫼 대도시권의 VIND28 응답 분포, 2025–2026년 응답 전환, 아동·청소년 복지 순지출(N33016), 사회경제·재정 변수 상관 및 비조정·표준화 확률 대비를 시각화한 통합 아틀라스다. 지도는 일반화 경계 기반 주제도이며, 공식 SCB 정밀 행정경계 Queen 인접 검정은 본문 표~13에 보고했다.
+
+\begin{figure}[!htbp]\centering
+\begin{minipage}[t]{.485\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,height=.36\textheight,keepaspectratio,trim=33bp 3bp 96bp 15bp,clip]{figures/05_V2026.pdf}
+\caption{전국의 2026년 VIND28 응답}\label{fig:Smapv}
+\KSECSFigureNote{주: 결측·비교 제외를 별도 표시. 출처: VIND28·일반화 경계.}
+\end{minipage}\hfill
+\begin{minipage}[t]{.485\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,height=.36\textheight,keepaspectratio,trim=33bp 3bp 104bp 15bp,clip]{figures/11_N33016_2025.pdf}
+\caption{2025년 1인당 아동복지 순지출}\label{fig:Scost}
+\KSECSFigureNote{주: 결산 순지출, SEK/인. 출처: Kolada N33016·일반화 경계.}
+\end{minipage}
+\end{figure}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.92\linewidth,height=.35\textheight,keepaspectratio,trim=33bp 3bp 89bp 15bp,clip]{figures/06_transcat.pdf}
+\caption{2025–2026년 전국 VIND28 응답 전환}\label{fig:Strans}
+\KSECSFigureNote{주: 응답 코드 전환이며 실제 절차의 신설·폐지 시점은 아니다. 출처: VIND28 연결자료.}
+\par\vspace{8bp}
+\includegraphics[width=.92\linewidth,height=.31\textheight,keepaspectratio,trim=40bp 8bp 39bp 8bp,clip]{figures/20_correlations_V2026.pdf}
+\caption{VIND28과 사회경제·재정 지표의 상관}\label{fig:Scorr}
+\KSECSFigureNote{주: 변수쌍별 완전사례 표본 기준 탐색적 상관 집계.}
+\end{figure}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.92\linewidth,height=.30\textheight,keepaspectratio,trim=40bp 16bp 52bp 5bp,clip]{figures/25_pooled_logit_probability_contrasts.pdf}
+\caption{VIND28 비조정 및 표준화 확률 대비}\label{fig:Spooled}
+\KSECSFigureNote{주: 집단 격차의 변화이며 2024년 법 개편의 인과적 처치효과가 아니다.}
+\par\vspace{8bp}
+\begin{minipage}[t]{.485\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,height=.28\textheight,keepaspectratio,trim=33bp 3bp 108bp 15bp,clip]{figures/16_V2026_Malmo.pdf}
+\caption{말뫼 대도시권의 VIND28}\label{fig:SMalmoV}
+\KSECSFigureNote{주: 2026년 응답. 출처: VIND28.}
+\end{minipage}\hfill
+\begin{minipage}[t]{.485\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,height=.28\textheight,keepaspectratio,trim=33bp 3bp 104bp 15bp,clip]{figures/17_N33016_2025_Malmo.pdf}
+\caption{말뫼 대도시권 아동복지 순지출}\label{fig:SMalmoF}
+\KSECSFigureNote{주: 2025년 SEK/인. 출처: Kolada.}
+\end{minipage}
+\end{figure}
+
+% =========================================================================
+\FloatBarrier
+\section{2024년 대도시권 51개 지방정부 전수 관측값}
+% =========================================================================
+아래 조사일수는 0–20세 일반 아동·청소년 사회복지 조사 평균(U33401), $Q$는 스웨덴 출생 0–17세 아동 중 양부모 해외 출생 비중이다. 미관측은 조사기간이 0일이라는 뜻이 아니다.
+
+\begingroup\KSECSTableFont
+\begin{longtable}{@{}lllrr@{}}
+\caption{2024년 대도시권 51개 지방정부별 평균 조사기간과 양부모 해외 출생 비중}\label{tab:S12}\\
+\toprule
+\textbf{코드} & \textbf{지방정부} & \textbf{대도시권} & \textbf{조사일수} & \textbf{$Q$(\%)} \\\midrule
+\endfirsthead
+\multicolumn{5}{l}{\footnotesize 표 \thetable\ (계속)}\\
+\toprule
+\textbf{코드} & \textbf{지방정부} & \textbf{대도시권} & \textbf{조사일수} & \textbf{$Q$(\%)} \\\midrule
+\endhead
+\bottomrule\endfoot
+0114 & Upplands Väsby & 스톡홀름 & 미관측 & 37.85\\
+0115 & Vallentuna & 스톡홀름 & 95.0 & 10.60\\
+0117 & Österåker & 스톡홀름 & 86.0 & 12.43\\
+0120 & Värmdö & 스톡홀름 & 125.0 & 6.44\\
+0123 & Järfälla & 스톡홀름 & 105.0 & 39.20\\
+0125 & Ekerö & 스톡홀름 & 96.0 & 7.14\\
+0126 & Huddinge & 스톡홀름 & 미관측 & 27.47\\
+0127 & Botkyrka & 스톡홀름 & 미관측 & 46.94\\
+0128 & Salem & 스톡홀름 & 103.0 & 23.03\\
+0136 & Haninge & 스톡홀름 & 127.0 & 27.80\\
+0138 & Tyresö & 스톡홀름 & 108.0 & 10.82\\
+0139 & Upplands-Bro & 스톡홀름 & 100.0 & 37.29\\
+0140 & Nykvarn & 스톡홀름 & 137.0 & 10.28\\
+0160 & Täby & 스톡홀름 & 미관측 & 13.40\\
+0162 & Danderyd & 스톡홀름 & 106.0 & 6.77\\
+0163 & Sollentuna & 스톡홀름 & 102.0 & 25.01\\
+0180 & Stockholm & 스톡홀름 & 120.4 & 21.83\\
+0181 & Södertälje & 스톡홀름 & 90.0 & 46.41\\
+0182 & Nacka & 스톡홀름 & 90.0 & 13.04\\
+0183 & Sundbyberg & 스톡홀름 & 100.0 & 33.01\\
+0184 & Solna & 스톡홀름 & 97.0 & 26.11\\
+0186 & Lidingö & 스톡홀름 & 110.0 & 9.44\\
+0187 & Vaxholm & 스톡홀름 & 89.0 & 3.60\\
+0188 & Norrtälje & 스톡홀름 & 99.0 & 10.31\\
+0191 & Sigtuna & 스톡홀름 & 89.0 & 41.94\\
+0192 & Nynäshamn & 스톡홀름 & 101.0 & 20.93\\
+1230 & Staffanstorp & 말뫼 & 117.0 & 15.47\\
+1231 & Burlöv & 말뫼 & 104.0 & 40.02\\
+1233 & Vellinge & 말뫼 & 미관측 & 4.30\\
+1261 & Kävlinge & 말뫼 & 99.0 & 7.70\\
+1262 & Lomma & 말뫼 & 105.0 & 4.67\\
+1263 & Svedala & 말뫼 & 102.0 & 11.26\\
+1264 & Skurup & 말뫼 & 75.0 & 11.13\\
+1267 & Höör & 말뫼 & 114.0 & 6.60\\
+1280 & Malmö & 말뫼 & 100.0 & 39.71\\
+1281 & Lund & 말뫼 & 112.5 & 18.82\\
+1285 & Eslöv & 말뫼 & 109.0 & 20.14\\
+1287 & Trelleborg & 말뫼 & 106.0 & 17.20\\
+1384 & Kungsbacka & 예테보리 & 93.0 & 4.34\\
+1401 & Härryda & 예테보리 & 97.0 & 8.46\\
+1402 & Partille & 예테보리 & 84.0 & 15.64\\
+1407 & Öckerö & 예테보리 & 112.0 & 1.90\\
+1415 & Stenungsund & 예테보리 & 102.0 & 7.80\\
+1419 & Tjörn & 예테보리 & 67.0 & 4.92\\
+1440 & Ale & 예테보리 & 미관측 & 18.23\\
+1441 & Lerum & 예테보리 & 96.0 & 6.64\\
+1462 & Lilla Edet & 예테보리 & 95.0 & 17.42\\
+1480 & Göteborg & 예테보리 & 미관측 & 29.99\\
+1481 & Mölndal & 예테보리 & 75.0 & 16.12\\
+1482 & Kungälv & 예테보리 & 89.0 & 8.38\\
+1489 & Alingsås & 예테보리 & 102.0 & 9.52\\
+\end{longtable}\endgroup
+\par\smallskip{\footnotesize\raggedright 주: 양부모 비중의 분모는 스웨덴 출생 0–17세 아동이다. 조사일수는 일반 0–20세 조사에 대한 값이다. 출처: SCB TAB4824·Kolada API v3 공식자료.\par}
+
+\FloatBarrier
+\end{document}
