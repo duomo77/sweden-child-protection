@@ -1,34 +1,35 @@
 % !TeX program = xelatex
-% 한국유럽학회 『유럽연구』 3차 개정 투고본 (2026-12-07 v3, 최종 검토 및 문체 정비)
-% 5대 심사 크리틱(MNAR 선택 경계·포괄 분수로짓, 중앙값–평균 괴리·우측꼬리, 사후통제·시차 t-1·24개월 잡음, 법정 120일·아동비중 정합, 조건부 정책시사점) 반영.
+% 한국유럽학회 『유럽연구』 3차 개정 투고본 (2026-12-07 v3, 20쪽 이내 압축·익명 심사본)
+% 5대 심사 크리틱 반영, 『유럽연구』 집필방식(제5–12항) 준수, 이중맹검 자가인용 익명 처리.
 \PassOptionsToPackage{hyphens}{url}
 \input{preamble.tex}
 \usepackage{tabularx}
 \usepackage{placeins}
-\setlength{\floatsep}{9pt plus 2pt minus 2pt}
-\setlength{\textfloatsep}{10pt plus 3pt minus 3pt}
-\setlength{\intextsep}{8pt plus 2pt minus 2pt}
-\renewcommand{\topfraction}{.90}
-\renewcommand{\bottomfraction}{.85}
-\renewcommand{\textfraction}{.10}
+\setlength{\floatsep}{5bp plus 2bp minus 2bp}
+\setlength{\textfloatsep}{6bp plus 2bp minus 2bp}
+\setlength{\intextsep}{5bp plus 2bp minus 2bp}
+\renewcommand{\topfraction}{.92}
+\renewcommand{\bottomfraction}{.88}
+\renewcommand{\textfraction}{.08}
 \renewcommand{\floatpagefraction}{.65}
 \setcounter{topnumber}{3}
 \setcounter{bottomnumber}{2}
 \setcounter{totalnumber}{5}
+\renewcommand{\arraystretch}{1.04}
 \renewcommand{\theHtable}{\thetable}
 \hypersetup{
   pdftitle={이주배경 인구가 많으면 아동복지 행정도 취약할까?},
   pdfsubject={스웨덴 지방정부의 조사기간과 교육보장 서면절차 비교}
 }
 
-% 참고문헌 내어쓰기 환경 (『유럽연구』 양식)
+% 참고문헌 내어쓰기 환경 (『유럽연구』 집필방식 제12항)
 \newenvironment{korrefs}{%
   \section*{참고문헌}
   \footnotesize\raggedright
   \begin{list}{}{%
-    \setlength{\leftmargin}{1.8em}%
-    \setlength{\itemindent}{-1.8em}%
-    \setlength{\itemsep}{1.5bp}%
+    \setlength{\leftmargin}{1.6em}%
+    \setlength{\itemindent}{-1.6em}%
+    \setlength{\itemsep}{0.2bp}%
     \setlength{\parsep}{0pt}%
   }%
 }{\end{list}}
@@ -36,33 +37,31 @@
 \begin{document}
 
 % =========================================================================
-% 표지 및 국문요약 (『유럽연구』 서식)
+% 첫 면 (『유럽연구』 제6항 1호: 제목 → [성명 별표각주] → 목차 → 주제어 → 국문요약)
 % =========================================================================
 \begin{center}
 \KSECSTitle{이주배경 인구가 많으면 아동복지 행정도 취약할까?}
-\vspace{.55em}
+\vspace{.45em}
 \KSECSSubtitle{스웨덴 지방정부의 조사기간과 교육보장 서면절차 비교}
-% 저자명·소속·직위와 연구지원 정보는 실제 정보 확인 후 별표 각주로 추가.
+% 저자명·소속·직위와 연구지원 정보는 심사 통과 후 최종본에 별표 각주로 기입.
 \end{center}
 
-\vspace{3bp}
+\vspace{2bp}
 \noindent\textbf{목차}\quad
 I. 서론\quad
 II. 이론적 배경, 제도적 맥락 및 자료\quad
 III. 추정대상과 분석방법\quad
 IV. 실증분석 결과\quad
 V. 논의 및 결론\par
-\vspace{3bp}
+\vspace{2bp}
 \noindent\textbf{주제어:} 이주배경, 스웨덴 지방정부, 아동복지 행정, 조사기간, 교육보장 절차, 지방재정, 선택 편향, 측정 오차
 
 \section*{국문요약}
 {\small
 이 연구는 스웨덴 지방정부의 공식 통계를 바탕으로 이주배경 인구구성이 성격이 다른 두 아동복지 행정지표, 곧 일반 아동복지 조사기간(평균 U33401·중앙값 U33402, 사례 1)과 보호시설 동반 아동 교육보장 서면절차(VIND28, 사례 2)에서 일관된 취약성으로 나타나는지 검증한다. 사례 1에서 2024년 대도시권 44개 보고 지방정부의 평균 조사기간은 100.70일(표준편차 13.48일)이며, 대도시권과 전국(195개) 모두 횡단면·법정 4개월(120일) 초과 여부 및 미보고 7곳 전원에 120일을 배정한 비관측 선택(MNAR) 스트레스 검정($+0.153$일, $p=.672$)에서 양의 관계가 나타나지 않았다. 단기 고정효과 패널(2022–2024년)에서는 대도시권 평균의 비가중 기울기($+6.70$일)가 아동 인구의 2.07\%인 소규모 지방정부 세 곳에 좌우되어 아동 인구가중($+3.62$일, $p=.159$)과 전년도 말 시차 정합($+5.25$일, $p=.053$; WLS $+2.44$일)에서 비유의해졌다. 반면 중앙값은 스톡홀름의 우측꼬리 확대 때문에 대도시권 WLS($+6.56$일, $p=.0046$)에 양의 기울기가 남았으나 시차 정합($p=.054$)과 비대도시권($+1.29$일, $p=.631$), 전국 평균에서는 비유의했다. 사례 2에서는 2020년 이후 문항·24개월 주기의 동등성을 확인했으며, 2025년 확대된 고비중 집단 우위($+20.78\%\text{p}$)는 2026년 $3.66\%\text{p}$로 축소되었고(288개 결측 경계 $[-22.66, -6.91]\%\text{p}$) 축소의 83\%는 초기 구성 효과였다. 또한 24개월 주기상 만료가 불가능한 2025년 신규 충족 기관의 44.8\%가 1년 만에 이탈해 상당한 응답 변동성이 드러났다. 사전통제(OR $0.822$), 동시대(OR $0.843$), 스톡홀름·예테보리 포괄 분수로짓($N=276$, OR $0.820$), 아동비중 정합(OR $0.960$) 모두 일관된 취약성을 보이지 않았으며, 두 지표는 서로 무관하고($r=-0.0472$) 공간 군집도 나타나지 않았다.\par
 }
-\vspace{4bp}
+\vspace{3bp}
 \noindent\textbf{JEL 분류:} C23, C25, I21, I38, J15
-
-\newpage
 
 % =========================================================================
 % I. 서론
@@ -70,24 +69,24 @@ V. 논의 및 결론\par
 \section{서론}
 
 \subsection{연구 배경과 문제 제기}
-스웨덴 아동복지 제도는 중앙 법률(사회서비스법, \textit{Socialtjänstlagen}, SoL)이 보편적 권리와 처리 원칙을 정하되, 실제 조사와 보호 집행은 290개 지방정부(\textit{kommun})가 자율적으로 맡는 강한 지방분권 구조를 취한다. 같은 법 아래에 있더라도 지역마다 인구 구성과 주거 분리 구조, 조직 규모, 재정 여건, 실무 관행이 다르기 때문에 주민이 마주하는 행정 절차의 속도와 형식은 균일하지 않다. 유럽 복지국가 논의에서는 이주배경 인구가 많은 지역일수록 통역 수요나 복합적인 가족 사정, 높은 복지 수요가 겹쳐 행정 부담이 커지고 처리가 늦어지리라 짐작하기 쉽다. 그러나 지역 전체의 이주배경 인구비중이 곧 실제 아동복지 조사 건수나 담당자의 업무량을 뜻하지는 않는다. 스웨덴 사회서비스법(SoL 11 kap.\ 2~\S)이 아동복지 조사의 법정 상한을 원칙적으로 4개월(약 120일)로 정하고 있는 맥락에서, 법정 기한 내의 평균 조사기간이 다소 길다는 사실만으로 지원이 지연되었거나 서비스 질이 낮다고 단정하기도 어렵다.
+스웨덴 아동복지 제도는 중앙 법률(사회서비스법, \textit{Socialtjänstlagen}, SoL)이 보편적 권리와 처리 원칙을 정하되, 실제 조사와 보호 집행은 290개 지방정부(\textit{kommun})가 자율적으로 맡는 분권형 구조다. 같은 법 아래에 있더라도 지역마다 인구 구성, 주거 분리 구조, 조직 규모, 재정 여건, 실무 관행이 다르기 때문에 주민이 마주하는 행정 절차의 속도와 형식은 균일하지 않다. 유럽 복지국가 논의에서는 이주배경 인구가 많은 지역일수록 통역 수요와 복합적인 가족 사정, 높은 복지 수요가 겹쳐 행정 부담이 커지고 처리가 늦어지리라 짐작하기 쉽다. 그러나 지역 전체의 이주배경 인구비중이 곧 실제 아동복지 조사 건수나 담당자 업무량을 뜻하지는 않는다. 스웨덴 사회서비스법(SoL 11 kap.\ 2~\S)이 아동복지 조사의 법정 상한을 원칙적으로 4개월(약 120일)로 정하고 있는 맥락에서, 법정 기한 내의 평균 조사기간이 다소 길다는 사실만으로 지원 지연이나 서비스 저하를 단정하기도 어렵다.
 
-2024년 4월 1일 스웨덴은 보호시설(\textit{skyddat boende}) 관련 법제(SFS 2024:79 및 사회서비스법 개정)를 시행해 부모와 함께 입소하는 동반 아동의 독립적 지원 판단과 학교·보건서비스 접근권을 강화했다.\footnote{Socialdepartementet, \textit{Ny reglering ska stärka rättigheterna för barn och vuxna i skyddat boende} (2024), \nolinkurl{https://www.regeringen.se/pressmeddelanden/2024/02/ny-reglering-ska-starka-rattigheterna-for-barn-och-vuxna-i-skyddat-boende/} (검색일: 2026. 12. 7); Socialstyrelsen, \textit{Nya bestämmelser om skyddat boende}, Meddelandeblad 2/2024, Artikel 2024-3-8989 (2024a).} 이 연구는 이러한 제도적 배경 아래 스웨덴 지방정부의 성격이 다른 두 아동복지 행정지표를 나란히 비교한다. 하나는 일반 아동·청소년 사회복지 조사의 소요 일수(평균 U33401·중앙값 U33402, 이하 사례 1)이고, 다른 하나는 가정폭력 피해 보호시설 동반 아동의 교육 연속성을 보장하기 위한 서면 절차 보유 여부(VIND28, 이하 사례 2)다. 두 지표는 담당 부서와 사건 빈도가 서로 달라 같은 사건의 전후 과정으로 이어 붙이지 않는다. 오히려 이질적인 두 영역을 병렬 배치함으로써 지방행정의 업무 처리 속도 차원(사례 1)과 규범·문서 공식화 차원(사례 2)을 대조할 수 있다. 만약 이주배경 인구구성이 지방정부의 행정 역량 전반을 일괄적으로 압박한다면 두 영역 모두에서 일관된 지역 격차가 나타나야 한다. 반대로 두 지표가 서로 따로 움직이거나 측정·선택 구조에 크게 좌우된다면, 인구비중이나 단일 성과지표로 지역의 행정 취약성을 재단하는 통념은 다시 따져 볼 필요가 있다.
+2024년 4월 1일 스웨덴은 보호시설(\textit{skyddat boende}) 관련 법제(SFS 2024:79 및 사회서비스법 개정)를 시행해 부모와 함께 입소하는 동반 아동의 독립적 지원 판단과 학교·보건서비스 접근권을 강화했다.\footnote{Socialdepartementet, \textit{Ny reglering ska stärka rättigheterna för barn och vuxna i skyddat boende} (2024), \nolinkurl{https://www.regeringen.se/pressmeddelanden/2024/02/ny-reglering-ska-starka-rattigheterna-for-barn-och-vuxna-i-skyddat-boende/} (검색일: 2026. 12. 7); Socialstyrelsen, \textit{Nya bestämmelser om skyddat boende}, Meddelandeblad 2/2024, Artikel 2024-3-8989 (2024a).} 이 연구는 이러한 제도적 배경 아래 스웨덴 지방정부의 성격이 다른 두 아동복지 행정지표를 나란히 비교한다. 하나는 일반 아동·청소년 사회복지 조사의 소요 일수(평균 U33401·중앙값 U33402, 이하 사례 1)이고, 다른 하나는 가정폭력 피해 보호시설 동반 아동의 교육 연속성을 보장하기 위한 서면 절차 보유 여부(VIND28, 이하 사례 2)다. 두 지표는 담당 부서와 사건 빈도가 서로 달라 같은 사건의 전후 과정으로 이어 붙이지 않는다. 오히려 이질적인 두 영역을 병렬 배치함으로써 업무 처리 속도 차원(사례 1)과 규범·문서 공식화 차원(사례 2)을 대조할 수 있다. 이주배경 인구구성이 지방정부의 행정 역량 전반을 일괄적으로 압박한다면 두 영역 모두에서 일관된 격차가 나타나야 한다. 반대로 두 지표가 따로 움직이거나 측정·선택 구조에 크게 좌우된다면, 인구비중이나 단일 성과지표로 지역의 행정 취약성을 재단하는 통념은 다시 따져 볼 필요가 있다.
 
 \subsection{선행연구와 연구 공백}
-스웨덴 아동복지와 지방분권 행정, 그리고 이주배경 공간 분리에 관한 선행연구는 크게 다섯 갈래로 나뉜다. 우선 개별 아동과 가족의 계층·성별·민족적 배경이 복지 개입이나 보호 배치 판단에 어떻게 작용하는지를 사건 단위에서 살핀 연구가 한 축을 이룬다.\footnote{Tommy Lundström and Marie Sallnäs, ``Klass, kön och etnicitet i den sociala barnavården,'' \textit{Socialvetenskaplig tidskrift}, Vol.~10, No.~2--3 (2003), pp.~193--213; Klara Tingberg, Evelyn Khoo, and Tina M. Olsson, ``Child, Family, and Case Characteristics' Impact on Swedish Child Welfare Services' Placement Decisions for Children Exposed to Physical Abuse by a Parent,'' \textit{European Journal of Social Work}, Vol.~28, No.~3 (2025), pp.~551--564.} 행정학 쪽에서는 일선 공무원의 전문성과 재량, 관리자의 지원, 조직 환경이 정책 집행의 지역 편차를 만든다는 일선관료제 연구가 축적되어 왔다.\footnote{Peter J. May and Søren C. Winter, ``Politicians, Managers, and Street-Level Bureaucrats: Influences on Policy Implementation,'' \textit{Journal of Public Administration Research and Theory}, Vol.~19, No.~3 (2009), pp.~453--476.} 한편 스웨덴 사회청(Socialstyrelsen)과 지방정부협회(SKR/RKA)가 운영하는 `공개비교(\textit{Öppna jämförelser})' 성과지표가 현장의 서비스 질을 얼마나 정확히 담아내는지, 혹은 형식적 대응과 보고 변동성을 부추기지는 않는지를 비판적으로 검토한 작업도 이어졌다.\footnote{Sven Trygged, ``Open Comparisons of Social Services in Sweden—Why, How, and for What?,'' \textit{Cogent Social Sciences}, Vol.~3, No.~1 (2017), Art.~1404735; Verner Denvall, Lotta Agevall Gross, Cecilia Kjellgren, and Mikael Skillmark, ``Lost in Comparison: A Program Theory Analysis of Performance Measurement in Social Work,'' \textit{Nordic Social Work Research}, Vol.~11, No.~3 (2021), pp.~249--263; Staffan Johansson and Andreas Liljegren, ``Social Service as Glasshouses? On the Use and Consequences of the Open Comparison System in Swedish Social Services,'' \textit{Financial Accountability \& Management}, Vol.~37, No.~3 (2021), pp.~323--343; Riksrevisionen, \textit{Öppna jämförelser i socialtjänsten—begränsat bidrag till god kvalitet}, RiR 2021:17 (2021).} 여기에 보호시설에 머무는 아동의 교육권이 서류상 규정과 달리 현장에서 쉽게 흔들리고, 민간 위탁이 늘어나는 준시장화 과정에서 시설 간 품질 격차가 커진다는 질적·제도 연구도 꾸준히 제기되었다.\footnote{Sabreen Selvik and Camilla Thjømøe, ``Children Fleeing Domestic Violence to Emergency Accommodations: Education Rights and Experiences,'' \textit{Journal of Family Violence}, Vol.~36, No.~8 (2021), pp.~1003--1015; Veronica Ekström and Johan Hvenmark, ``Shelters for Victims of Intimate Partner Violence and the Issue of Quality on an Expanding Quasi-Market: The Case of Sweden,'' \textit{European Journal of Social Work}, Vol.~28, No.~3 (2025), pp.~577--589.} 마지막으로 도시·주거경제학 연구들은 스웨덴 대도시권에서 임대주택(\textit{hyresrätt}) 규제, 주택가격 상승, 선주민의 민족적 회피(\textit{ethnic avoidance})가 맞물려 이주배경 주민이 특정 외곽 지방정부(Botkyrka, Södertälje, Huddinge, Järfälla 등)로 강하게 공간 군집되는 구조적 분리 과정을 밝혀 왔다.\footnote{Åsa Bråmå, ```White Flight'? The Production and Reproduction of Immigrant Concentration Areas in Swedish Cities, 1990--2000,'' \textit{Urban Studies}, Vol.~43, No.~7 (2006), pp.~1127--1146; Tim S. Müller, Thomas U. Grund, and Johan H. Koskinen, ``Residential Segregation and `Ethnic Flight' vs.\ `Ethnic Avoidance' in Sweden,'' \textit{European Sociological Review}, Vol.~34, No.~3 (2018), pp.~268--285; J. Kim, \textit{An Analysis of the Effects of Housing Market Boom upon Segregation: Focused on the Case of Stockholm}, M.A.\ Thesis, Hankuk University of Foreign Studies (2019).}
+스웨덴 아동복지와 지방분권 행정, 그리고 이주배경 공간 분리에 관한 선행연구는 다섯 갈래로 나뉜다. 우선 개별 아동과 가족의 계층·성별·민족적 배경이 복지 개입이나 보호 배치 판단에 어떻게 작용하는지를 사건 단위에서 살핀 연구가 있다.\footnote{Tommy Lundström and Marie Sallnäs, ``Klass, kön och etnicitet i den sociala barnavården,'' \textit{Socialvetenskaplig tidskrift}, Vol.~10, No.~2--3 (2003), pp.~193--213; Klara Tingberg, Evelyn Khoo, and Tina M. Olsson, ``Child, Family, and Case Characteristics' Impact on Swedish Child Welfare Services' Placement Decisions for Children Exposed to Physical Abuse by a Parent,'' \textit{European Journal of Social Work}, Vol.~28, No.~3 (2025), pp.~551--564.} 행정학 쪽에서는 일선 공무원의 전문성과 재량, 관리자의 지원, 조직 환경이 정책 집행의 지역 편차를 만든다는 일선관료제 연구가 축적되어 왔다.\footnote{Peter J. May and Søren C. Winter, ``Politicians, Managers, and Street-Level Bureaucrats: Influences on Policy Implementation,'' \textit{Journal of Public Administration Research and Theory}, Vol.~19, No.~3 (2009), pp.~453--476.} 한편 스웨덴 사회청(Socialstyrelsen)과 지방정부협회(SKR/RKA)가 운영하는 `공개비교(\textit{Öppna jämförelser})' 성과지표가 현장의 서비스 질을 얼마나 정확히 담아내는지, 형식적 대응과 보고 변동성을 부추기지는 않는지를 비판적으로 검토한 작업도 이어졌다.\footnote{Sven Trygged, ``Open Comparisons of Social Services in Sweden—Why, How, and for What?,'' \textit{Cogent Social Sciences}, Vol.~3, No.~1 (2017), Art.~1404735; Verner Denvall, Lotta Agevall Gross, Cecilia Kjellgren, and Mikael Skillmark, ``Lost in Comparison: A Program Theory Analysis of Performance Measurement in Social Work,'' \textit{Nordic Social Work Research}, Vol.~11, No.~3 (2021), pp.~249--263; Staffan Johansson and Andreas Liljegren, ``Social Service as Glasshouses? On the Use and Consequences of the Open Comparison System in Swedish Social Services,'' \textit{Financial Accountability \& Management}, Vol.~37, No.~3 (2021), pp.~323--343; Riksrevisionen, \textit{Öppna jämförelser i socialtjänsten—begränsat bidrag till god kvalitet}, RiR 2021:17 (2021).} 여기에 보호시설 아동의 교육권이 서류상 규정과 달리 현장에서 쉽게 흔들리고 준시장화 과정에서 시설 간 품질 격차가 커진다는 질적·제도 연구도 제기되었다.\footnote{Sabreen Selvik and Camilla Thjømøe, ``Children Fleeing Domestic Violence to Emergency Accommodations: Education Rights and Experiences,'' \textit{Journal of Family Violence}, Vol.~36, No.~8 (2021), pp.~1003--1015; Veronica Ekström and Johan Hvenmark, ``Shelters for Victims of Intimate Partner Violence and the Issue of Quality on an Expanding Quasi-Market: The Case of Sweden,'' \textit{European Journal of Social Work}, Vol.~28, No.~3 (2025), pp.~577--589.} 마지막으로 도시·주거경제학 연구들은 임대주택(\textit{hyresrätt}) 규제, 주택가격 상승, 선주민의 민족적 회피(\textit{ethnic avoidance})가 맞물려 스웨덴 대도시권에서 이주배경 주민이 특정 외곽 지방정부(Botkyrka, Södertälje, Huddinge, Järfälla 등)로 강하게 공간 군집되는 구조적 분리 과정을 밝혀 왔다.\footnote{Åsa Bråmå, ```White Flight'? The Production and Reproduction of Immigrant Concentration Areas in Swedish Cities, 1990--2000,'' \textit{Urban Studies}, Vol.~43, No.~7 (2006), pp.~1127--1146; Tim S. Müller, Thomas U. Grund, and Johan H. Koskinen, ``Residential Segregation and `Ethnic Flight' vs.\ `Ethnic Avoidance' in Sweden,'' \textit{European Sociological Review}, Vol.~34, No.~3 (2018), pp.~268--285.}
+% [최종본 복원용 자가인용] J. Kim, \textit{An Analysis of the Effects of Housing Market Boom upon Segregation: Focused on the Case of Stockholm}, M.A.\ Thesis, Hankuk University of Foreign Studies (2019).
 
-이처럼 주거 분리와 사건 단위 판단, 성과지표 제도의 한계를 짚은 연구는 적지 않다. 그러나 주택시장에서 비롯된 강한 공간 분리가 지방정부의 아동복지 행정지표로 실제로 이어지는지를 공식 집계 자료로 대조한 실증 연구는 드물다. 기존 논의에서는 다섯 가지 구분이 놓쳐지곤 했다. 첫째, 같은 시점의 지역 간 차이(횡단면)와 지역 내 단기 변화(패널), 비가중 추정과 아동 인구가중(WLS) 추정, 나아가 평균과 중앙값(우측꼬리 왜도) 및 법정 4개월(120일) 초과 여부를 나누어 보지 않았다. 둘째, 상반기 조사기간과 연말 인구통계 사이의 시점 불일치(전년도 말 시차 $t-1$ 정합)를 점검하지 않았다. 셋째, 고비중 핵심 대도시의 체계적 미보고(MNAR 가능성)와 하위기관 비율 보고 대도시(스톡홀름·예테보리) 제외가 결론에 미치는 영향을 선택 경계와 포괄 분수로짓으로 확인하지 않았다. 넷째, 이진 절차 지표의 등락에서 출발점 충족률의 구성 효과와 24개월 점검 주기상 불가능한 1년 내 반전($0\to 1\to 0$, 응답 잡음)을 가려내지 못했다. 다섯째, 스웨덴 지방재정형평화(\textit{kommunala utjämningssystemet}) 아래에서 사후 공변량 편향(bad controls)을 피한 사전 통제 모형과 아동 이주배경 비중 정합 모형을 체계적으로 비교하지 않았다.
+그러나 주택시장에서 비롯된 강한 공간 분리가 지방정부의 아동복지 행정지표로 이어지는지를 공식 집계 자료로 대조한 실증 연구는 드물다. 기존 논의에서는 다섯 가지 구분이 놓쳐지곤 했다. 첫째, 지역 간 차이(횡단면)와 지역 내 단기 변화(패널), 비가중 추정과 아동 인구가중(WLS), 평균과 중앙값(우측꼬리 왜도) 및 법정 4개월(120일) 초과 여부를 나누어 보지 않았다. 둘째, 상반기 조사기간과 연말 인구통계 사이의 시점 불일치(전년도 말 시차 $t-1$ 정합)를 점검하지 않았다. 셋째, 고비중 핵심 대도시의 체계적 미보고(MNAR 가능성)와 하위기관 비율 보고 대도시(스톡홀름·예테보리) 제외의 영향을 선택 경계와 포괄 분수로짓으로 확인하지 않았다. 넷째, 이진 절차 지표의 등락에서 초기 구성 효과와 24개월 점검 주기상 불가능한 1년 내 반전($0\to 1\to 0$)을 가려내지 못했다. 다섯째, 스웨덴 지방재정형평화(\textit{kommunala utjämningssystemet}) 아래에서 사후 공변량 편향(bad controls)을 피한 사전 통제 모형과 아동 이주배경 비중 정합 모형을 체계적으로 비교하지 않았다.
 
 \subsection{연구 질문과 연구의 의의}
-이 연구는 어느 한쪽의 가설을 단정하지 않고, 지방정부의 이주배경 인구구성이 성격이 다른 두 아동복지 행정지표에서 일관된 취약성으로 나타나는지 공식 자료로 차분히 확인한다. 이를 위해 세 가지 세부 질문을 설정했다. 우선 일반 아동복지 조사기간(사례 1)에서 횡단면·법정 120일 초과 여부·지역 내 단기 변화가 같은 방향을 향하는지 살피고, 고비중 대도시의 비관측 선택(MNAR) 경계와 전년도 말($t-1$) 시차 정합, 평균(U33401)과 중앙값(U33402)의 가중치 민감도가 어떻게 갈리는지 점검한다. 다음으로 보호시설 동반 아동의 교육보장 서면절차(사례 2)에서 관측된 집단 격차의 등락이 상태전환 분해, 24개월 주기 응답변동성 진단, 288개 결측 경계, 그리고 스톡홀름·예테보리를 포함한 276개 포괄 분수로짓에서 어떻게 나타나는지 확인한다. 끝으로 사후 통제 편향을 배제한 2015년 사전 공변량 모형, 2024년 동시대 모형, 사례 1과 동일한 아동 이주배경 비중($F, Q$)을 적용했을 때도 인구구성이나 복지지출이 VIND28과 뚜렷한 관계를 맺는지, 그리고 행정지표에 공간 군집이 나타나는지 검정한다.
+이 연구는 지방정부의 이주배경 인구구성이 성격이 다른 두 아동복지 행정지표에서 일관된 취약성으로 나타나는지 세 가지 질문으로 차분히 확인한다. 우선 일반 아동복지 조사기간(사례 1)에서 횡단면·법정 120일 초과 여부·지역 내 단기 변화가 같은 방향을 향하는지 살피고, 고비중 대도시의 비관측 선택(MNAR) 경계와 전년도 말($t-1$) 시차 정합, 평균(U33401)과 중앙값(U33402)의 가중치 민감도를 점검한다. 다음으로 보호시설 동반 아동의 교육보장 서면절차(사례 2)에서 집단 격차의 등락이 상태전환 분해, 24개월 주기 응답변동성 진단, 288개 결측 경계, 그리고 스톡홀름·예테보리를 포함한 276개 포괄 분수로짓에서 어떻게 나타나는지 확인한다. 끝으로 2015년 사전 공변량 모형, 2024년 동시대 모형, 사례 1과 동일한 아동 이주배경 비중($F, Q$) 모형에서도 인구구성이나 복지지출이 VIND28과 뚜렷한 관계를 맺는지, 그리고 행정지표에 공간 군집이 나타나는지 검정한다.
 
-이 연구의 기여는 세 지점에 놓인다. 먼저 주택시장의 주거 분리로 이주배경 인구는 공간적으로 강하게 군집하지만 두 아동복지 행정지표는 서로 무관하고 공간 군집도 보이지 않는다는 점을 실증해, 주거 분리가 곧 행정 전반의 취약성으로 이어진다는 단순 일반화에 신중해야 함을 보여 준다. 또한 북유럽 공개비교 통계를 읽을 때 생기기 쉬운 네 가지 방법론적 함정을 공식 원자료로 직접 검증했다. 소수 소규모 지방정부의 레버리지와 평균–중앙값 우측꼬리 괴리, 고비중 대도시 미보고(MNAR)와 비율 보고 도시 제외, 이진 지표의 초기 구성 효과와 24개월 주기상 비정합적 1년 응답 변동성($0\to 1\to 0$), 그리고 장기 시차 노출변수에 사후 사회경제·재정 변수를 투입할 때 생기는 사후 통제 편향이 그것이다. 끝으로 스웨덴의 강력한 재정·비용 형평화라는 제도적 조건을 명시한 바탕 위에서 한국의 다문화·아동복지 평가 설계에 주는 조건부 정책 시사점을 정리한다.
+이 연구의 기여는 세 지점에 놓인다. 먼저 이주배경 인구는 공간적으로 강하게 군집하지만 두 아동복지 행정지표는 서로 무관하고 공간 군집도 보이지 않는다는 점을 실증해, 주거 분리가 곧 행정 전반의 취약성으로 이어진다는 단순 일반화에 신중해야 함을 보여 준다. 또한 북유럽 공개비교 통계를 읽을 때 생기기 쉬운 네 가지 방법론적 함정(소수 소규모 지방정부 레버리지 및 평균–중앙값 괴리, 고비중 대도시 미보고 및 비율 보고 도시 제외, 이진 지표의 초기 구성 효과 및 24개월 주기상 비정합적 1년 반전, 사후 통제 편향)을 공식 원자료로 직접 검증했다. 끝으로 스웨덴의 강력한 재정·비용 형평화 조건을 명시한 위에서 한국의 다문화·아동복지 평가 설계에 주는 조건부 정책 시사점을 정리한다.
 
 % =========================================================================
 % II. 이론적 배경, 제도적 맥락 및 자료
 % =========================================================================
-\FloatBarrier
 \section{이론적 배경, 제도적 맥락 및 자료}
 
 \subsection{분석 틀과 경쟁적 설명}
@@ -95,57 +94,19 @@ V. 논의 및 결론\par
 \begin{equation}
   D_{it} = g\!\left(L_{it}/K_{it},\; C_{it},\; \eta_{it}\right).
 \end{equation}
-여기서 $L_{it}$는 실제 접수되는 업무 수요, $K_{it}$는 조직이 이를 소화할 처리 역량, $C_{it}$는 통역 필요나 관계 기관 협조 같은 사건의 복잡성, $\eta_{it}$는 기관별 보고 관행과 측정 방식을 가리킨다. 이 식은 직접 추정하는 계량모형이 아니라 인구구성과 행정지표 사이에 작용할 수 있는 경로를 정리하기 위한 분석 틀이다. 오랜 기간 이주배경 주민 비중이 높았던 지역은 그만큼 전담 인력과 통역·협력 체계를 축적해 수요를 감당할 여력이 클 수 있다(조직적 적응). 반대로 짧은 기간 안에 특정 아동 집단의 비중이 빠르게 늘면 조직이 인력과 절차를 곧바로 맞추기 어려워 일시적인 병목이 생길 수 있다(행정 수요·과부하). 그렇다고 조사기간이 길어지는 현상을 곧바로 행정 지체로만 볼 수도 없다. 복합적인 사안을 법정 기한(4개월, 약 120일) 안에서 꼼꼼히 살피는 과정에서도 조사일수는 늘어나기 때문이다(사건 복잡성). 평균 일수뿐 아니라 중앙값과 법정 120일 초과 여부를 함께 보아야 하는 이유도 여기에 있다.
+여기서 $L_{it}$는 실제 접수되는 업무 수요, $K_{it}$는 조직의 처리 역량, $C_{it}$는 통역 필요나 관계 기관 협조 같은 사건의 복잡성, $\eta_{it}$는 기관별 보고 관행과 측정 방식을 가리킨다. 오랜 기간 이주배경 주민 비중이 높았던 지역은 전담 인력과 통역·협력 체계를 미리 축적해 수요를 감당할 여력이 클 수 있다(조직적 적응). 반대로 짧은 기간 안에 특정 아동 집단의 비중이 빠르게 늘면 인력과 절차를 곧바로 맞추기 어려워 일시적인 병목이 생길 수 있다(행정 수요·과부하). 또한 복합적인 사안을 법정 기한(4개월, 약 120일) 안에서 꼼꼼히 살피는 과정에서도 조사일수는 늘어나므로(사건 복잡성), 평균 일수뿐 아니라 중앙값과 법정 120일 초과 여부를 함께 보아야 한다.
 
-반면 VIND28 같은 서면 절차 지표는 성격이 다르다. 서면 절차가 충족으로 보고되려면 지방정부가 문서를 새로 마련해 공식 승인을 받는 과정(신규 충족)뿐 아니라 24개월 주기에 맞춰 계속 점검하고 갱신하는 과정(기존 유지)이 뒤따라야 한다. 서류상 절차를 갖추었다고 보고하는 것과 현장에서 보호시설 아동의 학교생활이 끊기지 않고 이어지는 것은 별개의 문제이며,\footnote{Selvik and Thjømøe (2021), pp.~1003--1015; Ekström and Hvenmark (2025), pp.~577--589.} 자기보고 설문 특성상 담당자 교체나 문항 해석 차이에 따른 측정 오차(감쇠 편향, attenuation bias)가 끼어들 여지도 적지 않다. 따라서 관측 응답 $R_{it}\in\{0,1\}$(또는 대도시 비율 $R_{it}\in[0,1]$)을 읽을 때는 집단 전체의 평균 충족률만 견주지 말고 직전 연도 상태에 따른 신규 진입·기존 유지 분해와 24개월 주기상 불가능한 1년 내 반전($0\to 1\to 0$) 비율을 함께 살펴야 한다. 표~\ref{tab:mechanisms}은 이 연구가 검토하는 다섯 가지 설명 관점과 현재 집계자료로 확인할 수 있는 범위를 정리한 것이다.
+반면 VIND28 같은 서면 절차 지표는 문서를 새로 마련해 공식 승인을 받는 과정(신규 충족)과 24개월 주기에 맞춰 점검하고 갱신하는 과정(기존 유지)을 모두 거쳐야 충족으로 보고된다. 서류상 절차 보유와 현장에서 보호시설 아동의 교육 연속성 보장은 별개의 문제이며,\footnote{Selvik and Thjømøe (2021), pp.~1003--1015; Ekström and Hvenmark (2025), pp.~577--589.} 자기보고 설문 특성상 담당자 교체나 문항 해석 차이에 따른 측정 오차(감쇠 편향, attenuation bias)가 끼어들 여지도 적지 않다. 따라서 관측 응답 $R_{it}\in\{0,1\}$(또는 대도시 비율 $R_{it}\in[0,1]$)을 읽을 때는 집단 평균 충족률만 견주지 말고 직전 연도 상태에 따른 신규 진입·기존 유지 분해와 24개월 주기상 불가능한 1년 내 반전($0\to 1\to 0$) 비율을 함께 살펴야 한다(다섯 가지 설명 관점과 집계자료 검증 한계 요약은 보충자료 표~S1 참조).
 
-\begin{table}[!htbp]\centering
-\caption{인구구성과 아동복지 행정지표의 관계를 설명하는 다섯 가지 관점과 검증 한계}\label{tab:mechanisms}
-\KSECSTableFont
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.19\linewidth}>{\raggedright\arraybackslash}p{.36\linewidth}>{\raggedright\arraybackslash}X@{}}
-\toprule
-\textbf{설명 관점} & \textbf{가능한 관측 양상} & \textbf{현재 집계자료의 검증 범위 및 한계} \\
-\midrule
-행정 수요·과부하 & 수요 대비 역량 부족으로 조사기간 연장 및 법정 120일 초과 증가 & 실제 신고·개시 건수 및 사건당 업무량 부재(총인력 N30223·경력 U33816 및 120일 초과 여부로 보조 점검) \\
-사건 복잡성 & 복합 사안·심층 검토에 따른 조사기간 연장 및 평균–중앙값 분화 & 개별 사건 구성, 통역 수요, 지원 개시일 미관측(평균·중앙값·우측꼬리 괴리로 간접 진단) \\
-조직적 적응 & 지역 간 수준(횡단면)과 지역 내 단기 변화(패널)의 엇갈림 & 3년 단기 패널로 장기 조직 학습 직접 확인 불가(전년도 말 시차 $t-1$ 정합 모형 병행) \\
-절차 공식화 & 신규 충족률과 기존 유지율의 분화, 대도시 조직 규모 효과 & 승인·점검 이력 및 현장 교육 연속성 이행 여부 미확인 \\
-보고 관행·측정 잡음 & 고비중 대도시의 체계적 미보고(MNAR), 담당자 교체에 따른 1년 내 반전($0\to 1\to 0$) & 2020–26년 문항 동등성·2024년 3월 26일 마감 확인; 사례 1 MNAR 경계 및 사례 2 24개월 주기 응답변동성 직접 검정 \\
-\bottomrule
-\end{tabularx}
-\par\smallskip{\footnotesize\raggedright 주: 각 관점은 집계자료의 조건부 패턴을 해석하는 분석 틀이며, 원자료에서 직접 측정하지 못한 미시 메커니즘의 인과적 입증을 주장하지 않는다. 출처: 선행연구 및 공식 지표 문서를 바탕으로 저자 정리.\par}
-\end{table}
+\subsection{제도적 맥락, 자료 구조 및 측정 검증}
+분석에 쓰인 공식 행정통계는 Kolada 공개 API v3, 스웨덴 통계청(SCB) API v2, 사회청(Socialstyrelsen) 공개 원자료에서 직접 수집했다(두 사례의 행정 차원·자료 구조·확장 비교 설계는 보충자료 표~S2 참조).
 
-\subsection{제도적 맥락과 측정 검증}
-분석에 쓰인 공식 행정통계는 Kolada 공개 API v3, 스웨덴 통계청(SCB) API v2, 사회청(Socialstyrelsen) 공개 원자료에서 직접 수집했다. 두 사례의 자료 구조와 비교 설계는 표~\ref{tab:design}에 정리했다.
+사례 1의 U33401은 0–20세 일반 아동·청소년 사회복지 조사가 시작되어 종결될 때까지 상반기에 걸린 평균 일수다(경제적 지원·가족법·친자확인 사안 제외).\footnote{RKA/Kolada, \textit{API v3: U33401, U33402, N02926, N30223 och U33816} (2026a), \nolinkurl{https://api.kolada.se/v3/docs} (검색일: 2026. 12. 7); RKA, \textit{Förändringar i insamlingen av data till KKiK 2025} (2025).} 남녀 합산값(\texttt{T})을 사용했고, 2025년부터 중단된 중앙값(U33402)은 2022–2024년 자료로 우측꼬리 왜도($\text{U33401}-\text{U33402}$) 및 SoL 법정 4개월(120일) 초과 여부($\mathbb{I}(\text{U33401}>120)$, $\max(0,\text{U33401}-120)$)와 함께 분석한다. 보조 통제변수는 0–20세 아동 1,000명당 사회복지사 상근환산인력(N30223)과 경력 1년 이상 사회복지학 전공 아동조사관 비율(U33816)이다.
 
-\begin{table}[!htbp]\centering
-\caption{두 사례의 행정 차원, 자료 구조 및 확장 비교 설계}\label{tab:design}
-\KSECSTableFont
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.18\linewidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
-\toprule
-\textbf{구분} & \textbf{사례 1: 조사기간 (처리 속도·업무부하)} & \textbf{사례 2: VIND28 (규범·절차 공식화)} \\
-\midrule
-행정 영역 & 일반 아동복지 조사(0–20세, SoL 4개월 원칙) & 가정폭력 보호시설 동반 아동 교육보장 서면절차 \\
-관측 범위 & 대도시권 51개·전국 290개 & 이진 비교 288개(유효 274개) + 포괄 분수 비교 290개(유효 276개, 스톡홀름·예테보리 포함) \\
-관측 기간 & 2022–2025년(아동배경·중앙값 2022–2024년; 시차 $t-1$용 SCB 2021–2023년 포함) & 2018–2026년(2020–26년 원문 동등성 확인) \\
-결과지표 & U33401 평균·U33402 중앙값·우측꼬리(평균$-$중앙값)·120일 초과 여부 & VIND28 충족 보고 여부(0/1) 및 대도시 하위기관 충족 비율($[0,1]$) \\
-핵심 설명변수 & 주민($M$)·아동($F, P, Q$, 0–17·0–20세, 당해 및 $t-1$ 시차) & 2015년·2024년 해외 출생 비중($M$) + 사례 1 정합 아동 비중($F, Q$) \\
-보조·통제변수 & 인력(N30223)·경력(U33816)·IPW·아동인구 WLS·MNAR 선택 경계 & 2015년 사전공변량·2024년 사회경제·재정결산·아동인구 가중 \\
-핵심 추정대상 & 횡단면·패널·WLS·시차($t-1$)·MNAR 경계·평균–중앙값 분화 & 연도별 격차, 결측 경계, 대칭 분해, 24개월 잡음 진단, 사전/동시대/포괄 분수로짓 \\
-\bottomrule
-\end{tabularx}
-\par\smallskip{\footnotesize\raggedright 주: 사례 2의 장기 연결표본은 191개(2024년 포함 190개, 제외 1곳은 비교집단 Söderköping 0582), 단기 연결표본은 263개(2024–2026년 3개년 연결표본은 257개)다. 대도시권 51개와 장기패널 고비중 집단 51개는 숫자만 같을 뿐 서로 다른 지방정부 집합이다. 출처: Kolada API v3, SCB TAB4824, Socialstyrelsen 공식 원자료 기준 저자 정리.\par}
-\end{table}
-
-사례 1의 U33401은 0–20세 일반 아동·청소년 사회복지 조사가 시작되어 종결될 때까지 상반기에 걸린 평균 일수다(경제적 지원·가족법·친자확인 사안 제외).\footnote{RKA/Kolada, \textit{API v3: U33401, U33402, N02926, N30223 och U33816} (2026a), \nolinkurl{https://api.kolada.se/v3/docs} (검색일: 2026. 12. 7); RKA, \textit{Förändringar i insamlingen av data till KKiK 2025} (2025).} 각 지방정부가 자체 보고한 남녀 합산값(\texttt{T})을 사용했다. 2025년부터 중앙값 지표(U33402) 산출이 중단되었기 때문에 2022–2024년 중앙값(U33402)과 우측꼬리 왜도 지표(평균$-$중앙값, $\text{U33401}-\text{U33402}$), 그리고 스웨덴 사회서비스법(SoL 11 kap.\ 2~\S)의 원칙적 법정 기한인 4개월(120일) 초과 여부($\mathbb{I}(\text{U33401}>120)$ 및 초과 일수 $\max(0,\text{U33401}-120)$)를 함께 분석한다. 보조 통제변수로는 0–20세 아동 1,000명당 사회복지사 상근환산인력(N30223)과 경력 1년 이상 사회복지학 전공 아동조사관 비율(U33816)을 활용한다.
-
-사례 2의 VIND28은 보호시설 동반 아동의 교육보장 서면 절차가 경영진의 공식 승인을 받아 갖추어져 있는지(\textit{Fråga i}, Ja/Nej)와 최근 24개월 안에 정기 점검을 거쳤는지(\textit{Fråga ii}, Ja/Nej/신설 예외 \textit{Ej aktuellt})를 묻는 설문 지표다.\footnote{Socialstyrelsen, \textit{Öppna jämförelser 2026—Våld i nära relationer}, Artikel 2026-6-10349, DATA·Analysstöd (2026a); Socialstyrelsen, \textit{Metodbeskrivning 2026—Öppna jämförelser}, Artikel 2026-6-10331 (2026b).} 신설 예외(\textit{Ej aktuellt})는 결측이 아니라 충족($\text{Ja}=1$)으로 편입되며 모든 문항이 필수 응답이어서 공표 코드 \texttt{..}는 순수한 미응답을 뜻한다. 스톡홀름(0180, 14개 구)과 예테보리(1480, 6개 사회국)는 하위 기관별 충족 비율(\%)을 보고한다. 이진 비교 모집단(288개, 2026년 유효 274개)에서는 임의 이진화를 피하되, 스웨덴 제1·2도시 제외에 따른 대표성 편향을 점검하기 위해 두 대도시의 연속 비율값($[0,1]$)을 그대로 포함한 290개 포괄 모집단(2026년 유효 276개) 분수로짓 분석을 병행한다. 특히 예테보리는 2025년 100.00\%에서 2026년 0.00\%로 급락했고 스톡홀름은 50.00\%에서 72.73\%로 상승했으므로(보충자료 표~S11), 두 도시의 포함 여부가 회귀 결과와 아동 인구가중 추정치에 미치는 영향을 직접 확인한다.
-
-2018–2022년 연도별 공식 Excel 원자료와 2024년 방법서(\nolinkurl{2024-6-9148}), 2026년 원자료·방법서를 직접 대조한 결과 2020년 이후 문항 문구·24개월 점검 주기·신설 예외 규칙이 모두 같았다.\footnote{Socialstyrelsen, \textit{Öppna jämförelser 2018--2022—Våld i nära relationer}, Artikel 2018-6-8, 2019-6-8, 2020-6-6790, 2021-6-7403, 2022-6-7933 (2018--2022); Socialstyrelsen, \textit{Metodbeskrivning 2024—Öppna jämförelser}, Artikel 2024-6-9148 (2024b).} 2018–2022년 288개 지방정부 원자료 코드 역시 2026년 통합 시트와 100\% 일치했고 비해당(\texttt{EA})은 전 기간 0건이었다(보충자료 표~S3). 또한 2024년 설문은 3월 26일에 최종 마감되어 4월 1일 보호시설 법 시행 6일 전의 사전 기준선에 해당함을 확인했다. 다만 4월 법 개편은 전국에 일괄 적용되어 미처치 비교집단이 없으므로, 이 연구는 법 개편의 인과적 효과를 주장하지 않는다.
+사례 2의 VIND28은 보호시설 동반 아동의 교육보장 서면 절차가 경영진의 공식 승인을 받았는지(\textit{Fråga i})와 최근 24개월 안에 정기 점검을 거쳤는지(\textit{Fråga ii}, 신설 예외 \textit{Ej aktuellt}는 충족 편입)를 묻는 설문 지표다.\footnote{Socialstyrelsen, \textit{Öppna jämförelser 2026—Våld i nära relationer}, Artikel 2026-6-10349, DATA·Analysstöd (2026a); Socialstyrelsen, \textit{Metodbeskrivning 2026—Öppna jämförelser}, Artikel 2026-6-10331 (2026b).} 모든 문항이 필수 응답이어서 공표 코드 \texttt{..}는 순수 미응답이다. 스톡홀름(0180, 14개 구)과 예테보리(1480, 6개 사회국)는 하위 기관별 충족 비율(\%)을 보고하므로 이진 비교 모집단(288개, 2026년 유효 274개)에서는 임의 이진화를 피하되, 제1·2도시 제외에 따른 대표성 편향을 점검하기 위해 두 대도시의 연속 비율값($[0,1]$)을 그대로 포함한 290개 포괄 모집단(유효 276개) 분수로짓을 병행한다(2025$\to$2026년 예테보리 100.00\%$\to$0.00\%, 스톡홀름 50.00\%$\to$72.73\%, 보충자료 표~S17). 2018–2022년 연도별 공식 Excel 원자료와 2024·2026년 방법서를 직접 대조한 결과 2020년 이후 문항 문구·24개월 점검 주기·신설 예외 규칙이 모두 일치했고 2018–2022년 288개 코드도 100\% 일치했으며 비해당(\texttt{EA})은 전 기간 0건이었다(보충자료 표~S6).\footnote{Socialstyrelsen, \textit{Öppna jämförelser 2018--2022—Våld i nära relationer}, Artikel 2018-6-8, 2019-6-8, 2020-6-6790, 2021-6-7403, 2022-6-7933 (2018--2022); Socialstyrelsen, \textit{Metodbeskrivning 2024—Öppna jämförelser}, Artikel 2024-6-9148 (2024b).} 2024년 설문은 3월 26일 최종 마감되어 4월 1일 법 시행 6일 전의 사전 기준선이나, 전국 일괄 시행이므로 개편의 인과적 효과는 주장하지 않는다.
 
 \subsection{인구구성, 보고 선택 및 사회경제·재정 자료}
-대도시권 51개(스톡홀름 26, 예테보리 13, 말뫼 12)는 SCB 공식 분류를 따랐다.\footnote{Statistiska centralbyrån (SCB), \textit{Storstadsområden 2005--} (2026), \nolinkurl{https://statistikdatabasen.scb.se/api/v2/codeLists/agg_RegionStoromr05-_1?lang=sv} (검색일: 2026. 12. 7).} 전체 주민 해외 출생 비중 $M_{it}$는 Kolada N02926(연말 기준)이며, 아동배경 지표는 SCB TAB4824 공식 API에서 전국 290개 지방정부 전체의 2015년 및 2021–2024년(0–17세 및 0–20세) 세부 분류 코드($A$: 해외 출생, $B$: 스웨덴 출생·양부모 해외 출생, $C$: 한 부모 해외 출생, $E$: 양부모 스웨덴 출생)를 추출해 구축했다.\footnote{SCB, \textit{Antal personer med utländsk eller svensk bakgrund (fin indelning) efter region, ålder och kön}, TAB4824, 2002--2024 (2025), \nolinkurl{https://statistikdatabasen.scb.se/api/v2/tables/TAB4824/metadata?lang=sv} (검색일: 2026. 12. 7).} 특히 기존 분석에서 빠졌던 2021년 말 자료를 추가로 확보해 2022–2024년 상반기 조사기간에 전년도 말($t-1$: 2021–2023년) 인구구성을 정확히 대응시키는 완전 3개년 시차 패널을 마련했다.
+대도시권 51개(스톡홀름 26, 예테보리 13, 말뫼 12)는 SCB 공식 분류를 따랐다.\footnote{Statistiska centralbyrån (SCB), \textit{Storstadsområden 2005--} (2026), \nolinkurl{https://statistikdatabasen.scb.se/api/v2/codeLists/agg_RegionStoromr05-_1?lang=sv} (검색일: 2026. 12. 7).} 전체 주민 해외 출생 비중 $M_{it}$는 Kolada N02926(연말 기준)이며, 아동배경 지표는 SCB TAB4824 공식 API에서 전국 290개 지방정부의 2015년 및 2021–2024년(0–17세·0–20세) 세부 분류 코드($A$: 해외 출생, $B$: 스웨덴 출생·양부모 해외 출생, $C$: 한 부모 해외 출생, $E$: 양부모 스웨덴 출생)를 추출해 구축했다.\footnote{SCB, \textit{Antal personer med utländsk eller svensk bakgrund (fin indelning) efter region, ålder och kön}, TAB4824, 2002--2024 (2025), \nolinkurl{https://statistikdatabasen.scb.se/api/v2/tables/TAB4824/metadata?lang=sv} (검색일: 2026. 12. 7).} 2021년 말 자료를 추가 확보해 2022–2024년 상반기 조사기간에 전년도 말($t-1$: 2021–2023년) 인구구성을 대응시키는 완전 3개년 시차 패널도 마련했다.
 \begin{equation}
 \begin{aligned}
   F_{it} &= 100\frac{A_{it}+B_{it}}{A_{it}+B_{it}+C_{it}+E_{it}},\\
@@ -153,94 +114,54 @@ V. 논의 및 결론\par
   Q_{it} = 100\frac{B_{it}}{B_{it}+C_{it}+E_{it}}.
 \end{aligned}
 \end{equation}
-기본 분석은 0–17세를 기준으로 삼되 U33401 조사 연령에 맞춘 0–20세 지표($F_{0\text{--}20}, P_{0\text{--}20}, Q_{0\text{--}20}$)와 0–20세 아동 인구수($A_{20}+B_{20}+C_{20}+E_{20}$) 가중 분석을 병행한다.
+기본 분석은 0–17세 기준이며 U33401 조사 연령에 맞춘 0–20세 지표($F_{0\text{--}20}$, $P_{0\text{--}20}$, $Q_{0\text{--}20}$)와 0–20세 아동 인구수 가중 분석을 병행한다.
 
-\begin{table}[!htbp]\centering
-\caption{조사기간(U33401)의 연도별 유효 보고 범위와 보고율}\label{tab:reporting}
-\KSECSTableFont
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
-\toprule
-\textbf{연도} & \textbf{스톡홀름} & \textbf{예테보리} & \textbf{말뫼} & \textbf{대도시권(\%)} & \textbf{전국(\%)} \\
-\midrule
-2022 & 21/26 & 10/13 & 11/12 & 42/51 (82.35) & 216/290 (74.48) \\
-2023 & 20/26 & 10/13 & 12/12 & 42/51 (82.35) & 206/290 (71.03) \\
-2024 & 22/26 & 11/13 & 11/12 & 44/51 (86.27) & 195/290 (67.24) \\
-2025 & 22/26 & 10/13 & 9/12  & 41/51 (80.39) & 177/290 (61.03) \\
-\bottomrule
-\end{tabular*}
-\par\smallskip{\footnotesize\raggedright 주: 분자는 성별 전체 합산값(\texttt{T}) 유효 보고 지방정부 수. 미보고는 결측으로 처리. 출처: Kolada API v3(U33401).\par}
-\end{table}
+조사기간(U33401)의 전국 유효 보고 지방정부는 2022년 216곳(74.48\%)에서 2025년 177곳(61.03\%)으로 줄었으며(2024년 대도시권 44/51곳 86.27\%, 전국 195/290곳 67.24\%; 연도별 전체 현황은 보충자료 표~S3), 보고 여부도 무작위로 보기 어렵다. 2024년 전국 기준에서는 보고 지역이 미보고 지역보다 인구가 크고($\text{SMD}=+0.365$), 소득이 높으며($+0.483$), 빈곤율이 낮았다($-0.426$). 반면 대도시권 51곳 내부에서는 미보고 7곳의 평균 해외 출생 비중이 27.14\%로 보고한 44곳(20.25\%, $\text{SMD}=-0.651$)보다 크게 높았고, Botkyrka($Q=46.94\%$), Upplands Väsby($37.85\%$), Göteborg 중심시($29.99\%$), Huddinge($27.47\%$) 등 최상위 비중 도시가 미보고 집단에 몰려 있다(보충자료 표~S10). 업무 과부하가 심한 고비중 대도시가 자발적 보고를 빠뜨렸다면 관측 공변량 조건부 무작위 결측(MAR)을 전제하는 역확률가중(IPW)만으로 교정되지 않는 비관측 선택(MNAR)에 해당한다. 이에 IPW와 더불어 사례 1에 비모수적 선택 경계(Manski bounds) 및 법정 120일·최댓값 MNAR 스트레스 검정을 적용한다.
 
-표~\ref{tab:reporting}에서 두드러지는 점은 전국 보고 지방정부 수가 해마다 줄어든다는 사실이다. 2022년 216곳(74.48\%)이던 보고 지역은 2025년 177곳(61.03\%)까지 낮아졌다. 보고 여부 역시 무작위로 보기 어렵다. 2024년 전국 290곳 기준에서 보고 지역(195곳)은 미보고 지역(95곳)보다 인구가 크고($\text{SMD}=+0.365$), 소득이 높으며($+0.483$), 빈곤율은 낮았다($-0.426$). 반면 대도시권 51곳 내부에서는 정반대 양상이 나타났다. 미보고 7곳의 평균 해외 출생 비중이 27.14\%로 보고한 44곳(20.25\%, $\text{SMD}=-0.651$)보다 크게 높았고, 스웨덴에서 이주배경 비중이 최상위권인 Botkyrka($Q=46.94\%$), Upplands Väsby($37.85\%$), Göteborg 중심시($29.99\%$), Huddinge($27.47\%$)가 이 미보고 집단에 몰려 있다(보충자료 표~S7). 만약 행정 과부하가 심한 고비중 대도시일수록 자발적 통계 보고를 빠뜨렸다면, 이는 관측 공변량 조건부 무작위 결측(MAR)을 전제하는 역확률가중(IPW)만으로 교정되지 않는 비관측 선택(MNAR)에 해당한다. 이에 본 연구는 IPW와 더불어 사례 1에 비모수적 선택 경계(Manski bounds) 및 법정 120일·최댓값 MNAR 스트레스 검정을 함께 적용한다.
-
-사례 2의 기초 인구비중 $X_i$는 분석 기간(2018–2026년)보다 앞선 2015년 해외 출생 주민 비중으로 고정했으며, 고비중 집단($H_i=1$)은 전국 상위 25\%(제75백분위수, 15.66\%) 이상으로 정했다. 191개 장기패널과 2024년 포함 190개 공통표본의 차이인 1개 지방정부는 비교집단 소속 Söderköping(0582, 2015년 비중 5.56\%, 2023·2025·2026년 모두 비충족, 2024년 미응답)으로 확인되었다. 사례 1과의 변수 정합성을 확인하기 위해 사례 2 로짓에 SCB TAB4824 아동 이주배경 비중($F_{0\text{--}17}, Q_{0\text{--}17}, Q_{0\text{--}20}$)을 직접 투입하는 검증도 추가한다. 사회경제·지방재정결산 변수는 Kolada API v3에서 전국 290개 지방정부 전체에 결측 없이 결합했다(표~\ref{tab:controls}, 기술통계는 보충자료 표~S2).\footnote{RKA/Kolada, \textit{API v3: N00905, N02280, N01455, N01951, N02926, N30005, N33016, N03067, N03010 (2015, 2021--2025)} (2026b), \nolinkurl{https://api.kolada.se/v3/docs} (검색일: 2026. 12. 7).}
-
-\begin{table}[!htbp]\centering
-\caption{사회경제 및 지방재정결산 통제변수 정의 (전국 290개 결측 없음)}\label{tab:controls}
-\KSECSTableFont
-\resizebox{\linewidth}{!}{%
-\begin{tabular}{llll}
-\toprule
-\textbf{지표 코드} & \textbf{기준 연도} & \textbf{정의·단위} & \textbf{회귀 단위} \\
-\midrule
-N00905 & 2015/2024 & 중위 순소득(20세 이상, SEK) & 50,000 SEK \\
-N02280 & 2024 & BAS 실업률(20–64세, \%) & 1\%p \\
-N01455 & 2015/2024 & 지속적 절대 저소득률(25세 이상, \%) & 1\%p \\
-N01951 & 2015/2024/2025 & 연말 주민 수(명) & 자연로그 \\
-N02926 & 2015/2021–25 & 해외 출생 주민 비율(\%) & 5\%p \\
-N33016 & 2024/2025 & 아동·청소년 복지 결산 순지출(SEK/인) & 1,000 SEK/인 \\
-N30005 & 2024/2025 & 개인·가족복지(IFO) 결산 순지출(SEK/인) & 1,000 SEK/인 \\
-N03067 & 2024/2025 & 지방정부 전체 순운영비(SEK/인) & 10,000 SEK/인 \\
-N03010 & 2024/2025 & 지방정부 조세수입(SEK/인) & 10,000 SEK/인 \\
-\bottomrule
-\end{tabular}}
-\par\smallskip{\footnotesize\raggedright 주: 사후 공변량 편향을 배제한 2015년 사전공변량 모형(\texttt{L\_Base15})에는 2015년 로그 인구·중위 순소득·지속적 저소득률만 투입한다. 2024년 동시대 모형(\texttt{L\_Contemp24}) 및 시점 정합 비교 모형(\texttt{L3})에는 2024년 결산 지표를 투입한다. 출처: Kolada API v3, SCB RS.\par}
-\end{table}
+사례 2의 기초 인구비중 $X_i$는 분석 기간 이전인 2015년 해외 출생 주민 비중으로 고정했고, 고비중 집단($H_i=1$)은 전국 상위 25\%(제75백분위수, 15.66\%) 이상으로 정했다. 191개 장기패널과 2024년 포함 190개 공통표본의 차이인 1곳은 비교집단 Söderköping(0582, 2015년 비중 5.56\%, 2023·2025·2026년 비충족, 2024년 미응답)으로 확인되었다(표본 흐름은 보충자료 표~S4). 사회경제·지방재정결산 통제변수(2015·2024년 로그 인구 N01951, 중위 순소득 N00905, 지속적 저소득률 N01455, 2024년 BAS 실업률 N02280, 2024–2025년 아동복지 순지출 N33016, 개인·가족복지 IFO 순지출 N30005, 전체 순운영비 N03067, 조세수입 N03010)는 Kolada API v3에서 전국 290개 전체에 결측 없이 결합했다(변수 정의 및 기술통계는 보충자료 표~S5).\footnote{RKA/Kolada, \textit{API v3: N00905, N02280, N01455, N01951, N02926, N30005, N33016, N03067, N03010 (2015, 2021--2025)} (2026b), \nolinkurl{https://api.kolada.se/v3/docs} (검색일: 2026. 12. 7).}
 
 % =========================================================================
 % III. 추정대상과 분석방법
 % =========================================================================
-\FloatBarrier
 \section{추정대상과 분석방법}
 
 \subsection{사례 1: 횡단면, TWFE, 인구가중(WLS), 시차($t-1$) 정합 및 MNAR 경계}
-사례 1에서는 먼저 2024년 평균 조사기간 $D_{i,2024}$에 네 가지 인구비중 $Z\in\{M,F,P,Q\}$(2015년·2024년 기준)을 하나씩 넣어 대도시권 고정효과 $\gamma_{m(i)}$와 HC3 표준오차를 적용한 횡단면 OLS를 추정한다. 이어 2022–2024년 단기 패널에서 지방정부·연도 이원고정효과(TWFE) 모형을 지방정부 군집 표준오차(CR1)와 $t(G-1)$ 분포로 추정한다.\footnote{A. Colin Cameron and Douglas L. Miller, ``A Practitioner's Guide to Cluster-Robust Inference,'' \textit{Journal of Human Resources}, Vol.~50, No.~2 (2015), pp.~317--372.}
+사례 1에서는 2024년 평균 조사기간 $D_{i,2024}$에 네 인구비중 $Z\in\{M,F,P,Q\}$(2015·2024년 기준)을 하나씩 넣어 대도시권 고정효과 $\gamma_{m(i)}$와 HC3 표준오차를 적용한 횡단면 OLS를 추정하고, 2022–2024년 단기 패널에서 지방정부·연도 이원고정효과(TWFE) 모형을 지방정부 군집 표준오차(CR1)와 $t(G-1)$ 분포로 추정한다.\footnote{A. Colin Cameron and Douglas L. Miller, ``A Practitioner's Guide to Cluster-Robust Inference,'' \textit{Journal of Human Resources}, Vol.~50, No.~2 (2015), pp.~317--372.}
 \begin{equation}
   D_{i,2024} = \alpha + \beta_B Z_{i,s} + \gamma_{m(i)} + \epsilon_i, \qquad
   D_{it} = \alpha_i + \lambda_t + \beta_W Z_{it} + \epsilon_{it}.
 \end{equation}
-여러 지표를 한꺼번에 검정할 때 생기는 우연한 유의성을 통제하기 위해 횡단면 8개 검정(2015·2024년 각 4개, 전수 결과는 보충자료 표~S5)과 패널 4개 검정에 Benjamini–Hochberg(BH) 보정을 적용한다.\footnote{Yoav Benjamini and Yosef Hochberg, ``Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing,'' \textit{Journal of the Royal Statistical Society: Series B (Methodological)}, Vol.~57, No.~1 (1995), pp.~289--300.} 균형패널에서는 지역 내 변화($b_W$)와 지역 간 수준($b_B$) 차이를 한 식에서 검정하는 within-between 모형도 병행한다.\footnote{Andrew Bell and Kelvyn Jones, ``Explaining Fixed Effects: Random Effects Modeling of Time-Series Cross-Sectional and Panel Data,'' \textit{Political Science Research and Methods}, Vol.~3, No.~1 (2015), pp.~133--153.}
+횡단면 8개 검정(2015·2024년 각 4개, 보충자료 표~S8)과 패널 4개 검정에는 Benjamini–Hochberg(BH) 보정을 적용하고,\footnote{Yoav Benjamini and Yosef Hochberg, ``Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing,'' \textit{Journal of the Royal Statistical Society: Series B (Methodological)}, Vol.~57, No.~1 (1995), pp.~289--300.} 균형패널에서는 지역 내 변화($b_W$)와 지역 간 수준($b_B$) 차이를 검정하는 within-between 모형을 병행한다.\footnote{Andrew Bell and Kelvyn Jones, ``Explaining Fixed Effects: Random Effects Modeling of Time-Series Cross-Sectional and Panel Data,'' \textit{Political Science Research and Methods}, Vol.~3, No.~1 (2015), pp.~133--153.}
 
-단기 패널의 지역 내 변동은 측정오차와 시점 설정에 민감하기 쉽다.\footnote{Zvi Griliches and Jerry A. Hausman, ``Errors in Variables in Panel Data,'' \textit{Journal of Econometrics}, Vol.~31, No.~1 (1986), pp.~93--118.} 이에 본 연구는 기존 사례 1 분석에 네 가지 진단을 덧붙인다. 먼저 상반기(1–6월) 조사기간 $D_{it}$에 당해 연말(12월 31일) 인구를 넣을 때 생기는 시점 역전을 바로잡기 위해 2021–2023년 말 SCB TAB4824($Z_{i,t-1}$)를 2022–2024년 상반기 조사기간에 맞춘 완전 3개년 시차 TWFE·WLS를 추정한다. 다음으로 평균(U33401)과 중앙값(U33402)의 WLS 결과가 왜 갈리는지 확인하기 위해 우측꼬리 왜도 지표 $\text{Skew}_{it} = \text{U33401}_{it} - \text{U33402}_{it}$를 종속변수로 한 TWFE·WLS와 중앙값 WLS의 43개 지방정부 단일 제외(LOO) 및 상위 3개 소규모 지방정부 제외 민감도를 계산한다. 이어 SoL상 법정 4개월(120일) 상한 초과 여부 $\mathbb{I}(\text{U33401}_{it}>120)$와 초과 일수 $\max(0,\text{U33401}_{it}-120)$를 별도 결과변수로 점검한다. 끝으로 2024년 횡단면에서 미보고 지방정부의 잠재 조사기간이 관측 분포의 $[p_{10}, p_{90}]$ 또는 $[\min, \max]$에 놓인다는 가정 아래 Frisch–Waugh–Lovell 잔차 부호에 따라 극단 배정한 결정론적 Manski 경계를 구하고, 미보고 지역 전원이 법정 상한(120일) 또는 대도시권 최댓값(137일)에 도달한 지연 시나리오를 검정한다.\footnote{Charles F. Manski, ``Anatomy of the Selection Problem,'' \textit{Journal of Human Resources}, Vol.~24, No.~3 (1989), pp.~343--360.}
+단기 패널의 지역 내 변동은 측정오차와 시점 설정에 민감하기 쉽다.\footnote{Zvi Griliches and Jerry A. Hausman, ``Errors in Variables in Panel Data,'' \textit{Journal of Econometrics}, Vol.~31, No.~1 (1986), pp.~93--118.} 이에 네 가지 진단을 덧붙인다. 먼저 상반기(1–6월) 조사기간에 2021–2023년 말 SCB TAB4824($Z_{i,t-1}$)를 맞춘 완전 3개년 시차 TWFE·WLS를 추정한다. 다음으로 평균(U33401)과 중앙값(U33402)의 WLS 괴리를 규명하기 위해 우측꼬리 왜도 $\text{Skew}_{it} = \text{U33401}_{it} - \text{U33402}_{it}$ 회귀와 중앙값 WLS의 43개 단일 제외(LOO)·상위 3개 소규모 지역 제외 민감도를 계산한다. 이어 SoL 법정 4개월(120일) 초과 여부 $\mathbb{I}(\text{U33401}_{it}>120)$와 초과 일수 $\max(0,\text{U33401}_{it}-120)$를 별도 결과변수로 점검한다. 끝으로 2024년 횡단면에서 미보고 지역의 잠재 조사기간이 관측 분포의 $[p_{10}, p_{90}]$ 또는 $[\min, \max]$에 놓인다는 가정 아래 FWL 잔차 부호로 극단 배정한 결정론적 Manski 경계와, 미보고 지역 전원이 법정 상한(120일) 또는 최댓값(137일)에 도달한 지연 시나리오를 검정한다.\footnote{Charles F. Manski, ``Anatomy of the Selection Problem,'' \textit{Journal of Human Resources}, Vol.~24, No.~3 (1989), pp.~343--360.}
 
 \subsection{사례 2: 대칭 상태전환 분해, 24개월 주기 응답변동성 진단 및 포괄 분수로짓}
-장기 연결표본($S_i=1$)에서 직전 시점 $s$에서 시점 $t$로 넘어갈 때 신규 충족률 $a_h=N_{01,h}/(N_{00,h}+N_{01,h})$, 기존 유지율 $m_h=N_{11,h}/(N_{10,h}+N_{11,h})$, 두 집단 산술평균($\bar{p},\bar{a},\bar{m}$)을 이용한 대칭 항등식 분해는 다음과 같다.
+장기 연결표본($S_i=1$)에서 직전 시점 $s$에서 시점 $t$로 넘어갈 때 신규 충족률 $a_h$, 기존 유지율 $m_h$, 두 집단 산술평균($\bar{p},\bar{a},\bar{m}$)을 이용한 대칭 항등식 분해는 다음과 같다.
 \begin{equation}\label{eq:decomp}
   \Delta p_1 - \Delta p_0
   = \underbrace{(1-\bar{p})(a_1-a_0)}_{\text{신규 충족률 차이}}
   + \underbrace{\bar{p}(m_1-m_0)}_{\text{기존 유지율 차이}}
   - \underbrace{(1+\bar{a}-\bar{m})(p_{1s}-p_{0s})}_{\text{초기 충족률 구성 차이}}.
 \end{equation}
-여기에 24개월 점검 주기 만료와 설문 응답 변동성(측정 잡음)을 가려내는 직접 검정을 추가한다. VIND28은 승인·점검일로부터 24개월간 유효하므로, 2024년 비충족이었다가 2025년 초에 새로 충족으로 바뀐 지방정부($0\to 1$)는 논리적으로 2026년 2–3월 조사에서 기한 만료로 이탈할 수 없다. 따라서 2024–2026년 3개년 연결표본($N=257$)에서 2025년 신규 충족 집단의 2026년 이탈률($0\to 1\to 0$)과 만료가 가능한 2024–2025년 연속 충족 집단의 이탈률($1\to 1\to 0$)을 견주고, 2020–2026년 완전 7개년 표본($N=213$)에서 전체 $0\to 1\to 0$ 반전 빈도도 산출한다.
+여기에 24개월 점검 주기 만료와 설문 응답 변동성을 가려내는 직접 검정을 도입한다. VIND28은 승인·점검일로부터 24개월간 유효하므로, 2024년 비충족이었다가 2025년 초 새로 충족으로 바뀐 지방정부($0\to 1$)는 논리적으로 2026년 2–3월 조사에서 기한 만료로 이탈할 수 없다. 따라서 2024–2026년 연결표본($N=257$)에서 2025년 신규 충족 집단의 2026년 이탈률($0\to 1\to 0$)과 만료 가능한 2024–2025년 연속 충족 집단의 이탈률($1\to 1\to 0$)을 견주고, 2020–2026년 7개년 완전 표본($N=213$)의 전체 반전 빈도도 산출한다.
 
-다변량 로짓에서는 2015년 노출변수에 2024년 실업·저소득·재정을 통제할 때 생길 수 있는 사후 통제 편향(매개·충돌변수 조정)과 로짓 승산비의 비축약성(non-collapsibility)을 염두에 두어야 한다.\footnote{Sander Greenland, James M. Robins, and Judea Pearl, ``Confounding and Collapsibility in Causal Inference,'' \textit{Statistical Science}, Vol.~14, No.~1 (1999), pp.~29--46.} 이를 분리하기 위해 사후 변수를 배제한 2015년 사전 공변량 모형(\texttt{L\_Base15}), 노출변수와 공변량 시점을 맞춘 2024년 동시대 모형(\texttt{L\_Contemp24}), 기존 시점 정합 비교 모형(\texttt{L3}, 2015년 비중 + 2024년 사회경제·재정)을 나란히 추정한다. 또한 스톡홀름과 예테보리를 빼지 않고 연속 비율 $R_{it}\in[0,1]$을 그대로 투입하는 Papke–Wooldridge(1996) 유사-이항 포괄 분수로짓($N=276$, 비가중 및 0–20세 아동 인구가중)을 21개 주 단위 해석적 CR1 군집 샌드위치 분산($t(20)$)으로 추정하고,\footnote{Leslie E. Papke and Jeffrey M. Wooldridge, ``Econometric Methods for Fractional Response Variables with an Application to 401(k) Plan Participation Rates,'' \textit{Journal of Applied Econometrics}, Vol.~11, No.~6 (1996), pp.~619--632.} 핵심 모형마다 승산비(OR) 구간과 평균한계효과(AME) 델타 구간 및 $p$값을 함께 보고한다.
+다변량 로짓에서는 2015년 노출변수에 2024년 실업·저소득·재정을 통제할 때 생기는 사후 통제 편향과 승산비의 비축약성(non-collapsibility)을 염두에 두어야 한다.\footnote{Sander Greenland, James M. Robins, and Judea Pearl, ``Confounding and Collapsibility in Causal Inference,'' \textit{Statistical Science}, Vol.~14, No.~1 (1999), pp.~29--46.} 이를 분리하기 위해 2015년 사전 공변량 모형(\texttt{L\_Base15}), 2024년 동시대 모형(\texttt{L\_Contemp24}), 기존 비교 모형(\texttt{L3})을 나란히 추정한다. 또한 스톡홀름과 예테보리의 연속 비율 $R_{it}\in[0,1]$을 그대로 투입하는 Papke–Wooldridge(1996) 유사-이항 포괄 분수로짓($N=276$, 비가중 및 아동 인구가중)을 21개 주 단위 해석적 CR1 군집 샌드위치 분산($t(20)$)으로 추정하고,\footnote{Leslie E. Papke and Jeffrey M. Wooldridge, ``Econometric Methods for Fractional Response Variables with an Application to 401(k) Plan Participation Rates,'' \textit{Journal of Applied Econometrics}, Vol.~11, No.~6 (1996), pp.~619--632.} 승산비(OR) 구간과 평균한계효과(AME) 구간을 함께 보고한다.
 \begin{equation}
   \mathbb{E}\!\left[R_{i,t}\mid X_i, Z_i, B_i\right] = \Lambda\!\left(\alpha + \beta X_i/5 + Z_i'\gamma + B_i'\delta\right),\qquad t\in\{2025, 2026\}.
 \end{equation}
-끝으로 사례 1과 동일한 아동 이주배경 비중($F_{0\text{--}17}, Q_{0\text{--}17}, Q_{0\text{--}20}$)으로 $X_i$를 대체해 변수 정합성을 살피고, 대표점 $k$-NN 및 공식 SCB 경계(\texttt{Kommun\_Sweref99TM.shp}) Queen 인접 행렬에서 Global Moran's $I$(999회 순열검정)를 확인한다.
+끝으로 사례 1과 동일한 아동 이주배경 비중($F_{0\text{--}17}, Q_{0\text{--}17}$) 대체 검증과 대표점 $k$-NN 및 공식 SCB 경계(\texttt{Kommun\_Sweref99TM.shp}) Queen 인접 Global Moran's $I$(999회 순열검정)를 수행한다.
 
 % =========================================================================
 % IV. 실증분석 결과
 % =========================================================================
-\FloatBarrier
 \section{실증분석 결과}
 
 \subsection{사례 1: 조사기간의 지역 간 수준, MNAR 경계, 시차 패널 및 평균–중앙값 괴리}
 
 \subsubsection{횡단면 비교, 법정 120일 상한 및 MNAR 선택 경계}
-2024년 대도시권 44개 보고 지방정부의 평균 조사기간은 100.70일(표준편차 13.48일; 스톡홀름 권역 103.43일, 예테보리 92.00일, 말뫼 103.95일)로 스웨덴 사회서비스법(SoL)의 원칙적 법정 상한인 4개월(약 120일) 이내였다. 2024년 120일을 넘긴 지방정부는 대도시권 44곳 중 4곳(Värmdö 125일, Haninge 127일, Nykvarn 137일, Stockholm 120.4일), 전국 195곳 중 13곳(6.7\%)에 그쳤다. 표~\ref{tab:case1_base}의 A부분을 보면 같은 시점의 지역 간 횡단면 비교에서 네 인구비중($M,F,P,Q$)의 계수는 모두 미세한 음수($-0.216$일에서 $-0.123$일)였고, 2015년 기준 모형을 합친 8개 검정의 BH 보정 $p$값도 모두 $.419$로 유의하지 않았다(2015년 4개 모형 전체 수치는 보충자료 표~S5). 전국 195개 횡단면에서도 $Q$의 기울기는 $-0.124$일($p=.294$)이었고, 0–20세 아동 인구가중(Pop20 WLS)에서도 대도시권($-0.232$일, $p=.251$)과 전국($+0.024$일, $p=.871$) 모두 비유의했다. 법정 120일 초과 여부($\mathbb{I}(\text{U33401}>120)$) 역시 대도시권($-0.0027$, $p=.459$)과 전국($-0.0017$, $p=.383$) 횡단면 모두 $Q$와 관련이 없었다.
+2024년 대도시권 44개 보고 지방정부의 평균 조사기간은 100.70일(표준편차 13.48일; 스톡홀름 103.43일, 예테보리 92.00일, 말뫼 103.95일)로 SoL 법정 상한인 4개월(120일) 이내였다. 120일을 넘긴 지역은 대도시권 44곳 중 4곳(Värmdö 125일, Haninge 127일, Nykvarn 137일, Stockholm 120.4일), 전국 195곳 중 13곳(6.7\%)에 그쳤다. 표~\ref{tab:case1_base}A의 횡단면 비교에서 네 인구비중($M,F,P,Q$) 계수는 모두 미세한 음수($-0.216$일에서 $-0.123$일)였고 2015년 기준을 합친 8개 검정의 BH 보정 $p$값은 모두 $.419$였다(보충자료 표~S8). 전국 195개 횡단면($Q=-0.124$일, $p=.294$), 0–20세 아동 인구가중(대도시권 $-0.232$일, $p=.251$; 전국 $+0.024$일, $p=.871$), 법정 120일 초과 여부(대도시권 $-0.0027$, $p=.459$; 전국 $-0.0017$, $p=.383$) 모두 $Q$와 관련이 없었다.
 
-대도시권 미보고 7곳(Botkyrka, Upplands Väsby, Göteborg, Huddinge 등)에 고비중 핵심 지방정부가 몰려 있다는 비관측 선택(MNAR) 우려를 점검한 결과도 비슷하다(보충자료 표~S6). 미보고 7곳 전원이 법정 상한인 120일까지 지연되었다고 가정해도 2024년 대도시권 $Q$ 기울기는 비가중 $+0.044$일($p=.812$), Pop20 WLS $+0.153$일($[-0.570, +0.877]$, $p=.672$)에 머물렀다. 미보고 7곳 전원에 관측 최댓값인 137일을 배정해도 Pop20 WLS 기울기는 $+0.369$일($p=.487$)로 유의하지 않았고, 관측 $[p_{10}, p_{90}]$ 기반의 적대적 Manski 경계도 $[-0.363, +0.202]$일(비가중 $[-0.289, +0.102]$일)로 0을 중심으로 좁게 놓였다. 다만 극단 최솟값–최댓값($[67, 137]$일) 경계는 $[-0.752, +0.603]$일로 넓어지므로, 미보고 핵심 대도시의 실제 지연 가능성까지 완전히 배제하지 않고 해석 범위를 보고 지방정부와 스트레스 시나리오 안으로 한정하는 편이 정확하다.
+대도시권 미보고 7곳(Botkyrka, Upplands Väsby, Göteborg, Huddinge 등)에 대한 MNAR 선택 경계·스트레스 검정 결과도 비슷하다(보충자료 표~S9). 미보고 7곳 전원이 법정 상한인 120일까지 지연되었다고 가정해도 2024년 대도시권 $Q$ 기울기는 비가중 $+0.044$일($p=.812$), Pop20 WLS $+0.153$일($[-0.570, +0.877]$, $p=.672$)에 머물렀다. 전원에 관측 최댓값(137일)을 배정해도 WLS 기울기는 $+0.369$일($p=.487$)로 비유의했고, 관측 $[p_{10}, p_{90}]$ 기반 Manski 경계 역시 $[-0.363, +0.202]$일(비가중 $[-0.289, +0.102]$일)로 0을 중심으로 좁게 놓였다. 다만 극단 $[67, 137]$일 경계는 $[-0.752, +0.603]$일로 넓어지므로, 해석 범위는 보고 지방정부와 스트레스 시나리오 안으로 한정하는 편이 정확하다.
 
 \begin{table}[!htbp]\centering
 \caption{대도시권 조사기간(U33401)과 인구구성의 횡단면 및 기본 패널(TWFE) 기울기}\label{tab:case1_base}
@@ -263,11 +184,11 @@ $P$ (2022–2024) & $+4.60$ & $[-0.94,\; +10.14]$ & 126/43 & .101 (.101) \\
 $Q$ (2022–2024) & $+6.70$ & $[+2.16,\; +11.23]$ & 126/43 & .0048 (.019) \\
 \bottomrule
 \end{tabular}}
-\par\smallskip{\footnotesize\raggedright 주: 단위는 비중 1\%포인트당 조사일수. BH는 횡단면 8개(2015·2024년 각 4개, 표~S5 참조), 패널 4개 검정 기준 정확한 Benjamini–Hochberg 보정 $p$값. 출처: SCB TAB4824·Kolada API v3, 저자 추정.\par}
+\par\smallskip{\footnotesize\raggedright 주: 단위는 비중 1\%포인트당 조사일수. BH는 횡단면 8개(보충자료 표~S8), 패널 4개 검정 기준 보정 $p$값. 출처: SCB TAB4824·Kolada API v3, 저자 추정.\par}
 \end{table}
 
 \subsubsection{지역 내 단기 변화, 시차($t-1$) 정합 및 평균–중앙값 괴리의 해명}
-대도시권 비가중 TWFE(표~\ref{tab:case1_base}B)에서는 $F$($+5.38$일, BH $.046$)와 $Q$($+6.70$일, $[2.16, 11.23]$, $p=.0048$, 와일드 부트스트랩 $p=.0138$)가 양의 기울기를 보였다. 그러나 표~\ref{tab:case1_metro}과 그림~\ref{fig:case1_forest}에서 보듯, 평균 조사기간(U33401)의 양의 기울기는 세 가지 측면에서 흔들림이 크다. 첫째, 비가중 회귀 분자의 72.1\%를 차지하는 세 곳(Upplands-Bro 35.7\%, Nynäshamn 19.0\%, Öckerö 17.4\%)은 대도시권 전체 0–20세 아동 인구의 2.07\%에 불과한 소규모 지방정부다(보충자료 표~S8). 특히 Öckerö는 $Q$가 1.93\%에서 1.90\%로 사실상 변동이 없는데도 연도 고정효과 제거 뒤 음의 잔차가 조사일수 하락(140$\to$112일)과 곱해져 큰 양의 레버리지를 만든 단기 패널 왜곡 사례에 해당한다. 이 세 곳을 함께 빼면 기울기는 $+3.21$일($p=.263$)로 줄어든다. 둘째, SCB 0–20세 아동 인구가중(Pop20 WLS)을 적용하면 대도시권 $Q_{0\text{--}17}$ 평균 기울기는 $+3.62$일($[-1.47, 8.71]$, $p=.159$)로 절반 가까이 낮아진다. 셋째, 상반기 조사기간에 전년도 말($t-1$: 2021–2023년) SCB 인구구성을 정확히 맞춘 완전 3개년 시차 패널에서는 대도시권 평균의 비가중 기울기마저 $+5.25$일($[-0.08, 10.57]$, $p=.053$)로 5\% 수준을 벗어나고, Pop20 WLS($+2.44$일, $p=.415$), 완만 가중 SqrtPop20($+4.12$일, $p=.116$), 상위 3개 제외($+1.92$일, $p=.599$) 모두 비유의했다.
+대도시권 비가중 TWFE(표~\ref{tab:case1_base}B)에서는 $F$($+5.38$일, BH $.046$)와 $Q$($+6.70$일, $[2.16, 11.23]$, $p=.0048$, 와일드 부트스트랩 $p=.0138$)가 양의 기울기를 보였다. 그러나 표~\ref{tab:case1_metro}과 그림~\ref{fig:case1_forest}에서 보듯 평균 조사기간(U33401)의 양의 기울기는 세 측면에서 흔들림이 크다. 첫째, 비가중 회귀 분자의 72.1\%를 차지하는 세 곳(Upplands-Bro 35.7\%, Nynäshamn 19.0\%, Öckerö 17.4\%)은 대도시권 0–20세 아동 인구의 2.07\%에 불과한 소규모 지방정부다(보충자료 표~S11). 특히 Öckerö는 $Q$가 1.93\%에서 1.90\%로 사실상 변동이 없는데도 조사일수 하락(140$\to$112일)과 연도 고정효과 잔차가 곱해져 큰 양의 레버리지를 만들었으며, 세 곳을 빼면 기울기는 $+3.21$일($p=.263$)로 줄어든다. 둘째, SCB 0–20세 아동 인구가중(Pop20 WLS)에서는 평균 기울기가 $+3.62$일($[-1.47, 8.71]$, $p=.159$)로 낮아진다. 셋째, 전년도 말($t-1$: 2021–2023년) SCB 인구를 상반기 조사기간에 정합한 완전 3개년 시차 패널에서는 비가중 기울기마저 $+5.25$일($[-0.08, 10.57]$, $p=.053$)로 5\% 수준을 벗어나고 Pop20 WLS($+2.44$일, $p=.415$), SqrtPop20($+4.12$일, $p=.116$), 상위 3개 제외($+1.92$일, $p=.599$) 모두 비유의했다.
 
 \begin{table}[!htbp]\centering
 \caption{대도시권 $Q$ 패널 기울기의 영향력, 인구가중(WLS), 전년도 말 시차($t-1$) 및 평균–중앙값 분화}\label{tab:case1_metro}
@@ -300,18 +221,18 @@ Pop20 WLS · Stockholm 제외 (ESS=62.2) & 123/42 & $+6.00$ & $[+2.45,\; +9.55]$
 우측꼬리 왜도 ($\text{U33401}-\text{U33402}$) · Pop20 WLS & 126/43 & $-2.94$ & $[-5.85,\; -0.03]$ & .048 \\
 \bottomrule
 \end{tabular}}
-\par\smallskip{\footnotesize\raggedright 주: 2022–2024년 TWFE, 지방정부 군집 CR1 및 $t(G-1)$ 신뢰구간. 상위 3개 지역은 Upplands-Bro, Nynäshamn, Öckerö다. 중앙값 Pop20 WLS 43개 단일 제외(LOO) 계수 범위는 $+5.36\text{--}+8.07$일(중앙값 $+6.58$일)이며 43개 모두 $p<.05$다. 출처: SCB TAB4824·Kolada API v3, 저자 추정.\par}
+\par\smallskip{\footnotesize\raggedright 주: 2022–2024년 TWFE, 지방정부 군집 CR1 및 $t(G-1)$ 구간. 상위 3개 지역은 Upplands-Bro, Nynäshamn, Öckerö. 중앙값 WLS LOO 43개 계수 범위는 $+5.36\text{--}+8.07$일(중앙값 $+6.58$일)이며 43개 모두 $p<.05$. 출처: SCB TAB4824·Kolada API v3, 저자 추정.\par}
 \end{table}
 
-반면 평균과 중앙값을 나란히 대조하면 놓치기 쉬운 이질성이 드러난다(표~\ref{tab:case1_metro}C, 표~\ref{tab:case1_nat}). 대도시권 중앙값 조사기간(U33402)의 Pop20 WLS 기울기는 $+6.56$일($[2.14, 10.99]$, $p=.0046$)로 유의했다. 43개 지방정부를 하나씩 뺀 LOO 분석에서도 43곳 모두 $p<.05$를 유지했고(계수 범위 $+5.36\text{--}+8.07$일), 상위 3개 소규모 지방정부를 동시에 제외해도 $+4.36$일($p=.031$)로 유의성이 남았다. 평균에서는 Pop20 WLS가 비유의($+3.62$일, $p=.159$)로 꺾이는데 중앙값에서는 양의 기울기가 유지되는 이유는 우측꼬리 왜도($\text{U33401}-\text{U33402}$) 회귀와 스톡홀름의 연도별 흐름에서 확인된다. 대도시권 전체 가중치의 27.91\%를 차지하는 스톡홀름은 2022–2024년 사이 $Q_{0\text{--}17}$이 소폭 낮아지는 동안($22.08\%\to 21.83\%$) 중앙값은 118일로 제자리($118\to 117\to 118$일)였으나 평균만 $116.0\to 120.4$일로 높아져 우측꼬리($\text{평균}-\text{중앙값}$)가 $-2.0$일에서 $+2.4$일로 벌어졌다. 그 결과 대도시권 Pop20 WLS에서 우측꼬리 왜도 자체의 $Q$ 기울기가 $-2.94$일($[-5.85, -0.03]$, $p=.048$)로 음수를 띠면서 평균 기울기를 아래로 끌어내린 것이다.
+반면 평균과 중앙값을 나란히 대조하면 놓치기 쉬운 이질성이 드러난다(표~\ref{tab:case1_metro}C, 표~\ref{tab:case1_nat}). 대도시권 중앙값(U33402)의 Pop20 WLS 기울기는 $+6.56$일($[2.14, 10.99]$, $p=.0046$)로 유의했고, 43개 단일 제외(LOO) 전수($+5.36\text{--}+8.07$일)와 상위 3개 제외($+4.36$일, $p=.031$)에서도 유의성이 남았다. 평균과 중앙값이 갈리는 배경은 우측꼬리 왜도($\text{U33401}-\text{U33402}$) 회귀와 스톡홀름의 궤적에서 확인된다. 대도시권 가중치의 27.91\%를 차지하는 스톡홀름은 2022–2024년 사이 $Q_{0\text{--}17}$이 소폭 낮아지는 동안($22.08\%\to 21.83\%$) 중앙값은 118일로 제자리($118\to 117\to 118$일)였으나 평균만 $116.0\to 120.4$일로 올라 우측꼬리가 $-2.0$일에서 $+2.4$일로 벌어졌다. 그 결과 우측꼬리 왜도의 $Q$ 기울기가 $-2.94$일($[-5.85, -0.03]$, $p=.048$)로 음수를 띠면서 평균 기울기를 아래로 끌어내렸다.
 
 \begin{figure}[!htbp]\centering
-\includegraphics[width=\linewidth]{figures/fig1_case1_revised_forest.pdf}
+\includegraphics[width=.94\linewidth,height=.22\textheight,keepaspectratio]{figures/fig1_case1_revised_forest.pdf}
 \caption{양부모 해외 출생 비중($Q$)의 모형·시차·평균/중앙값·우측꼬리별 기울기와 95\% 신뢰구간}\label{fig:case1_forest}
 \KSECSFigureNote{주: 대도시권 및 전국 290개 TWFE(CR1 군집)와 2024년 횡단면(HC3)의 점추정치와 95\% 신뢰구간. 시차($t-1$)는 2021–2023년 말 SCB TAB4824를 2022–2024년 상반기 조사기간에 정합한 결과다. 출처: SCB TAB4824·Kolada API v3, 저자 추정.}
 \end{figure}
 
-그렇다고 대도시권 중앙값의 단기 양(+)의 기울기를 전국적 행정 취약성으로 일반화할 수는 없다(표~\ref{tab:case1_nat}). 우선 전국 290개 패널에서 평균 조사기간(U33401)은 당해 연말·전년도 말($t-1$)·비가중·IPW·Pop20 WLS 어느 조합에서도 일관되게 비유의했다(당해 WLS $+1.13$일, $p=.639$; 시차 WLS $+0.87$일, $p=.711$). 전국 중앙값 Pop20 WLS의 양의 기울기($+4.32$일, $p=.011$; 시차 $+3.72$일, $p=.047$) 역시 대도시권에 큰 가중치가 실린 결과다. 비대도시권 167개 지방정부만 떼어 보면 중앙값 WLS도 $+1.29$일($p=.631$)이었고, 전국 제곱근 가중 역시 $+2.85$일($p=.164$)로 유의하지 않았다. 대도시권 중앙값 WLS마저 전년도 말 시차($t-1$)로 시점을 맞추면 $+5.18$일($[-0.09, 10.45]$, $p=.054$)로 경계 수준까지 약화된다. 행정 취약성에 더 직결되는 법정 4개월(120일) 초과 확률과 초과 일수에서도 대도시권과 전국 모두 비가중·Pop20 WLS 전 사양에서 유의한 증가가 나타나지 않았다($p>.33$). 정리하면, 비대도시권과 전국 평균·법정 기한 초과 지표에서는 일관되게 유의한 관계가 없지만 대도시권 내부의 전형적 사건 처리 속도(중앙값)에서는 단기 양의 연관성이 부분적으로 남는다고 보는 편이 정확하다.
+그렇다고 대도시권 중앙값의 단기 양(+)의 기울기를 전국적 행정 취약성으로 일반화할 수는 없다(표~\ref{tab:case1_nat}). 전국 290개 패널에서 평균(U33401)은 당해 연말·시차($t-1$)·비가중·IPW·Pop20 WLS 어느 조합에서도 일관되게 비유의했다(당해 WLS $+1.13$일, $p=.639$; 시차 WLS $+0.87$일, $p=.711$). 전국 중앙값 WLS($+4.32$일, $p=.011$; 시차 $+3.72$일, $p=.047$) 역시 대도시권에 큰 가중치가 실린 결과로, 비대도시권 167개 지방정부만 떼어 보면 중앙값 WLS도 $+1.29$일($p=.631$)이었고 전국 제곱근 가중도 $+2.85$일($p=.164$)로 비유의했다. 대도시권 중앙값 WLS마저 시차($t-1$) 정합에서는 $+5.18$일($[-0.09, 10.45]$, $p=.054$)로 경계 수준까지 약화된다. 법정 4개월(120일) 초과 확률과 초과 일수에서도 대도시권과 전국 전 사양에서 유의한 증가는 없었다($p>.33$). 정리하면, 비대도시권과 전국 평균·법정 기한 초과 지표에서는 일관되게 유의한 관계가 없으나 대도시권 내부의 전형적 사건 처리 속도(중앙값)에서는 단기 양의 연관성이 부분적으로 남는다고 보는 편이 정확하다.
 
 \begin{table}[!htbp]\centering
 \caption{전국 290개 패널 비교: 평균(U33401), 중앙값(U33402), 시차($t-1$) 및 법정 120일 초과 검정}\label{tab:case1_nat}
@@ -344,59 +265,20 @@ Pop20 WLS · Stockholm 제외 (ESS=62.2) & 123/42 & $+6.00$ & $[+2.45,\; +9.55]$
 \end{table}
 
 % -------------------------------------------------------------------------
-\FloatBarrier
 \subsection{사례 2: 교육보장 서면절차(VIND28)의 경로, 응답변동성 및 포괄 분수로짓}
 
 \subsubsection{연도별 경로 및 결측 부분식별 경계}
-191개 장기패널에서 고비중 집단(51개)과 비교집단(140개)의 VIND28 충족률 격차는 2023년 $5.48\%\text{p}$에서 2025년 $20.78\%\text{p}$로 크게 벌어졌다가 2026년 $3.66\%\text{p}$로 다시 좁혀졌다(21개 주 군집 부트스트랩 격차 변화: 2023–2025년 $+15.31\%\text{p}\;[2.37, 27.97]$, 2025–2026년 $-17.13\%\text{p}\;[-36.82, 0.37]$). 2024년 미응답 1곳(Söderköping, 0582)을 뺀 190개 공통표본에서도 같은 반전 흐름이 확인된다(표~\ref{tab:vind_traj}, 그림~\ref{fig:vind_noise}A). 이진 비교가 가능한 전국 288개 모집단에 결정론적 Manski 결측 경계를 적용해도 방향은 달라지지 않는다(표~\ref{tab:vind_bounds}). 2025년 격차 $[11.99, 20.34]\%\text{p}$는 2026년 $[-2.32, 5.08]\%\text{p}$로 내려왔고, 2025–2026년 변화 경계는 상한마저 $-6.91\%\text{p}$에 머물러($[-22.66, -6.91]\%\text{p}$) 격차 축소 방향이 그대로 유지되었다.
-
-\begin{table}[!htbp]\centering
-\caption{2024년을 포함한 동일 190개 지방정부의 VIND28 연도별 경로}\label{tab:vind_traj}
-\KSECSTableFont
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
-\toprule
-\textbf{연도} & \textbf{고비중/51} & \textbf{충족률(\%)} & \textbf{비교/139} & \textbf{충족률(\%)} & \textbf{격차(\%p)} \\
-\midrule
-2018$^*$ & 7 & 13.73 & 19 & 13.67 & 0.06 \\
-2019$^*$ & 15 & 29.41 & 30 & 21.58 & 7.83 \\
-2020 & 12 & 23.53 & 28 & 20.14 & 3.39 \\
-2021 & 13 & 25.49 & 28 & 20.14 & 5.35 \\
-2022 & 17 & 33.33 & 39 & 28.06 & 5.28 \\
-2023 & 17 & 33.33 & 39 & 28.06 & 5.28 \\
-2024$^\dagger$ & 20 & 39.22 & 49 & 35.25 & 3.96 \\
-2025 & 31 & 60.78 & 56 & 40.29 & 20.50 \\
-2026 & 27 & 52.94 & 69 & 49.64 & 3.30 \\
-\bottomrule
-\end{tabular*}
-\par\smallskip{\footnotesize\raggedright 주: $^*$2018–2019년은 원자료 코드 288/288개 전수 일치(참고 구간), 2020–2026년은 문항·24개월 주기 원문 동등성 확인 구간. $^\dagger$2024년은 3월 26일 마감(4월 1일 법 시행 직전). 191개 장기패널 대비 제외된 1곳은 비교집단 Söderköping(0582)이다. 출처: Socialstyrelsen VIND28.\par}
-\end{table}
-
-\begin{table}[!htbp]\centering
-\caption{288개 이진 비교 모집단의 결측 부분식별 경계 (제75백분위수 기준)}\label{tab:vind_bounds}
-\KSECSTableFont
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
-\toprule
-\textbf{연도·기간} & \textbf{하한(\%p)} & \textbf{상한(\%p)} & \textbf{판정} \\
-\midrule
-2024년 격차 (시행 직전 기준선) & 3.90 & 8.97 & 양의 격차 \\
-2025년 격차 & 11.99 & 20.34 & 양의 격차 \\
-2026년 격차 & $-2.32$ & 5.08 & 0 포함 \\
-2024–2025년 격차 변화 & 3.02 & 16.44 & 확대 \\
-2025–2026년 격차 변화 & $-22.66$ & $-6.91$ & 축소 \\
-\bottomrule
-\end{tabular*}
-\par\smallskip{\footnotesize\raggedright 주: 무응답을 모두 0 또는 1로 배정한 유한모집단 결정론적 경계. 제50·70·80백분위수 절단점에서도 2025–2026년 축소 판정이 유지되며 제60백분위수에서만 상한이 $+0.12\%\text{p}$다. 출처: Socialstyrelsen VIND28 공식 원자료, 저자 계산.\par}
-\end{table}
+191개 장기패널에서 고비중 집단(51개)과 비교집단(140개)의 VIND28 충족률 격차는 2023년 $5.48\%\text{p}$에서 2025년 $20.78\%\text{p}$로 크게 벌어졌다가 2026년 $3.66\%\text{p}$로 다시 좁혀졌다(21개 주 군집 부트스트랩 변화: 2023–2025년 $+15.31\%\text{p}\;[2.37, 27.97]$, 2025–2026년 $-17.13\%\text{p}\;[-36.82, 0.37]$). 2024년 미응답 1곳(Söderköping, 0582)을 뺀 190개 공통표본에서도 2023년 $5.28\%\text{p}$, 2024년 $3.96\%\text{p}$, 2025년 $20.50\%\text{p}$, 2026년 $3.30\%\text{p}$로 같은 반전 흐름이 확인된다(그림~\ref{fig:vind_noise}A, 연도별 전체 수치는 보충자료 표~S12). 전국 288개 이진 비교 모집단에 결정론적 Manski 결측 경계를 적용해도 2024년 격차 $[3.90, 8.97]\%\text{p}$에서 2025년 $[11.99, 20.34]\%\text{p}$로 확대되었다가 2026년 $[-2.32, 5.08]\%\text{p}$로 내려오며, 2025–2026년 변화 경계는 $[-22.66, -6.91]\%\text{p}$로 축소 방향이 그대로 유지되었다(제50·70·80백분위수 절단점에서도 유지, 보충자료 표~S13).
 
 \subsubsection{상태전환 대칭 분해 및 24개월 주기 응답변동성(측정 잡음) 진단}
-표~\ref{tab:vind_decomp}의 상단을 보면 191개 장기패널에서 고비중 집단의 충족 지방정부 수가 31곳에서 27곳으로 줄었음에도, 2025년 기존 충족 기관의 유지율은 고비중 집단(67.74\%)이 비교집단(64.29\%)보다 오히려 높았다. 식~(\ref{eq:decomp})으로 대칭 분해해 보면 전체 격차 축소($-17.13\%\text{p}$) 가운데 기존 유지율 차이는 격차를 넓히는 쪽($+1.74\%\text{p}$)으로 작용했고, 축소 폭의 83\%($-14.26\%\text{p}$)는 2025년 출발점 충족률이 이미 $20.78\%\text{p}$ 더 높았던 초기 구성 효과였다(263개 단기표본에서도 $-11.79\%\text{p}$ 중 $-11.73\%\text{p}$가 초기 구성 효과). 고비중 집단의 충족 수 순감소를 행정 역량의 약화로 해석할 근거는 부족하다.
+표~\ref{tab:vind_decomp} 상단을 보면 191개 장기패널에서 고비중 집단의 충족 수가 31곳에서 27곳으로 줄었음에도, 2025년 기존 충족 기관의 유지율은 고비중 집단(67.74\%)이 비교집단(64.29\%)보다 오히려 높았다. 식~(\ref{eq:decomp}) 대칭 분해 결과 전체 격차 축소($-17.13\%\text{p}$) 중 기존 유지율 차이는 격차를 넓히는 쪽($+1.74\%\text{p}$)이었고, 축소 폭의 83\%($-14.26\%\text{p}$)는 2025년 출발점 충족률이 이미 $20.78\%\text{p}$ 높았던 초기 구성 효과였다(263개 단기표본에서도 $-11.79\%\text{p}$ 중 $-11.73\%\text{p}$가 초기 구성 효과). 고비중 집단의 충족 수 순감소를 행정 역량의 약화로 해석할 근거는 부족하다.
 
-여기에 더해 24개월 주기 응답변동성 진단은 VIND28 지표를 읽을 때 중요한 단서를 제공한다(표~\ref{tab:vind_decomp} 하단, 그림~\ref{fig:vind_noise}B, 보충자료 표~S9). 2024–2026년 3개년 연결표본($N=257$)에서 2025년에 새로 충족으로 바뀐 58개 지방정부($0\to 1$)는 24개월 점검 주기상 2026년 2–3월에 기한 만료로 이탈할 수 없다. 그럼에도 이 가운데 26곳(44.83\%)이 불과 1년 만에 다시 비충족($0\to 1\to 0$)으로 돌아섰다. 이는 만료가 가능한 2024–2025년 연속 충족 집단($1\to 1$)의 이탈률(26.09\%, 12/46)보다 오히려 높은 수치다(Fisher 정확검정 $p=.065$). 더욱 눈여겨볼 점은 이 1년 반전율이 고비중 집단(45.00\%, 9/20)과 비교집단(44.74\%, 17/38)에서 거의 같다는 사실이다. 2020–2026년 7개년 완전 표본($N=213$) 전체로 넓혀 보아도 50.7\%의 지방정부가 6번의 인접 구간 중 2회 이상 상태를 바꾸었고, 전체 161건의 $0\to 1$ 진입 중 72건(44.72\%)이 이듬해 곧바로 $0$으로 되돌아갔다. VIND28의 연간 변동 상당 부분이 실제 절차의 24개월 만료뿐 아니라 설문 담당자 교체와 해석 차이에 따른 자기보고 측정 잡음(reporting volatility)에서 비롯되었을 가능성이 크다. 따라서 VIND28이 U33401과 무관하고 공간 군집을 보이지 않는 현상에는 행정 영역의 분리와 함께 설문 측정 잡음에 따른 감쇠 편향 가능성을 나란히 적어 두는 편이 타당하다.
+여기에 더해 24개월 주기 응답변동성 진단은 VIND28 해석에 중요한 단서를 제공한다(표~\ref{tab:vind_decomp} 하단, 그림~\ref{fig:vind_noise}B, 보충자료 표~S14). 2024–2026년 연결표본($N=257$)에서 2025년 새로 충족으로 바뀐 58개 지방정부($0\to 1$)는 24개월 주기상 2026년 2–3월에 기한 만료로 이탈할 수 없다. 그럼에도 이 가운데 26곳(44.83\%)이 1년 만에 다시 비충족($0\to 1\to 0$)으로 돌아섰고, 이는 만료 가능한 2024–2025년 연속 충족 집단($1\to 1$)의 이탈률(26.09\%, 12/46)보다 오히려 높았다(Fisher $p=.065$). 더욱이 이 1년 반전율은 고비중 집단(45.00\%, 9/20)과 비교집단(44.74\%, 17/38)에서 거의 같았다. 2020–2026년 7개년 완전 표본($N=213$)에서도 50.7\%가 6개 구간 중 2회 이상 상태를 바꾸었고, 전체 161건의 $0\to 1$ 진입 중 72건(44.72\%)이 이듬해 곧바로 $0$으로 되돌아갔다. VIND28의 연간 변동 상당 부분이 담당자 교체·해석 차이에 따른 자기보고 측정 잡음(reporting volatility)에서 비롯되었을 가능성이 크므로, 두 지표의 무상관과 비군집성 해석에는 행정 영역 분리와 함께 측정 잡음에 따른 감쇠 편향 가능성을 나란히 적어 두는 편이 타당하다.
 
 \begin{figure}[!htbp]\centering
-\includegraphics[width=\linewidth]{figures/fig2_vind28_trajectory_and_noise.pdf}
+\includegraphics[width=.95\linewidth,height=.21\textheight,keepaspectratio]{figures/fig2_vind28_trajectory_and_noise.pdf}
 \caption{190개 공통표본 VIND28 연도별 추이(A) 및 24개월 주기 만료 대 응답 변동성 진단(B)}\label{fig:vind_noise}
-\KSECSFigureNote{주: (A)는 2024년 3월 26일 마감(4월 1일 법 시행 직전) 기준선 전후의 추이. (B)는 2024–2026년 연결표본($N=257$)에서 24개월 주기상 2026년 만료가 불가능한 2025년 신규 충족 집단($0\to 1\to 0$)과 만료 가능한 연속 충족 집단($1\to 1\to 0$)의 이탈률 비교. 출처: Socialstyrelsen VIND28, 저자 계산.}
+\KSECSFigureNote{주: (A)는 2024년 3월 26일 마감(4월 1일 법 시행 직전) 기준선 전후의 추이. (B)는 2024–2026년 연결표본($N=257$)에서 24개월 미도래 신규 충족($0\to 1\to 0$)과 만료 가능 연속 충족($1\to 1\to 0$) 이탈률 비교. 출처: Socialstyrelsen VIND28, 저자 계산.}
 \end{figure}
 
 \begin{table}[!htbp]\centering
@@ -426,15 +308,9 @@ Pop20 WLS · Stockholm 제외 (ESS=62.2) & 123/42 & $+6.00$ & $[+2.45,\; +9.55]$
 \end{table}
 
 \subsubsection{사전통제·동시대 로짓, 스톡홀름·예테보리 포괄 분수로짓 및 아동비중 정합}
-표~\ref{tab:vind_logit_comp}과 표~\ref{tab:vind_logit_full}는 기존 로짓 모형의 사후 통제 편향과 두 대도시 제외 문제를 함께 점검한 추정 결과다. 결과는 네 가지로 요약할 수 있다.
+표~\ref{tab:vind_logit_comp}(전체 공변량 계수는 보충자료 표~S15)은 사후 통제 편향과 두 대도시 제외 문제를 함께 점검한 추정 결과다. 먼저 무통제(\texttt{L1}: OR $0.964$, $p=.730$, AIC $383.59$), 사후 변수를 배제한 2015년 사전 공변량 모형(\texttt{L\_Base15}: OR $0.822$, $p=.235$, AME $-4.81\%\text{p}$), 2024년 동시대 모형(\texttt{L\_Contemp24}: OR $0.843$, $p=.132$, AME $-4.17\%\text{p}$) 모두 2026년 VIND28과 유의한 관계를 보이지 않았다. 반면 2015년 비중과 2024년 사후 실업·저소득·재정을 섞은 \texttt{L3}에서는 적합도(AIC $391.97$)가 악화되면서 승산비가 경계선($0.824$, $p=.051$; AME $[-9.41,-0.05]\%\text{p}$, $p=.048$)으로 이동해 사후 통제 조정의 영향이 드러난다. 다음으로 1인당 아동복지 순지출은 모든 재정결산 모형에서 승산비가 사실상 1에 걸쳤고(\texttt{L\_Contemp24} OR $1.002$, $p=.988$; \texttt{L3} OR $1.001$, $p=.995$; VIF $1.38\text{--}5.55$), 2025년 결과(\texttt{L10})에서도 유의한 변수는 로그 인구(OR $1.835$, $p=.0032$, AME $+13.30\%\text{p}$)뿐이었다.
 
-먼저 사후 공변량 투입에 따른 계수 이동이 확인된다. 무통제 모형(\texttt{L1}: OR $0.964$, $p=.730$, AIC $383.59$), 사후 변수를 배제한 2015년 사전 공변량 모형(\texttt{L\_Base15}: OR $0.822$, $p=.235$, AME $-4.81\%\text{p}$, $p=.229$), 노출변수와 통제변수의 시점을 맞춘 2024년 동시대 모형(\texttt{L\_Contemp24}: OR $0.843$, $p=.132$, AME $-4.17\%\text{p}$, $p=.127$) 모두 2026년 VIND28과 통계적으로 유의한 관계를 보이지 않았다. 반면 2015년 노출변수에 2024년 사후 실업·저소득·재정을 함께 넣은 \texttt{L3}에서는 모형 적합도(AIC $391.97$)가 무통제 \texttt{L1}보다 오히려 나빠지면서 승산비가 경계선($\text{OR}=0.824$, $[0.679, 1.001]$, $p=.051$)으로 이동했고, 델타 방법 AME 구간($[-9.41, -0.05]\%\text{p}$, $p=.048$)도 0을 미세하게 벗어났다. \texttt{L3}에서 관측된 경계선 음(-)의 신호는 2015년 인구구성과 2024년 사후 공변량을 섞어 투입한 데 따른 매개·충돌변수 조정의 영향일 가능성이 높다.
-
-다음으로 아동복지 재정지출 역시 뚜렷한 관련성을 보이지 않았다. 2024년 재정결산을 투입한 모든 모형에서 1인당 아동복지 순지출의 승산비는 사실상 1에 걸쳤다(\texttt{L\_Contemp24} 및 \texttt{L3} OR $1.001\text{--}1.002$, $p>.98$, AME $+0.02\text{--}+0.05\%\text{p}$). 2025년 VIND28을 종속변수로 둔 \texttt{L10}에서도 유의하게 나타난 변수는 지방정부 인구 규모(로그 인구 OR $1.835$, $p=.0032$, AME $+13.30\%\text{p}$)뿐이었다(표~\ref{tab:vind_logit_full}).
-
-스톡홀름과 예테보리를 포함한 포괄 분수로짓($N=276$)에서도 기본 패턴은 달라지지 않았다. 두 대도시를 포함한 비가중 분수로짓에서는 사전공변량 모형(OR $0.820$, $p=.238$)과 동시대 모형(OR $0.834$, $p=.122$) 모두 비유의했다. 반면 0–20세 아동 인구가중 분수로짓(ESS $54.6$)에서는 사전공변량 모형은 비유의(OR $0.844$, $p=.399$)였으나, 2024년 동시대 사회경제·재정 통제 사양에서 2025년은 양(+)의 관계(OR $1.457$, $p=.023$, AME $+7.67\%\text{p}$), 2026년은 음(-)의 관계(OR $0.698$, $p=.033$, AME $-8.40\%\text{p}$)로 부호가 정반대로 갈렸다(\texttt{L3} 사양에서도 2025년 OR $1.553$, $p=.024$ 대 2026년 OR $0.706$, $p=.047$). 스웨덴 제2도시 예테보리가 2025년 100.00\%에서 2026년 0.00\%로 급변한 영향이 인구가중 모형에 그대로 실린 탓이며, 대도시 단일 기관의 보고 변동이 가중 추정치를 크게 좌우할 수 있음을 시사한다.
-
-끝으로 사례 1과 동일한 2024년 아동 이주배경 비중($Q_{0\text{--}17}, F_{0\text{--}17}$)으로 설명변수를 대체해도 결론은 같다. 이진 274개 표본($Q_{0\text{--}17}$ OR $0.960$, $p=.680$; $F_{0\text{--}17}$ OR $0.927$, $p=.407$), 276개 비가중 포괄 분수로짓(OR $0.952$, $p=.630$), 그리고 276개 아동 인구가중 포괄 분수로짓(OR $0.846$, $p=.170$)까지 모든 사양에서 유의한 연관성은 나타나지 않았다(보충자료 표~S10, 그림~S1).
+스톡홀름과 예테보리를 포함한 포괄 분수로짓($N=276$)에서도 비가중 사전공변량(OR $0.820$, $p=.238$)과 동시대(OR $0.834$, $p=.122$) 모형은 모두 비유의했다. 반면 아동 인구가중 분수로짓(ESS $54.6$)에서는 사전공변량 모형은 비유의(OR $0.844$, $p=.399$)였으나, 동시대 사양에서 2025년은 양(+)(OR $1.457$, $p=.023$), 2026년은 음(-)(OR $0.698$, $p=.033$)으로 정반대 부호로 갈렸다. 예테보리가 2025년 100.00\%에서 2026년 0.00\%로 급변한 영향이 인구가중 모형에 그대로 실린 탓이며, 대도시 단일 기관의 보고 변동이 가중 추정치를 크게 좌우할 수 있음을 시사한다. 끝으로 사례 1과 동일한 2024년 아동 이주배경 비중($Q_{0\text{--}17}, F_{0\text{--}17}$)으로 대체해도 이진 274개($Q_{0\text{--}17}$ OR $0.960$, $p=.680$; $F_{0\text{--}17}$ OR $0.927$, $p=.407$), 276개 비가중(OR $0.952$, $p=.630$), 276개 아동 인구가중(OR $0.846$, $p=.170$) 전 사양에서 일관되게 비유의했다(보충자료 표~S16, 그림~S1).
 
 \begin{table}[!htbp]\centering
 \caption{VIND28 로짓 모형 비교: 사전공변량·동시대·포괄 분수로짓($N=276$) 및 아동비중 정합}\label{tab:vind_logit_comp}
@@ -464,78 +340,33 @@ Pop20 WLS · Stockholm 제외 (ESS=62.2) & 123/42 & $+6.00$ & $[+2.45,\; +9.55]$
 포괄 아동인구가중 · 동시대 (2025년) & 276 & 1.457 [1.060, 2.005] & .023 & $+7.67\;[+1.73,+13.60]$ & .014 \\
 \bottomrule
 \end{tabular}}
-\par\smallskip{\footnotesize\raggedright 주: 21개 주 군집 샌드위치 분산과 $t(20)$ 구간. 모든 인구비중 변수는 5\%포인트 단위. \texttt{L1} AIC=383.59, \texttt{L3} AIC=391.97. 아동복지 순지출 OR은 \texttt{L\_Contemp24}(1.002, $p=.988$)와 \texttt{L3}(1.001, $p=.995$) 모두 비유의. 출처: Socialstyrelsen VIND28·Kolada·SCB TAB4824, 저자 추정.\par}
-\end{table}
-
-\begin{table}[!htbp]\centering
-\caption{동시대 기준 모형(\texttt{L\_Contemp24}) 및 비교 모형(\texttt{L3}, \texttt{L10})의 전체 계수 ($N=274$, 2024년 결산)}\label{tab:vind_logit_full}
-\KSECSTableFont
-\resizebox{\linewidth}{!}{%
-\begin{tabular}{lcccccc}
-\toprule
-\textbf{설명변수} & \multicolumn{2}{c}{\textbf{\texttt{L\_Contemp24} (2026)}} & \multicolumn{2}{c}{\textbf{\texttt{L3} (2026)}} & \multicolumn{2}{c}{\textbf{\texttt{L10} (2025)}} \\
-\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
- & OR [95\% CI] & AME & OR [95\% CI] & AME & OR [95\% CI] & AME \\
-\midrule
-해외 출생 비중 (5\%p) & 0.843 [0.672, 1.058] & $-4.17$ & 0.824 [0.679, 1.001] & $-4.73$ & 1.181 [0.967, 1.442] & $+3.65$ \\
-로그 인구 (2024) & 1.291 [0.992, 1.681] & $+6.26$ & 1.265 [0.984, 1.627] & $+5.76$ & \textbf{1.835 [1.256, 2.680]} & $\mathbf{+13.30}$ \\
-중위 순소득 (5만 SEK) & 1.227 [0.612, 2.458] & $+5.01$ & 1.184 [0.624, 2.247] & $+4.13$ & 1.461 [0.742, 2.875] & $+8.30$ \\
-BAS 실업률 (1\%p) & 1.003 [0.813, 1.238] & $+0.07$ & 1.008 [0.810, 1.254] & $+0.19$ & 0.846 [0.686, 1.042] & $-3.67$ \\
-지속적 저소득률 (1\%p) & 1.378 [0.681, 2.788] & $+7.85$ & 1.376 [0.695, 2.726] & $+7.82$ & 1.180 [0.666, 2.093] & $+3.63$ \\
-아동복지 순지출 (천 SEK) & 1.002 [0.760, 1.320] & $+0.05$ & 1.001 [0.758, 1.322] & $+0.02$ & 1.157 [0.913, 1.465] & $+3.19$ \\
-전체 순운영비 (만 SEK) & 0.880 [0.521, 1.488] & $-3.12$ & 0.873 [0.517, 1.475] & $-3.32$ & 1.068 [0.575, 1.982] & $+1.44$ \\
-조세수입 (만 SEK) & 0.935 [0.533, 1.642] & $-1.64$ & 0.968 [0.570, 1.643] & $-0.80$ & 0.619 [0.293, 1.308] & $-10.51$ \\
-\bottomrule
-\end{tabular}}
-\par\smallskip{\footnotesize\raggedright 주: $N=274$, 21개 주 군집, AME 단위 \%포인트. \texttt{L\_Contemp24}는 2024년 해외 출생 비중, \texttt{L3}·\texttt{L10}은 2015년 비중 사용. \texttt{L10}의 로그 인구 $p=.0032$. VIF는 1.38–5.55로 다중공선성 문제 없음. 출처: Socialstyrelsen VIND28·Kolada API v3, 저자 추정.\par}
+\par\smallskip{\footnotesize\raggedright 주: 21개 주 군집 샌드위치 분산과 $t(20)$ 구간, 인구비중 5\%p 단위. \texttt{L1} AIC=383.59, \texttt{L3} AIC=391.97. 전체 공변량 계수는 보충자료 표~S15 참조. 출처: Socialstyrelsen VIND28·Kolada·SCB TAB4824, 저자 추정.\par}
 \end{table}
 
 % -------------------------------------------------------------------------
-\FloatBarrier
 \subsection{두 사례의 종합 비교와 공간적 맥락}
-2024년 조사기간(U33401)과 2026년 교육보장 서면절차(VIND28)가 모두 관측된 187개 지방정부에서 두 지표의 단순 상관계수는 $-0.0472$에 그쳤다. 공간 분포에서도 인구구성과 행정지표의 양상은 확연히 다르다(표~\ref{tab:moran}; 전국·말뫼 공간 주제도는 보충자료 그림~S2–S8 참조). 주택시장의 임대 규제와 주거 분리 구조를 반영해 해외 출생 주민 비중은 2015년($I=0.376, p=.001$)과 2024년($I=0.422$; SCB Queen $I=0.463, p=.001$) 모두 뚜렷한 공간 군집을 보였다. 반면 VIND28 응답, 2024년 조사기간, 그리고 각 회귀 잔차에서는 3·5·8-NN 거리 기준이나 공식 SCB Queen 행정경계 기준 어느 쪽에서도 공간 자기상관이 나타나지 않았다($p>.22$). 다만 이 무상관과 비군집성 뒤에는 일반 아동복지 조사 부서와 가정폭력 보호시설 부서의 행정 영역 분리, 스웨덴 지방재정형평화의 공간적 완충 효과, 그리고 VIND28에서 확인된 연간 44.8\% 수준의 자기보고 변동성(측정 잡음)이 함께 작용하고 있음을 염두에 둘 필요가 있다.
+2024년 조사기간(U33401)과 2026년 교육보장 서면절차(VIND28)가 모두 관측된 187개 지방정부에서 두 지표의 단순 상관계수는 $-0.0472$에 그쳤다. 공간 분포에서도 인구구성과 행정지표의 양상은 확연히 다르다(대표점 \$-NN 및 공식 SCB Queen 경계 Moran's \$ 전수 검정표는 보충자료 표~S18, 전국·말뫼 공간 주제도는 보충자료 그림~S2–S8 참조). 해외 출생 주민 비중은 2015년($I=0.376, p=.001$)과 2024년($I=0.422$; SCB Queen $I=0.463, p=.001$) 모두 뚜렷한 공간 군집을 보였으나, VIND28 응답, 2024년 조사기간, 각 회귀 잔차는 3·5·8-NN 거리 기준이나 공식 SCB Queen 행정경계 기준 어느 쪽에서도 공간 자기상관이 없었다($p>.22$). 다만 이 무상관과 비군집성 뒤에는 일반 아동복지 조사 부서와 가정폭력 보호시설 부서의 행정 영역 분리, 스웨덴 지방재정형평화의 공간적 완충 효과, 그리고 VIND28의 연간 44.8\% 자기보고 변동성(측정 잡음)이 함께 작용하고 있음을 염두에 둘 필요가 있다.
 
-\begin{table}[!htbp]\centering
-\caption{전국 대표점 $k$-NN 및 공식 SCB 경계 인접 공간 자기상관 (Global Moran's $I$)}\label{tab:moran}
-\KSECSTableFont
-\resizebox{\linewidth}{!}{%
-\begin{tabular}{lcccc}
-\toprule
-\textbf{대상 (원변수·회귀 잔차)} & \textbf{$N$} & \textbf{5-NN $I$ ($p$값)} & \textbf{3/8-NN $p$값} & \textbf{SCB 경계 $I$ ($p$값)} \\
-\midrule
-M2015 (2015년 해외 출생 비중) & 290 & 0.376 (.001) & --- & --- \\
-M2024 (2024년 해외 출생 비중) & 290 & 0.422 (.001) & --- & 0.463 (.001) \\
-V2025 (2025년 VIND28 원변수) & 274 & $-0.028$ (.496) & --- & --- \\
-V2026 (2026년 VIND28 원변수) & 274 & 0.014 (.624) & .260 / .663 & 0.049 (.236) \\
-U2024 (2024년 조사기간 원변수) & 195 & $-0.040$ (.439) & --- & 0.043 (.479) \\
-L3 로짓 Pearson 잔차 (V2026) & 274 & 0.018 (.649) & .233 / .611 & 0.044 (.296) \\
-전국 $M$ 횡단면 OLS 잔차 (U2024) & 195 & $-0.034$ (.435) & .745 / .592 & 0.052 (.375) \\
-대도시권 $Q$ 횡단면 OLS 잔차 (U2024) & 44 & $-0.068$ (.434) & .223 / .318 & --- \\
-\bottomrule
-\end{tabular}}
-\par\smallskip{\footnotesize\raggedright 주: 3·5·8-NN은 대표점 간 구면거리 기반 행 표준화, SCB 경계는 공식 \texttt{Kommun\_Sweref99TM.shp} Queen 인접(도서 4개 제외 평균 5.03개 인접), 모두 999회 순열검정 결과. 출처: Socialstyrelsen VIND28·Kolada API v3·SCB 공식 행정경계, 저자 추정.\par}
-\end{table}
 
 % =========================================================================
 % V. 논의 및 결론
 % =========================================================================
-\FloatBarrier
 \section{논의 및 결론}
 
 \subsection{핵심 발견과 이론적·정책적 함의}
-이 연구는 스웨덴 지방정부의 이주배경 인구구성이 일반 아동복지 조사기간(사례 1)과 보호시설 동반 아동 교육보장 서면절차(사례 2)에서 일관된 행정 취약성으로 나타나는지 검토하고, 공개비교 행정통계가 안고 있는 선택·가중·측정 함정을 차례로 점검했다. 분석 결과는 세 가지로 정리된다.
+이 연구는 스웨덴 지방정부의 이주배경 인구구성이 일반 아동복지 조사기간(사례 1)과 보호시설 동반 아동 교육보장 서면절차(사례 2)에서 일관된 행정 취약성으로 나타나는지 검토하고, 공개비교 통계의 선택·가중·측정 함정을 차례로 점검했다. 분석 결과는 세 가지로 정리된다.
 
-첫째, 주거 시장의 강한 공간 분리가 지방 아동복지 행정의 전면적인 취약성으로 자동 전이되지는 않았다. 스웨덴 대도시권에서 이주배경 인구는 주택시장 규제와 주거 분리 구조를 통해 강하게 공간 군집하지만(Moran's $I=0.463$), 두 아동복지 지표는 서로 상관이 없고($r=-0.0472$) 공간 자기상관도 보이지 않았다. 전국 횡단면과 법정 4개월(120일) 초과 여부, 전국 평균 패널, 사전통제·동시대·아동비중 정합 로짓 전반에서 이주배경 비중이 높을수록 행정이 불리해진다는 일관된 근거는 확인되지 않았다. 다만 대도시권 내부의 중앙값 조사기간(U33402)에서는 Pop20 WLS($+6.56$일, $p=.0046$)에서 단기 양(+)의 연관성이 남았다. 평균(U33401)에서 WLS 기울기가 사라진 배경에는 스톡홀름의 우측꼬리 확대(평균$-$중앙값 기울기 $-2.94$일)가 작용했고, 전년도 말 시차($t-1$)로 시점을 맞추면 중앙값 기울기마저 경계 수준($+5.18$일, $p=.054$)으로 약화되며 비대도시권에서는 사라졌다($+1.29$일, $p=.631$). 대도시권 내 단기 병목 가능성을 섣불리 기각하기보다 평균과 중앙값, 법정 상한을 나누어 추적할 필요가 있음을 보여 주는 결과다.
+첫째, 주거 시장의 강한 공간 분리가 지방 아동복지 행정의 전면적인 취약성으로 자동 전이되지는 않았다. 이주배경 인구는 강하게 공간 군집하지만(Moran's $I=0.463$), 두 아동복지 지표는 서로 무관하고($r=-0.0472$) 공간 자기상관도 보이지 않았다. 전국 횡단면, 법정 120일 초과 여부, 전국 평균 패널, 사전통제·동시대·아동비중 정합 로짓 전반에서 이주배경 비중이 높을수록 행정이 불리해진다는 일관된 근거는 확인되지 않았다. 다만 대도시권 중앙값(U33402)에서는 Pop20 WLS($+6.56$일, $p=.0046$)에 단기 양(+)의 연관성이 남았고, 평균(U33401)에서 WLS 기울기가 사라진 배경에는 스톡홀름의 우측꼬리 확대(평균$-$중앙값 기울기 $-2.94$일)가 작용했다. 전년도 말 시차($t-1$) 정합에서는 중앙값 기울기마저 경계 수준($+5.18$일, $p=.054$)으로 약화되고 비대도시권에서는 사라졌으므로($+1.29$일, $p=.631$), 대도시권 내 단기 병목 가능성은 평균·중앙값·법정 상한을 나누어 추적할 필요가 있다.
 
-둘째, 북유럽 공개비교(\textit{Öppna jämförelser}) 지표를 액면 그대로 읽을 때 생기는 네 가지 방법론적 함정이 실증적으로 확인되었다. 단기 패널에서 소수 소규모 지방정부(아동 인구 2.07\%)가 비가중 기울기의 72.1\%를 좌우하는 레버리지 왜곡, 대도시권 미보고 7곳에 Botkyrka·Upplands Väsby·Göteborg·Huddinge 등 최상위 이주배경 도시가 몰려 있는 비대칭 선택 구조(MNAR 스트레스 검정으로 횡단면 강건성은 확인했으나 패널 공백은 잔존), 이진 절차 지표에서 출발점 격차가 만드는 초기 구성 효과($-14.26\%\text{p}$)와 24개월 주기상 불가능한 44.8\%의 1년 반전($0\to 1\to 0$)이 드러내는 자기보고 측정 잡음, 그리고 2015년 노출변수에 2024년 사후 공변량을 섞어 넣거나 예테보리처럼 100\%$\to$0\%로 급변하는 대도시 비율에 인구가중을 얹을 때 생기는 사후 통제·가중 민감도가 그것이다.
+둘째, 북유럽 공개비교(\textit{Öppna jämförelser}) 지표를 액면 그대로 읽을 때 생기는 네 가지 방법론적 함정이 확인되었다. 단기 패널에서 소수 소규모 지방정부(아동 인구 2.07\%)가 비가중 기울기의 72.1\%를 좌우하는 레버리지 왜곡, 대도시권 미보고 7곳에 최상위 이주배경 도시(Botkyrka·Upplands Väsby·Göteborg·Huddinge)가 몰려 있는 비대칭 선택 구조, 이진 절차 지표에서 출발점 격차가 만드는 초기 구성 효과($-14.26\%\text{p}$)와 24개월 주기상 불가능한 44.8\%의 1년 반전($0\to 1\to 0$)이 드러내는 자기보고 측정 잡음, 그리고 2015년 노출변수에 2024년 사후 공변량을 섞거나 예테보리(100\%$\to$0\%) 급변에 인구가중을 얹을 때 생기는 사후 통제·가중 민감도가 그것이다.
 
-셋째, 한국의 다문화·아동복지 정책에 대한 시사점은 제도적 조건을 분명히 전제한 위에서 읽어야 한다. 스웨덴에서 이주배경 인구비중과 1인당 복지지출이 행정 취약성으로 직결되지 않은 배경에는 지방정부 간 세수 격차뿐 아니라 이주배경·사회경제적 수요에 따른 구조적 비용 차이를 공식적으로 보정하는 지방재정형평화 제도(\textit{kommunala utjämningssystemet})와 대도시 전담 조직의 완충 효과가 작동했을 가능성이 높다. 따라서 스웨덴의 분석 결과를 한국에 그대로 옮겨 이주배경 밀집이 행정 부담과 무관하다고 단정하기는 어렵다. 한국의 다문화·이주배경 아동 밀집 지방자치단체에서 행정 격차를 줄이려면 스웨덴형 비용 보정 공식에 준하는 통역·전담인력 재정 보정 장치를 먼저 갖추어야 하며, 단일 인구비중이나 단순 평균 순위표 대신 중앙값·법정 기한 초과율·직전 상태별 전환율·미보고 기관 관리·설문 응답 신뢰도 점검을 결합한 다차원 평가 체계를 마련하는 방향이 현실적이다.
+셋째, 한국의 다문화·아동복지 정책에 대한 시사점은 제도적 조건을 분명히 전제한 위에서 읽어야 한다. 스웨덴에서 이주배경 비중과 복지지출이 행정 취약성으로 직결되지 않은 배경에는 세수 격차뿐 아니라 이주배경·사회경제적 수요에 따른 구조적 비용 차이를 공식 보정하는 지방재정형평화 제도(\textit{kommunala utjämningssystemet})와 대도시 전담 조직의 완충 효과가 작동했을 가능성이 높다. 따라서 스웨덴의 결과를 한국에 그대로 옮겨 이주배경 밀집이 행정 부담과 무관하다고 단정하기는 어렵다. 한국의 다문화·이주배경 아동 밀집 지방자치단체에서 행정 격차를 줄이려면 스웨덴형 비용 보정 공식에 준하는 통역·전담인력 재정 보정 장치를 먼저 갖추어야 하며, 단일 인구비중이나 평균 순위표 대신 중앙값·법정 기한 초과율·직전 상태별 전환율·미보고 기관 관리·설문 응답 신뢰도 점검을 결합한 다차원 평가 체계를 마련하는 방향이 현실적이다.
 
 \subsection{연구 한계와 향후 과제}
-이 연구가 말할 수 없는 범위도 함께 짚어 둔다. 분석은 지방정부 단위 집계 자료에 기반한 조건부 연관성 검토이므로, 개별 아동과 가족이 현장에서 겪는 차별적 처우, 보호시설 아동의 실제 학교 적응, 복지 지원의 실제 지연, 2024년 법 개편의 인과적 효과까지 이 자료만으로 식별할 수는 없다. 또한 두 사례가 서로 다른 행정 부서와 사건 빈도를 대표하므로 두 지표 간 무상관이 곧 아동복지 체계 내부의 모든 영역 분리를 뜻하지는 않는다. 해마다 낮아지는 조사기간 보고율(61.03\%)에 따른 미보고 대도시의 패널 MNAR 가능성, VIND28의 높은 1년 반전율(44.8\%)을 낳는 응답자·기록 관행의 질적 원인, 개별 사건 단위의 접수·종결·법정 기한 준수 미시 행정데이터를 연결하는 작업은 후속 연구의 과제로 남긴다. 이 연구의 공식 원자료 추출 스크립트와 전체 재현 코드는 공개 저장소([심사 통과 후 최종본에 주소 기재])를 통해 제공한다.
+이 연구는 지방정부 단위 집계 자료에 기반한 조건부 연관성 검토이므로, 개별 아동·가족이 현장에서 겪는 차별적 처우, 보호시설 아동의 실제 학교 적응, 복지 지원의 실제 지연, 2024년 법 개편의 인과적 효과까지 식별할 수는 없다. 또한 두 사례가 서로 다른 부서와 사건 빈도를 대표하므로 무상관이 곧 아동복지 체계 내부의 모든 영역 분리를 뜻하지는 않는다. 낮아지는 조사기간 보고율(61.03\%)에 따른 미보고 대도시의 패널 MNAR 가능성, VIND28의 높은 1년 반전율(44.8\%)을 낳는 기록 관행의 질적 원인, 개별 사건 단위의 접수·종결·법정 기한 준수 미시 행정데이터 연계는 후속 연구의 과제로 남긴다. 공식 원자료 추출 스크립트와 전체 재현 코드는 공개 저장소([심사 통과 후 최종본에 주소 기재])를 통해 제공한다.
 
 % =========================================================================
-% 참고문헌 (『유럽연구』 집필방식 제12항 준수)
+% 참고문헌 (『유럽연구』 집필방식 제12항 준수, 익명 심사본 29편)
 % =========================================================================
 \begin{korrefs}
 \item Bell, Andrew and Kelvyn Jones, ``Explaining Fixed Effects: Random Effects Modeling of Time-Series Cross-Sectional and Panel Data,'' \textit{Political Science Research and Methods}, Vol.~3, No.~1 (2015).
@@ -547,7 +378,7 @@ L3 로짓 Pearson 잔차 (V2026) & 274 & 0.018 (.649) & .233 / .611 & 0.044 (.29
 \item Greenland, Sander, James M. Robins, and Judea Pearl, ``Confounding and Collapsibility in Causal Inference,'' \textit{Statistical Science}, Vol.~14, No.~1 (1999).
 \item Griliches, Zvi and Jerry A. Hausman, ``Errors in Variables in Panel Data,'' \textit{Journal of Econometrics}, Vol.~31, No.~1 (1986).
 \item Johansson, Staffan and Andreas Liljegren, ``Social Service as Glasshouses? On the Use and Consequences of the Open Comparison System in Swedish Social Services,'' \textit{Financial Accountability \& Management}, Vol.~37, No.~3 (2021).
-\item Kim, J., \textit{An Analysis of the Effects of Housing Market Boom upon Segregation: Focused on the Case of Stockholm}, M.A.\ Thesis, Graduate School of International and Area Studies, Hankuk University of Foreign Studies (2019).
+% [최종본 복원용 자가인용] \item Kim, J., \textit{An Analysis of the Effects of Housing Market Boom upon Segregation: Focused on the Case of Stockholm}, M.A.\ Thesis, Graduate School of International and Area Studies, Hankuk University of Foreign Studies (2019).
 \item Lundström, Tommy and Marie Sallnäs, ``Klass, kön och etnicitet i den sociala barnavården,'' \textit{Socialvetenskaplig tidskrift}, Vol.~10, No.~2--3 (2003).
 \item Manski, Charles F., ``Anatomy of the Selection Problem,'' \textit{Journal of Human Resources}, Vol.~24, No.~3 (1989).
 \item May, Peter J. and Søren C. Winter, ``Politicians, Managers, and Street-Level Bureaucrats: Influences on Policy Implementation,'' \textit{Journal of Public Administration Research and Theory}, Vol.~19, No.~3 (2009).
@@ -570,10 +401,10 @@ L3 로짓 Pearson 잔차 (V2026) & 274 & 0.018 (.649) & .233 / .611 & 0.044 (.29
 \item Trygged, Sven, ``Open Comparisons of Social Services in Sweden—Why, How, and for What?,'' \textit{Cogent Social Sciences}, Vol.~3, No.~1 (2017).
 \end{korrefs}
 
-\newpage
+\clearpage
 
 % =========================================================================
-% English Abstract (『유럽연구』 끝 면 서식 제6항 2호 준수)
+% 끝 면 (『유럽연구』 제6항 2호: 영문 제목 → [성명 각주] → 영문 요약 2/3 → Key words → 원고기고일자)
 % =========================================================================
 \begin{center}
 \KSECSTitle{Do Migrant-Dense Municipalities Have Weaker Child-Welfare Administration?}
