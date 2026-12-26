@@ -5,7 +5,7 @@ This folder contains the revised English manuscript prepared for submission to t
 Files:
 - SJPA_extended.pdf and SJPA_extended.docx are the revised manuscript.
 - SJPA_appendices_AB.pdf and SJPA_appendices_AB.docx contain supplementary analyses.
-- Replication_extended.zip contains archived public extracts, scripts, checks, and verification logs.
+- Replication_core.zip contains the reproducible scripts, public aggregate extracts used by the checks, result logs, and verification files. The full local archive is retained in the shared workspace, while this repository copy is limited to the verified core package.
 - SJPA_evidence_update_KO.md explains the evidence audit and remaining limitations in Korean.
 - Attendance_request_SV.txt is an unsubmitted Swedish request template for aggregate attendance data.
 
